@@ -1,26 +1,36 @@
-"""Ajusta el video a una narracion ya grabada: alinea el guion con el audio y mezcla efectos.
-Uso: python narracion.py <carpeta_video> <narracion.wav mono 44100> <reconocedor_nemo_ctc>"""
-import sys,json,re,difflib,unicodedata,numpy as np,soundfile as sf,sherpa_onnx
-d,wav,rec=sys.argv[1:4]; a,SR=sf.read(wav,dtype='float32'); LEAD=.2; COLA=1.6
+"""Ajusta el video a una narracion ya grabada: alinea el guion con el audio y mezcla efectos (efectos.json).
+Uso: python narracion.py <carpeta_video> <narracion.wav mono 44100> <reconocedor_nemo_ctc>
+Sin audio (python narracion.py <carpeta_video>) estima los tiempos: borrador sin voz."""
+import sys,json,re,difflib,unicodedata,numpy as np,soundfile as sf
+d=sys.argv[1]; VOZ=len(sys.argv)>3; LEAD=.2; COLA=1.6; G=json.load(open(d+'/guion.json'))
 def nor(x): return re.sub(r'[^a-z0-9]','',''.join(c for c in unicodedata.normalize('NFD',x.lower()) if not unicodedata.combining(c)))
-r=sherpa_onnx.OfflineRecognizer.from_nemo_ctc(model=rec+'/model.onnx',tokens=rec+'/tokens.txt',num_threads=4)
-s=r.create_stream(); s.accept_waveform(SR,a); r.decode_stream(s)
-W=[]  # caracteres reconocidos con su tiempo
-for tk,t in zip(s.result.tokens,s.result.timestamps):
-    for c in nor(tk): W.append((c,t+LEAD))
-G=json.load(open(d+'/guion.json')); C=[]; words=[]
+C=[]; words=[]
 for gi,g in enumerate(G):
     for w in g['txt'].split(): words.append([gi,w,len(C),None]); C+=nor(w)
 hx=[None]*len(C)
-m=difflib.SequenceMatcher(None,''.join(C),''.join(c for c,_ in W),autojunk=False)
-for i,j,n in m.get_matching_blocks():
-    for k in range(n): hx[i+k]=W[j+k][1]
-print('coincidencia guion/audio: %.1f%%'%(100*m.ratio()))
+if VOZ:
+    import sherpa_onnx; rec=sys.argv[3]; a,SR=sf.read(sys.argv[2],dtype='float32')
+    r=sherpa_onnx.OfflineRecognizer.from_nemo_ctc(model=rec+'/model.onnx',tokens=rec+'/tokens.txt',num_threads=4)
+    s=r.create_stream(); s.accept_waveform(SR,a); r.decode_stream(s)
+    W=[]  # caracteres reconocidos con su tiempo
+    for tk,t in zip(s.result.tokens,s.result.timestamps):
+        for c in nor(tk): W.append((c,t+LEAD))
+    m=difflib.SequenceMatcher(None,''.join(C),''.join(c for c,_ in W),autojunk=False)
+    for i,j,n in m.get_matching_blocks():
+        for k in range(n): hx[i+k]=W[j+k][1]
+    print('coincidencia guion/audio: %.1f%%'%(100*m.ratio()))
+else:
+    SR=44100; t=LEAD  # ritmo medio de Archie: letras + pausas de puntuacion
+    for w in words:
+        n=len(nor(w[1]))
+        for q in range(n): hx[w[2]+q]=t+q*.062
+        t+=n*.062+.03+{',':.16,':':.25,'.':.3,'?':.3,'!':.3}.get(w[1][-1],0)
+    a=np.zeros(int((t-LEAD)*SR),'float32')
 ok=[i for i,x in enumerate(hx) if x is not None]
 tm=np.interp(range(len(C)),ok,[hx[i] for i in ok])
 for w in words: w[3]=float(tm[min(w[2],len(C)-1)])
 dur=len(a)/SR; total=LEAD+dur+COLA
-env=np.sqrt(np.convolve(a**2,np.ones(int(.02*SR))/int(.02*SR),'same')); alto=env>env.max()*.03
+env=np.ones(len(a)) if not VOZ else np.sqrt(np.convolve(a**2,np.ones(int(.02*SR))/int(.02*SR),'same')); alto=env>env.max()*.03
 def fin(t0,t1):  # ultimo instante con voz antes de t1
     i,j=int(max(0,t0-LEAD)*SR),int(min(dur,t1-LEAD)*SR); z=np.where(alto[i:j])[0]; return t0+(z[-1]/SR if len(z) else 0)+.08
 ch=[]; cur=[]
@@ -50,12 +60,12 @@ def ping():
     u=np.arange(int(.7*SR))/SR; return np.sin(2*np.pi*1180*u)*np.exp(-u*8)
 S={x['id']:x for x in T}; at=lambda i,p:S[i]['a']+p*(S[i]['b']-S[i]['a'])
 for x in T[1:]: add(x['a']-.3,whoosh(.6),.25)
-for j in range(3): add(S['radar']['a']+.3+j*1.5,ping(),.06)
-add(T[0]['caps'][-1][1],boom(),1.1)  # golpe al soltar la cifra
-add(at('campo',.8),boom(),.35); add(at('disparo',.42),whoosh(1.6),.35); add(at('impacto',.68),boom(),.6)
+FX=dict(boom=boom,ping=ping,whoosh=lambda:whoosh(1.6))
+for e in json.load(open(d+'/efectos.json')):  # [escena, proporcion|"golpe", tipo, volumen, retardo]
+    add((S[e[0]]['caps'][-1][1] if e[1]=='golpe' else at(e[0],e[1]))+(e[4] if len(e)>4 else 0),FX[e[2]](),e[3])
 u=np.arange(N)/SR; dr=sum(np.sin(2*np.pi*h*u+p)*(1+.4*np.sin(2*np.pi*.07*u+p)) for h,p in((55,0),(82.5,1),(110.3,2),(164.8,4)))/4
 f+=dr*.05*np.minimum(1,u/2)*np.minimum(1,(total-u)/1.2)
-e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same'); f*=1-.75*np.clip(e/(e.max()*.25),0,1)
-sf.write(d+'/audio.wav',np.tanh((v/np.abs(v).max()*.8+f)*1.05)*.92,SR)
+e=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same'); f*=1-.75*np.clip(e/(e.max()*.25+1e-9),0,1)
+sf.write(d+'/audio.wav',np.tanh((v/(np.abs(v).max()+1e-9)*.8+f)*1.05)*.92,SR)
 json.dump(dict(total=round(total,3),scenes=T),open(d+'/tiempos.json','w'),ensure_ascii=False,indent=1)
 for x in T: print(x['id'],x['a'],x['b'],[(c[0],c[2]) for c in x['caps']])

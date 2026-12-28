@@ -1,0 +1,15 @@
+[
+{"id": "gancho", "txt": "¡Ciento veintiséis mil millones de dólares! Eso cuestan doce submarinos nucleares."},
+{"id": "armas", "txt": "Los submarinos nucleares disparan tres armas, ¡y todas sin salir a la superficie!"},
+{"id": "tubo", "txt": "Uno: el torpedo. El tubo se llena de agua, se abre la compuerta, ¡y sale!"},
+{"id": "torpedo", "txt": "Va guiado por un cable, y estalla debajo del barco para partirlo en dos."},
+{"id": "precio1", "txt": "¿El precio? ¡Cuatro millones!"},
+{"id": "crucero", "txt": "Dos: el misil de crucero. Sale del agua, despliega las alas y vuela bajo, ¡mil seiscientos kilómetros!"},
+{"id": "precio2", "txt": "¿El precio? ¡Tres millones y medio!"},
+{"id": "gas", "txt": "Tres: el misil balístico. ¡Su motor no se enciende dentro! El gas lo expulsa,"},
+{"id": "balistico", "txt": "rompe la superficie, ¡y entonces arranca! Llega a más de siete mil kilómetros."},
+{"id": "precio3", "txt": "¿El precio? ¡Ochenta y ocho millones cada uno!"},
+{"id": "carga", "txt": "Y lleva dieciséis: ¡mil cuatrocientos millones en misiles!"},
+{"id": "reactor", "txt": "¿Y el combustible? El reactor no se recarga en toda su vida."},
+{"id": "cierre", "txt": "¿Qué desmontamos ahora? ¿Una bomba antibúnker o un caza invisible?"}
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "dir": "0",
+  "t0": 5.358,
+  "t1": 6.758,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 45
+ },
+ {
+  "dir": "1",
+  "t0": 10.3,
+  "t1": 11.6,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 43
+ },
+ {
+  "dir": "2",
+  "t0": 21.704,
+  "t1": 22.904,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 40
+ },
+ {
+  "dir": "3",
+  "t0": 30.736,
+  "t1": 32.236,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 49
+ },
+ {
+  "dir": "4",
+  "t0": 35.824,
+  "t1": 37.124,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 42
+ },
+ {
+  "dir": "5",
+  "t0": 38.51,
+  "t1": 39.61,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 36
+ },
+ {
+  "dir": "6",
+  "t0": 47.594,
+  "t1": 48.794,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 40
+ },
+ {
+  "dir": "7",
+  "t0": 51.406,
+  "t1": 52.906,
+  "credito": "misil Polaris, US Navy, 1960",
+  "n": 49
+ }
+]

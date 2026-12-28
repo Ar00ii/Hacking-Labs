@@ -1,0 +1,80 @@
+{
+ "fuente": "https://archive.org/details/330-dvic-24673",
+ "credito": "misil Polaris, US Navy, 1960",
+ "pre": "scale=655:480,",
+ "recorte": "620:448:18:16",
+ "clips": [
+  {
+   "escena": "armas",
+   "texto": "Los submarinos",
+   "dur": 1.4,
+   "arch": "g265.mp4",
+   "desde": 265,
+   "ss": 276,
+   "x": 0.5
+  },
+  {
+   "escena": "tubo",
+   "texto": "Uno:",
+   "dur": 1.3,
+   "arch": "g265.mp4",
+   "desde": 265,
+   "ss": 282.5,
+   "x": 0.5
+  },
+  {
+   "escena": "crucero",
+   "texto": "Dos:",
+   "dur": 1.2,
+   "arch": "g1312.mp4",
+   "desde": 1312,
+   "ss": 1333,
+   "x": 0.5
+  },
+  {
+   "escena": "gas",
+   "texto": "Tres:",
+   "dur": 1.5,
+   "arch": "g1312.mp4",
+   "desde": 1312,
+   "ss": 1341.1,
+   "x": 0.5
+  },
+  {
+   "escena": "balistico",
+   "texto": "rompe la",
+   "dur": 1.3,
+   "arch": "g1312.mp4",
+   "desde": 1312,
+   "ss": 1347.7,
+   "x": 0.45
+  },
+  {
+   "escena": "balistico",
+   "texto": "Llega",
+   "dur": 1.1,
+   "arch": "g1312.mp4",
+   "desde": 1312,
+   "ss": 1354,
+   "x": 0.55
+  },
+  {
+   "escena": "reactor",
+   "texto": "¿Y el",
+   "dur": 1.2,
+   "arch": "g1163.mp4",
+   "desde": 1163,
+   "ss": 1183.6,
+   "x": 0.4
+  },
+  {
+   "escena": "cierre",
+   "texto": "¿Qué",
+   "dur": 1.5,
+   "arch": "g45.mp4",
+   "desde": 45,
+   "ss": 70,
+   "x": 0.5
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+{
+ "total": 57.242,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.202,
+     "¡Ciento veintiséis"
+    ],
+    [
+     1.202,
+     2.098,
+     "mil millones de"
+    ],
+    [
+     2.098,
+     2.862,
+     "dólares!"
+    ],
+    [
+     2.862,
+     3.82,
+     "Eso cuestan doce"
+    ],
+    [
+     3.82,
+     5.358,
+     "submarinos nucleares."
+    ]
+   ],
+   "b": 5.288
+  },
+  {
+   "id": "armas",
+   "a": 5.288,
+   "caps": [
+    [
+     5.358,
+     6.812,
+     "Los submarinos nucleares"
+    ],
+    [
+     6.812,
+     8.116,
+     "disparan tres armas,"
+    ],
+    [
+     8.116,
+     9.104,
+     "¡y todas sin salir"
+    ],
+    [
+     9.104,
+     10.3,
+     "a la superficie!"
+    ]
+   ],
+   "b": 10.23
+  },
+  {
+   "id": "tubo",
+   "a": 10.23,
+   "caps": [
+    [
+     10.3,
+     10.766,
+     "Uno:"
+    ],
+    [
+     10.766,
+     11.684,
+     "el torpedo."
+    ],
+    [
+     11.684,
+     12.61,
+     "El tubo se llena"
+    ],
+    [
+     12.61,
+     13.202,
+     "de agua,"
+    ],
+    [
+     13.202,
+     14.536,
+     "se abre la compuerta,"
+    ],
+    [
+     14.536,
+     15.206,
+     "¡y sale!"
+    ]
+   ],
+   "b": 15.136
+  },
+  {
+   "id": "torpedo",
+   "a": 15.136,
+   "caps": [
+    [
+     15.206,
+     16.132,
+     "Va guiado por un"
+    ],
+    [
+     16.132,
+     16.632,
+     "cable,"
+    ],
+    [
+     16.632,
+     17.59,
+     "y estalla debajo"
+    ],
+    [
+     17.59,
+     18.95,
+     "del barco para partirlo"
+    ],
+    [
+     18.95,
+     19.62,
+     "en dos."
+    ]
+   ],
+   "b": 19.55
+  },
+  {
+   "id": "precio1",
+   "a": 19.55,
+   "caps": [
+    [
+     19.62,
+     20.476,
+     "¿El precio?"
+    ],
+    [
+     20.476,
+     21.704,
+     "¡Cuatro millones!"
+    ]
+   ],
+   "b": 21.634
+  },
+  {
+   "id": "crucero",
+   "a": 21.634,
+   "caps": [
+    [
+     21.704,
+     22.17,
+     "Dos:"
+    ],
+    [
+     22.17,
+     23.582,
+     "el misil de crucero."
+    ],
+    [
+     23.582,
+     24.514,
+     "Sale del agua,"
+    ],
+    [
+     24.514,
+     25.596,
+     "despliega las alas"
+    ],
+    [
+     25.596,
+     26.466,
+     "y vuela bajo,"
+    ],
+    [
+     26.466,
+     27.394,
+     "¡mil seiscientos"
+    ],
+    [
+     27.394,
+     28.344,
+     "kilómetros!"
+    ]
+   ],
+   "b": 28.274
+  },
+  {
+   "id": "precio2",
+   "a": 28.274,
+   "caps": [
+    [
+     28.344,
+     29.2,
+     "¿El precio?"
+    ],
+    [
+     29.2,
+     30.096,
+     "¡Tres millones y"
+    ],
+    [
+     30.096,
+     30.736,
+     "medio!"
+    ]
+   ],
+   "b": 30.666
+  },
+  {
+   "id": "gas",
+   "a": 30.666,
+   "caps": [
+    [
+     30.736,
+     31.264,
+     "Tres:"
+    ],
+    [
+     31.264,
+     32.646,
+     "el misil balístico."
+    ],
+    [
+     32.646,
+     33.448,
+     "¡Su motor no se"
+    ],
+    [
+     33.448,
+     34.676,
+     "enciende dentro!"
+    ],
+    [
+     34.676,
+     35.824,
+     "El gas lo expulsa,"
+    ]
+   ],
+   "b": 35.754
+  },
+  {
+   "id": "balistico",
+   "a": 35.754,
+   "caps": [
+    [
+     35.824,
+     37.128,
+     "rompe la superficie,"
+    ],
+    [
+     37.128,
+     38.51,
+     "¡y entonces arranca!"
+    ],
+    [
+     38.51,
+     39.652,
+     "Llega a más de siete"
+    ],
+    [
+     39.652,
+     40.818,
+     "mil kilómetros."
+    ]
+   ],
+   "b": 40.748
+  },
+  {
+   "id": "precio3",
+   "a": 40.748,
+   "caps": [
+    [
+     40.818,
+     41.674,
+     "¿El precio?"
+    ],
+    [
+     41.674,
+     42.508,
+     "¡Ochenta y ocho"
+    ],
+    [
+     42.508,
+     43.828,
+     "millones cada uno!"
+    ]
+   ],
+   "b": 43.758
+  },
+  {
+   "id": "carga",
+   "a": 43.758,
+   "caps": [
+    [
+     43.828,
+     45.098,
+     "Y lleva dieciséis:"
+    ],
+    [
+     45.098,
+     46.15,
+     "¡mil cuatrocientos"
+    ],
+    [
+     46.15,
+     47.594,
+     "millones en misiles!"
+    ]
+   ],
+   "b": 47.524
+  },
+  {
+   "id": "reactor",
+   "a": 47.524,
+   "caps": [
+    [
+     47.594,
+     48.852,
+     "¿Y el combustible?"
+    ],
+    [
+     48.852,
+     49.778,
+     "El reactor no se"
+    ],
+    [
+     49.778,
+     50.674,
+     "recarga en toda"
+    ],
+    [
+     50.674,
+     51.406,
+     "su vida."
+    ]
+   ],
+   "b": 51.336
+  },
+  {
+   "id": "cierre",
+   "a": 51.336,
+   "caps": [
+    [
+     51.406,
+     52.334,
+     "¿Qué desmontamos"
+    ],
+    [
+     52.334,
+     52.974,
+     "ahora?"
+    ],
+    [
+     52.974,
+     54.18,
+     "¿Una bomba antibúnker"
+    ],
+    [
+     54.18,
+     55.742,
+     "o un caza invisible?"
+    ]
+   ],
+   "b": 57.242
+  }
+ ]
+}
