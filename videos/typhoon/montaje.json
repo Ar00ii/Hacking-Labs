@@ -17,18 +17,19 @@
    "texto": "hielo!",
    "dur": 2.3,
    "arch": "834520.mp4",
-   "ss": 9.6,
-   "x": 0.5,
+   "ss": 8.6,
+   "x": 0.42,
    "credito": "USS Pasadena, Ártico, 2022",
    "antes": -2.3,
-   "recorte": "1920:1080:0:0"
+   "recorte": "1400:800:200:160",
+   "vel": 3
   },
   {
    "escena": "salva",
    "texto": "mil trescientos",
    "dur": 1.6,
    "arch": "1009260.mp4",
-   "ss": 12,
+   "ss": 12.9,
    "x": 0.5,
    "credito": "misil Trident II, US Navy, 2016",
    "antes": 0.8,
