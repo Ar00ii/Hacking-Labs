@@ -1,26 +1,32 @@
 # Vídeos faceless
 
-- `<video>/guion.json`: texto por escena
-- `audio.py`: voz de España (Piper, `es_ES-sharvard-medium`), verificada por un reconocedor, y efectos; genera `audio.wav` y `tiempos.json`
-- `<video>/escena.html`: animación en canvas
-- `render.js`: render a MP4 vertical 1080x1920
+Cada vídeo es una carpeta con:
+
+- `guion.json`: texto por escena, igual al de la narración
+- `voz/narracion.mp3`: narración (voz Archie, ElevenLabs v4 Turbo vía Higgsfield)
+- `escena.html`: animación en canvas
+- `montaje.json`: qué plano real va en cada frase
+
+Pasos:
 
 ```bash
-python audio.py cupula-de-hierro <modelo_piper> <reconocedor_nemo_ctc>
+ffmpeg -i cupula-de-hierro/voz/narracion.mp3 -ac 1 -ar 44100 narracion.wav
+```
+
+```bash
+python narracion.py cupula-de-hierro narracion.wav <reconocedor_nemo_ctc>
+```
+
+```bash
+python clips.py cupula-de-hierro <video_fuente.mp4>
 ```
 
 ```bash
 node render.js cupula-de-hierro
 ```
 
-Imagen real: `montaje.json` indica qué plano va en cada frase. Se extrae después de generar el audio y antes del render:
-
-```bash
-python clips.py cupula-de-hierro <video_fuente.mp4>
-```
+Reconocedor: `sherpa-onnx-nemo-fast-conformer-ctc-en-de-es-fr-14288` (releases de k2-fsa/sherpa-onnx).
 
 Imagen real: U.S. Army AMCOM (misil Patriot), https://archive.org/details/patriot-air-defense-missile-system-development-and-deploymen
 
-Fuentes de las cifras: CSIS Missile Threat (Iron Dome) y CRS IN10158.
-
-Voz: corpus Sharvard en español, Universidad de Edimburgo, CC BY 3.0, https://datashare.ed.ac.uk/handle/10283/574
+Cifras: CSIS Missile Threat (Iron Dome) y CRS IN10158.

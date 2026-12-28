@@ -1,12 +1,12 @@
 [
-{"id": "gancho", "txt": "¡Este misil cuesta cincuenta mil dólares! ¿Y su trabajo? ¡Destruir un cohete casero, muchísimo más barato!"},
-{"id": "piezas", "txt": "Lo llaman Cúpula de Hierro, ¡pero no es una cúpula! Son tres piezas: un radar, un centro de control, y varios lanzadores."},
-{"id": "radar", "txt": "¿Lo primero? ¡El radar! Detecta el lanzamiento, y sigue al cohete en pleno vuelo. ¡Cubre amenazas de entre cuatro y setenta kilómetros!"},
-{"id": "calculo", "txt": "¿Lo segundo? ¡El cerebro! Un ordenador calcula la trayectoria, y predice dónde va a caer."},
-{"id": "campo", "txt": "¡Y aquí viene el truco! ¿Que va a caer en un campo vacío? ¡No dispara! Lo deja caer."},
-{"id": "disparo", "txt": "¿Y si va hacia una ciudad? ¡Sale el interceptor! Se llama Tamir, y cada lanzador lleva hasta veinte."},
-{"id": "impacto", "txt": "El radar lo guía en vuelo, y al final usa su propio sensor. ¿Y sabes qué? ¡No necesita chocar! Explota al lado, y los fragmentos destruyen el cohete."},
-{"id": "coste", "txt": "¿Y cuánto cuesta? ¡Entre cuarenta y cincuenta mil dólares cada uno! Y solo hasta dos mil catorce, Estados Unidos ya había puesto más de novecientos millones."},
-{"id": "balanza", "txt": "¿El gran problema? Atacar es barato. ¡Pero defenderse es carísimo!"},
-{"id": "cierre", "txt": "¿Qué desmontamos ahora? ¿Un submarino nuclear? ¿O una bomba antibúnker?"}
+{"id": "gancho", "txt": "¡Este misil cuesta cincuenta mil dólares! ¿Su trabajo? ¡Destruir un cohete casero, más barato!"},
+{"id": "piezas", "txt": "Es la Cúpula de Hierro, ¡y no es una cúpula! Son tres piezas: radar, control y lanzadores."},
+{"id": "radar", "txt": "¿Lo primero? ¡El radar! Detecta el lanzamiento y sigue al cohete, ¡hasta setenta kilómetros!"},
+{"id": "calculo", "txt": "¿Lo segundo? ¡El cerebro! Un ordenador predice dónde va a caer."},
+{"id": "campo", "txt": "¿Cae en un campo vacío? ¡No dispara!"},
+{"id": "disparo", "txt": "¿Va hacia una ciudad? ¡Sale el interceptor! Cada lanzador lleva veinte."},
+{"id": "impacto", "txt": "El radar lo guía, y al final usa su sensor. ¡No necesita chocar! Estalla al lado y lo destruye."},
+{"id": "coste", "txt": "¿El precio? ¡Hasta cincuenta mil dólares cada uno! Y Estados Unidos puso más de novecientos millones hasta dos mil catorce."},
+{"id": "balanza", "txt": "¿El problema? Atacar es barato. ¡Defenderse, carísimo!"},
+{"id": "cierre", "txt": "¿Qué desmontamos ahora? ¿Un submarino nuclear o una bomba antibúnker?"}
 ]
