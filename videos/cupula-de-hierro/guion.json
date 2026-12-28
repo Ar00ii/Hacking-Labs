@@ -1,5 +1,5 @@
 [
-{"id": "gancho", "txt": "¡Este misil cuesta cincuenta mil dólares! ¿Su trabajo? ¡Destruir un cohete casero, más barato!"},
+{"id": "gancho", "txt": "Estados Unidos puso más de...", "caps": [[0.2, 1.3, "Estados Unidos puso"], [1.3, 1.64, "más de..."]]},
 {"id": "piezas", "txt": "Es la Cúpula de Hierro, ¡y no es una cúpula! Son tres piezas: radar, control y lanzadores."},
 {"id": "radar", "txt": "¿Lo primero? ¡El radar! Detecta el lanzamiento y sigue al cohete, ¡hasta setenta kilómetros!"},
 {"id": "calculo", "txt": "¿Lo segundo? ¡El cerebro! Un ordenador predice dónde va a caer."},

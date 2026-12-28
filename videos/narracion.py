@@ -33,6 +33,8 @@ for gi,g in enumerate(G):
 T[0]['a']=0
 F=[c for x in T for c in x['caps']]
 for c,n in zip(F,F[1:]+[[LEAD+dur+.1]]): c[1]=round(min(n[0],fin(c[0],n[0])+.05),3); c[0]=round(c[0],3)
+for x,g in zip(T,G):
+    if 'caps' in g: x['caps']=g['caps']  # tiempos fijados a mano
 for x,n in zip(T,T[1:]): x['b']=n['a']
 T[-1]['b']=round(total,3)
 N=int(total*SR); v=np.zeros(N); i=int(LEAD*SR); v[i:i+len(a)]=a[:N-i]; f=np.zeros(N); rng=np.random.default_rng(4)
@@ -49,6 +51,7 @@ def ping():
 S={x['id']:x for x in T}; at=lambda i,p:S[i]['a']+p*(S[i]['b']-S[i]['a'])
 for x in T[1:]: add(x['a']-.3,whoosh(.6),.25)
 for j in range(3): add(S['radar']['a']+.3+j*1.5,ping(),.06)
+add(T[0]['caps'][-1][1],boom(),1.1)  # golpe al soltar la cifra
 add(at('campo',.8),boom(),.35); add(at('disparo',.42),whoosh(1.6),.35); add(at('impacto',.68),boom(),.6)
 u=np.arange(N)/SR; dr=sum(np.sin(2*np.pi*h*u+p)*(1+.4*np.sin(2*np.pi*.07*u+p)) for h,p in((55,0),(82.5,1),(110.3,2),(164.8,4)))/4
 f+=dr*.05*np.minimum(1,u/2)*np.minimum(1,(total-u)/1.2)
