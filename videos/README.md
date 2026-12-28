@@ -13,6 +13,12 @@ python audio.py cupula-de-hierro <carpeta_modelo_supertonic> 5
 node render.js cupula-de-hierro
 ```
 
-`clips.json` (opcional) intercala imagen real: lista de `{dir, t0, t1, n, fx, credito}` con fotogramas en `clips/<dir>/0001.jpg`.
+Imagen real: `montaje.json` indica qué plano va en cada frase. Se extrae después de generar el audio y antes del render:
+
+```bash
+python clips.py cupula-de-hierro <video_fuente.mp4>
+```
+
+Imagen real: U.S. Army AMCOM (misil Patriot), https://archive.org/details/patriot-air-defense-missile-system-development-and-deploymen
 
 Fuentes de las cifras: CSIS Missile Threat (Iron Dome) y CRS IN10158.

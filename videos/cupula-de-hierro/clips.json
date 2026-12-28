@@ -1,0 +1,58 @@
+[
+ {
+  "dir": "0",
+  "t0": 14.204,
+  "t1": 15.904,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 55
+ },
+ {
+  "dir": "1",
+  "t0": 16.912,
+  "t1": 18.812,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 60
+ },
+ {
+  "dir": "2",
+  "t0": 22.373,
+  "t1": 24.073,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 55
+ },
+ {
+  "dir": "3",
+  "t0": 32.905,
+  "t1": 33.655,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 27
+ },
+ {
+  "dir": "4",
+  "t0": 33.655,
+  "t1": 34.655,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 33
+ },
+ {
+  "dir": "5",
+  "t0": 38.313,
+  "t1": 40.013,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 54
+ },
+ {
+  "dir": "6",
+  "t0": 44.874,
+  "t1": 47.474,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 81
+ },
+ {
+  "dir": "7",
+  "t0": 56.473,
+  "t1": 57.673,
+  "credito": "misil Patriot, pruebas de EE. UU.",
+  "n": 39
+ }
+]

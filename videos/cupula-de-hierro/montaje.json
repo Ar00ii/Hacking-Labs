@@ -1,0 +1,11 @@
+{"fuente":"https://archive.org/details/patriot-air-defense-missile-system-development-and-deploymen",
+ "credito":"misil Patriot, pruebas de EE. UU.",
+ "clips":[
+ {"escena":"radar","texto":"¿Lo primero?","dur":1.7,"ss":263.2,"x":0.3},
+ {"escena":"radar","texto":"¡y sigue al cohete","dur":1.9,"ss":877.1,"x":0.55},
+ {"escena":"calculo","texto":"¿Lo segundo?","dur":1.7,"ss":386.1,"x":0.35},
+ {"escena":"disparo","texto":"¡Sale el","antes":0.75,"dur":0.75,"ss":390.6,"x":0.45},
+ {"escena":"disparo","texto":"¡Sale el","dur":1.0,"ss":394.45,"x":0.35},
+ {"escena":"impacto","texto":"El radar lo","dur":1.7,"ss":6.9,"x":0.6},
+ {"escena":"impacto","texto":"¡y los fragmentos","dur":2.6,"ss":472.4,"x":0.75},
+ {"escena":"balanza","texto":"¿El gran","dur":1.2,"ss":936.5,"x":0.5}]}
