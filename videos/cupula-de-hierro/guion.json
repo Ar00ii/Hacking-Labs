@@ -6,7 +6,7 @@
 {"id": "campo", "txt": "¿Cae en un campo vacío? ¡No dispara!"},
 {"id": "disparo", "txt": "¿Va hacia una ciudad? ¡Sale el interceptor! Cada lanzador lleva veinte."},
 {"id": "impacto", "txt": "El radar lo guía, y al final usa su sensor. ¡No necesita chocar! Estalla al lado y lo destruye."},
-{"id": "coste", "txt": "¿El precio? ¡Hasta cincuenta mil dólares cada uno! Y Estados Unidos puso más de novecientos millones hasta dos mil catorce."},
+{"id": "coste", "txt": "¿El precio? ¡Cincuenta mil dólares cada uno!"},
 {"id": "balanza", "txt": "¿El problema? Atacar es barato. ¡Defenderse, carísimo!"},
 {"id": "cierre", "txt": "¿Qué desmontamos ahora? ¿Un submarino nuclear o una bomba antibúnker?"}
 ]
