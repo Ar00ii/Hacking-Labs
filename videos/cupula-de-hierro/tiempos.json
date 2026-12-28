@@ -1,0 +1,400 @@
+{
+ "total": 59.568571428571424,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0.25,
+   "b": 6.178,
+   "caps": [
+    [
+     0.25,
+     1.122,
+     "Este misil cuesta"
+    ],
+    [
+     1.122,
+     2.037,
+     "unos cincuenta mil"
+    ],
+    [
+     2.037,
+     2.516,
+     "dólares."
+    ],
+    [
+     2.656,
+     3.446,
+     "Y su trabajo es"
+    ],
+    [
+     3.446,
+     4.369,
+     "destruir un cohete"
+    ],
+    [
+     4.369,
+     5.203,
+     "casero muchísimo"
+    ],
+    [
+     5.203,
+     5.818,
+     "más barato."
+    ]
+   ]
+  },
+  {
+   "id": "piezas",
+   "a": 6.178,
+   "b": 13.105,
+   "caps": [
+    [
+     6.178,
+     6.997,
+     "Lo llaman Cúpula"
+    ],
+    [
+     6.997,
+     7.558,
+     "de Hierro,"
+    ],
+    [
+     7.558,
+     8.635,
+     "pero no es una cúpula."
+    ],
+    [
+     8.775,
+     9.755,
+     "Son tres piezas:"
+    ],
+    [
+     9.755,
+     10.374,
+     "un radar,"
+    ],
+    [
+     10.374,
+     11.559,
+     "un centro de control"
+    ],
+    [
+     11.559,
+     12.745,
+     "y varios lanzadores."
+    ]
+   ]
+  },
+  {
+   "id": "radar",
+   "a": 13.105,
+   "b": 20.471,
+   "caps": [
+    [
+     13.105,
+     13.49,
+     "Primero,"
+    ],
+    [
+     13.49,
+     13.91,
+     "el radar."
+    ],
+    [
+     14.05,
+     15.105,
+     "Detecta el lanzamiento"
+    ],
+    [
+     15.105,
+     15.948,
+     "y sigue al cohete"
+    ],
+    [
+     15.948,
+     16.707,
+     "en pleno vuelo."
+    ],
+    [
+     16.847,
+     17.709,
+     "El sistema cubre"
+    ],
+    [
+     17.709,
+     18.615,
+     "amenazas de entre"
+    ],
+    [
+     18.615,
+     19.476,
+     "cuatro y setenta"
+    ],
+    [
+     19.476,
+     20.111,
+     "kilómetros."
+    ]
+   ]
+  },
+  {
+   "id": "calculo",
+   "a": 20.471,
+   "b": 24.936,
+   "caps": [
+    [
+     20.471,
+     20.875,
+     "Segundo,"
+    ],
+    [
+     20.875,
+     21.389,
+     "el cerebro."
+    ],
+    [
+     21.529,
+     22.516,
+     "Un ordenador calcula"
+    ],
+    [
+     22.516,
+     23.331,
+     "la trayectoria y"
+    ],
+    [
+     23.331,
+     24.147,
+     "predice dónde va"
+    ],
+    [
+     24.147,
+     24.576,
+     "a caer."
+    ]
+   ]
+  },
+  {
+   "id": "campo",
+   "a": 24.936,
+   "b": 29.633,
+   "caps": [
+    [
+     24.936,
+     25.975,
+     "Y aquí está el truco."
+    ],
+    [
+     26.115,
+     26.94,
+     "Si va a caer en"
+    ],
+    [
+     26.94,
+     27.766,
+     "un campo vacío,"
+    ],
+    [
+     27.766,
+     28.408,
+     "no dispara."
+    ],
+    [
+     28.548,
+     29.273,
+     "Lo deja caer."
+    ]
+   ]
+  },
+  {
+   "id": "disparo",
+   "a": 29.633,
+   "b": 34.706,
+   "caps": [
+    [
+     29.633,
+     30.501,
+     "Pero si va hacia"
+    ],
+    [
+     30.501,
+     31.141,
+     "una ciudad,"
+    ],
+    [
+     31.141,
+     32.192,
+     "sale el interceptor:"
+    ],
+    [
+     32.192,
+     32.74,
+     "el Tamir."
+    ],
+    [
+     32.88,
+     33.729,
+     "Cada lanzador lleva"
+    ],
+    [
+     33.729,
+     34.346,
+     "hasta veinte."
+    ]
+   ]
+  },
+  {
+   "id": "impacto",
+   "a": 34.706,
+   "b": 42.662,
+   "caps": [
+    [
+     34.706,
+     35.581,
+     "El radar lo guía"
+    ],
+    [
+     35.581,
+     36.501,
+     "durante el vuelo,"
+    ],
+    [
+     36.501,
+     37.421,
+     "y al final usa su"
+    ],
+    [
+     37.421,
+     38.204,
+     "propio sensor."
+    ],
+    [
+     38.344,
+     39.393,
+     "No necesita chocar:"
+    ],
+    [
+     39.393,
+     40.299,
+     "estalla al lado,"
+    ],
+    [
+     40.299,
+     41.205,
+     "y los fragmentos"
+    ],
+    [
+     41.205,
+     42.302,
+     "destruyen el cohete."
+    ]
+   ]
+  },
+  {
+   "id": "coste",
+   "a": 42.662,
+   "b": 51.083,
+   "caps": [
+    [
+     42.662,
+     43.468,
+     "¿Y cuánto cuesta?"
+    ],
+    [
+     43.608,
+     44.431,
+     "Entre cuarenta y"
+    ],
+    [
+     44.431,
+     45.471,
+     "cincuenta mil dólares"
+    ],
+    [
+     45.471,
+     46.294,
+     "por interceptor."
+    ],
+    [
+     46.434,
+     47.249,
+     "Y solo hasta dos"
+    ],
+    [
+     47.249,
+     47.892,
+     "mil catorce,"
+    ],
+    [
+     47.892,
+     48.75,
+     "Estados Unidos ya"
+    ],
+    [
+     48.75,
+     49.565,
+     "había puesto más"
+    ],
+    [
+     49.565,
+     50.723,
+     "de novecientos millones."
+    ]
+   ]
+  },
+  {
+   "id": "balanza",
+   "a": 51.083,
+   "b": 54.912,
+   "caps": [
+    [
+     51.083,
+     52.126,
+     "Ese es su gran problema."
+    ],
+    [
+     52.266,
+     53.342,
+     "Atacar sale barato."
+    ],
+    [
+     53.482,
+     54.058,
+     "Defenderse,"
+    ],
+    [
+     54.058,
+     54.552,
+     "carísimo."
+    ]
+   ]
+  },
+  {
+   "id": "cierre",
+   "a": 54.912,
+   "b": 59.569,
+   "caps": [
+    [
+     54.912,
+     55.575,
+     "¿Qué desmontamos"
+    ],
+    [
+     55.575,
+     55.89,
+     "ahora?"
+    ],
+    [
+     56.03,
+     57.0,
+     "¿Un submarino nuclear,"
+    ],
+    [
+     57.0,
+     58.009,
+     "o una bomba antibúnker?"
+    ]
+   ]
+  }
+ ]
+}
