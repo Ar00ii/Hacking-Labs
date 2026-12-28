@@ -1,13 +1,13 @@
-"""Voz (Supertonic 3) + efectos sintetizados. Uso: python audio.py <carpeta_video> <carpeta_modelo> [voz 0-9]"""
+"""Voz + efectos sintetizados. Uso: python audio.py <carpeta_video> <modelo_piper> <reconocedor>"""
 import sys,json,re,numpy as np,soundfile as sf
 import voz
-d,m=sys.argv[1:3]; sid=int(sys.argv[3]) if len(sys.argv)>3 else 5; k=voz.carga(m); SR=k.sample_rate
+d,m,rec=sys.argv[1:4]; k=voz.Voz(m,rec); SR=k.sr
 G=json.load(open(d+'/guion.json')); t=.25; parts=[]; T=[]
 for g in G:
     start=t; caps=[]
     for s in re.findall(r'[^.?!]+[.?!]+',g['txt']):
-        a=voz.expresiva(k,s.strip().replace('Tamir','Tamír'),sid)
-        nz=np.where(np.abs(a)>.012)[0]; a=a[max(0,nz[0]-int(.02*SR)):nz[-1]+int(.08*SR)]; a=a*(.09/np.sqrt(np.mean(a**2)))
+        a=k.di(s.strip())
+        nz=np.where(np.abs(a)>.004*np.abs(a).max())[0]; a=a[max(0,nz[0]-int(.05*SR)):nz[-1]+int(.08*SR)]; a=a*(.09/np.sqrt(np.mean(a**2)))
         L=len(a)/SR; parts.append((t,a)); ch=[]; cur=[]
         for w in s.split():
             cur.append(w)
@@ -34,8 +34,9 @@ def ping():
 S={x['id']:x for x in T}; at=lambda i,p:S[i]['a']+p*(S[i]['b']-S[i]['a'])
 for x in T[1:]: add(x['a']-.3,whoosh(.6),.25)
 for j in range(5): add(S['radar']['a']+.3+j*1.5,ping(),.06)
-add(at('campo',.8),boom(),.35); add(at('disparo',.42),whoosh(1.8),1.0); add(at('impacto',.68),boom(),.6)
+add(at('campo',.8),boom(),.35); add(at('disparo',.42),whoosh(1.8),.28); add(at('impacto',.68),boom(),.6)
 u=np.arange(N)/SR; dr=sum(np.sin(2*np.pi*h*u+p)*(1+.4*np.sin(2*np.pi*.07*u+p)) for h,p in((55,0),(82.5,1),(110.3,2),(164.8,4)))/4
 f+=dr*.05*np.minimum(1,u/2)*np.minimum(1,(total-u)/1.2)
+env=np.convolve(np.abs(v),np.ones(int(.12*SR))/int(.12*SR),'same'); f*=1-.75*np.clip(env/(env.max()*.25),0,1)  # los efectos bajan cuando habla la voz
 mix=np.tanh((v/np.abs(v).max()*.8+f)*1.05); sf.write(d+'/audio.wav',mix*.92,SR)
 json.dump(dict(total=total,scenes=T),open(d+'/tiempos.json','w'),ensure_ascii=False,indent=1); print(total,[(x['id'],x['a']) for x in T])
