@@ -1,12 +1,12 @@
 [
-{"id": "gancho", "txt": "¡Trescientos catorce millones de dólares! Eso dijo la prensa que costaba la MOAB. ¡Y era falso!"},
-{"id": "que", "txt": "MOAB: la madre de todas las bombas. Nueve metros, ¡y casi diez toneladas!"},
-{"id": "avion", "txt": "No cabe en un caza: sale por la rampa de un avión de carga. Un paracaídas la saca, y el GPS la guía."},
-{"id": "suelo", "txt": "Estalla casi a ras de suelo, ¡como once toneladas de TNT!"},
-{"id": "bunker", "txt": "¿Destruye búnkeres? ¡No! No perfora: su onda expansiva barre túneles y cuevas."},
-{"id": "iran", "txt": "La de Irán era otra: la MOP. ¡Y esa sí atraviesa la roca!"},
-{"id": "historia", "txt": "La MOAB nació para la guerra de Irak, ¡y allí nunca se usó! Solo se ha lanzado una vez: Afganistán, abril de dos mil diecisiete."},
-{"id": "cod", "txt": "¿Te suena de Call of Duty? En Modern Warfare tres, veinticinco bajas sin morir, ¡y adiós al equipo rival!"},
-{"id": "precio", "txt": "¿Y el precio real? ¡Ciento setenta mil dólares!"},
+{"id": "gancho", "txt": "¡Trescientos catorce millones de dólares! Eso dijo la prensa que costaba la MOAB. ¡Y era falso!", "pausa": 1},
+{"id": "que", "txt": "MOAB: la madre de todas las bombas. Nueve metros, ¡y casi diez toneladas!", "pausa": 1.7},
+{"id": "avion", "txt": "No cabe en un caza: sale por la rampa de un avión de carga. Un paracaídas la saca, y el GPS la guía.", "pausa": 1.6},
+{"id": "suelo", "txt": "Estalla casi a ras de suelo, ¡como once toneladas de TNT!", "pausa": 3.2},
+{"id": "bunker", "txt": "¿Destruye búnkeres? ¡No! No perfora: su onda expansiva barre túneles y cuevas.", "pausa": 1.9},
+{"id": "iran", "txt": "La de Irán era otra: la MOP. ¡Y esa sí atraviesa la roca!", "pausa": 2},
+{"id": "historia", "txt": "La MOAB nació para la guerra de Irak, ¡y allí nunca se usó! Solo se ha lanzado una vez: Afganistán, abril de dos mil diecisiete.", "pausa": 1.7},
+{"id": "cod", "txt": "¿Te suena de Call of Duty? En Modern Warfare tres, veinticinco bajas sin morir, ¡y adiós al equipo rival!", "pausa": 2.4},
+{"id": "precio", "txt": "¿Y el precio real? ¡Ciento setenta mil dólares!", "pausa": 1.8},
 {"id": "cierre", "txt": "¿Qué desmontamos ahora? ¿La MOP o un caza invisible?"}
 ]

@@ -44,3 +44,10 @@ Cifras: CRS R41129 (clase Columbia, 126.400 millones $ por 12, presupuesto FY202
 Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National Archives 342-USAF-23442, gov.archives.arc.66768; `ra.mp4` empieza hacia el segundo 732) y Operation Dugout, 1960 (CEP00094 y CEP00095). Ningún plano es de la MOAB y así se rotula.
 
 Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). Uso único comprobado con noticias hasta octubre de 2026: volver a comprobar antes de publicar.
+
+## Escenas 3D
+
+`lib/tres.js` (sobre three.js, licencia MIT en `lib/three.LICENSE`) trae modelos y efectos reutilizables: bombas, avión, relieve, cielo, humo, explosión y billetes.
+Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/`. El render va por software: unos 8 minutos por video.
+`"pausa"` en `guion.json` añade segundos de silencio tras la escena, para un ritmo más lento.
+En `efectos.json` la posición puede ser un trozo de frase: el sonido sigue a esa palabra.

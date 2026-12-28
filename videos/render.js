@@ -1,9 +1,9 @@
 // node render.js <carpeta> [t1,t2,...]  -> con tiempos: capturas; sin ellos: video final
 const {chromium}=require('playwright'),{spawn,execFileSync}=require('child_process'),fs=require('fs'),path=require('path'),os=require('os')
-const d=path.resolve(process.argv[2]),shots=process.argv[3],out=process.env.OUT||os.tmpdir(),FPS=30
+const d=path.resolve(process.argv[2]),shots=process.argv[3],out=process.env.OUT||os.tmpdir(),FPS=+(process.env.FPS||30)
 const T=JSON.parse(fs.readFileSync(d+'/tiempos.json')),CL=fs.existsSync(d+'/clips.json')?JSON.parse(fs.readFileSync(d+'/clips.json')):[]
-const http=require('http').createServer((q,r)=>{const f=path.join(path.dirname(d),decodeURIComponent(q.url));fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':f.endsWith('html')?'text/html':f.endsWith('jpg')?'image/jpeg':'font/woff2'});r.end(b)})})
-;(async()=>{await new Promise(r=>http.listen(0,'127.0.0.1',r));const b=await chromium.launch()
+const http=require('http').createServer((q,r)=>{const f=path.join(path.dirname(d),decodeURIComponent(q.url));fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':f.endsWith('html')?'text/html':f.endsWith('jpg')?'image/jpeg':f.endsWith('js')?'text/javascript':'font/woff2'});r.end(b)})})
+;(async()=>{await new Promise(r=>http.listen(0,'127.0.0.1',r));const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']})
 const pg=async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.error(e);process.exit(1)});await p.goto(`http://127.0.0.1:${http.address().port}/${path.basename(d)}/escena.html`);await p.evaluate(([a,c])=>init(a,c),[T,CL]);return p}
 if(shots){const p=await pg();for(const t of shots.split(','))fs.writeFileSync(`${out}/s_${(+t).toFixed(1).padStart(4,'0')}.jpg`,Buffer.from(await p.evaluate(t=>frame(t),+t),'base64'))}
 else{const N=Math.floor(T.total*FPS),W=4,fs_=[];await Promise.all([...Array(W).keys()].map(async w=>{const p=await pg(),a=Math.floor(N*w/W),z=Math.floor(N*(w+1)/W),f=`${out}/parte${w}.mp4`;fs_[w]=f

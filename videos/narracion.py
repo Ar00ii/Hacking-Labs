@@ -33,6 +33,17 @@ dur=len(a)/SR; total=LEAD+dur+COLA
 env=np.ones(len(a)) if not VOZ else np.sqrt(np.convolve(a**2,np.ones(int(.02*SR))/int(.02*SR),'same')); alto=env>env.max()*.03
 def fin(t0,t1):  # ultimo instante con voz antes de t1
     i,j=int(max(0,t0-LEAD)*SR),int(min(dur,t1-LEAD)*SR); z=np.where(alto[i:j])[0]; return t0+(z[-1]/SR if len(z) else 0)+.08
+# pausas entre escenas ("pausa" en guion.json): silencio insertado tras la ultima palabra
+pz=[]; suma=0
+for gi,g in enumerate(G):
+    for w in words:
+        if w[0]==gi: w[3]+=suma
+    q=g.get('pausa',0)
+    if q and gi+1<len(G): c=min(w[3] for w in words if w[0]==gi+1); pz.append((max(0,c-.06-LEAD),q)); suma+=q
+tr=[]; i0=0
+for c,q in pz: j=int(c*SR); tr+=[a[i0:j],np.zeros(int(q*SR),a.dtype)]; i0=j
+a=np.concatenate(tr+[a[i0:]]); dur=len(a)/SR; total=LEAD+dur+COLA
+env=np.ones(len(a)) if not VOZ else np.sqrt(np.convolve(a**2,np.ones(int(.02*SR))/int(.02*SR),'same')); alto=env>env.max()*.03
 ch=[]; cur=[]
 for i,w in enumerate(words):
     cur.append(w); corta=w[1][-1] in ',:.?!' or i+1==len(words) or words[i+1][0]!=w[0]
@@ -42,7 +53,7 @@ for gi,g in enumerate(G):
     K=[k for k in ch if k[0][0]==gi]; T.append(dict(id=g['id'],a=round(max(0,K[0][0][3]-.12),3),caps=[[k[0][3]-.05,None,' '.join(x[1] for x in k)] for k in K]))
 T[0]['a']=0
 F=[c for x in T for c in x['caps']]
-for c,n in zip(F,F[1:]+[[LEAD+dur+.1]]): c[1]=round(min(n[0],fin(c[0],n[0])+.05),3); c[0]=round(c[0],3)
+for c,n in zip(F,F[1:]+[[LEAD+dur+.1]]): c[1]=round(min(n[0],fin(c[0],n[0])+.05,c[0]+3.2),3); c[0]=round(c[0],3)
 for x,g in zip(T,G):
     if 'caps' in g: x['caps']=g['caps']  # tiempos fijados a mano
 for x,n in zip(T,T[1:]): x['b']=n['a']
@@ -58,10 +69,10 @@ def whoosh(l):
     u=np.arange(int(l*SR))/SR; return lp(rng.normal(size=len(u)),1100)*np.sin(np.pi*u/l)**2
 def ping():
     u=np.arange(int(.7*SR))/SR; return np.sin(2*np.pi*1180*u)*np.exp(-u*8)
-S={x['id']:x for x in T}; at=lambda i,p:S[i]['a']+p*(S[i]['b']-S[i]['a'])
+S={x['id']:x for x in T}; at=lambda i,p:next(c[0] for c in S[i]['caps'] if p in c[2]) if isinstance(p,str) else S[i]['a']+p*(S[i]['b']-S[i]['a'])
 for x in T[1:]: add(x['a']-.3,whoosh(.6),.25)
 FX=dict(boom=boom,ping=ping,whoosh=lambda:whoosh(1.6))
-for e in json.load(open(d+'/efectos.json')):  # [escena, proporcion|"golpe", tipo, volumen, retardo]
+for e in json.load(open(d+'/efectos.json')):  # [escena, proporcion|"golpe"|"texto de la frase", tipo, volumen, retardo]
     add((S[e[0]]['caps'][-1][1] if e[1]=='golpe' else at(e[0],e[1]))+(e[4] if len(e)>4 else 0),FX[e[2]](),e[3])
 u=np.arange(N)/SR; dr=sum(np.sin(2*np.pi*h*u+p)*(1+.4*np.sin(2*np.pi*.07*u+p)) for h,p in((55,0),(82.5,1),(110.3,2),(164.8,4)))/4
 f+=dr*.05*np.minimum(1,u/2)*np.minimum(1,(total-u)/1.2)
