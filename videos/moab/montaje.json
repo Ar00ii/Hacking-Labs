@@ -1,0 +1,62 @@
+{
+ "fuente": [
+  "https://archive.org/details/gov.archives.arc.66768",
+  "https://archive.org/details/CEP00094",
+  "https://archive.org/details/CEP00095"
+ ],
+ "pre": "scale=640:480,",
+ "recorte": "600:440:20:18",
+ "clips": [
+  {
+   "escena": "avion",
+   "texto": "No cabe",
+   "arch": "ra.mp4",
+   "ss": 3,
+   "dur": 1.2,
+   "x": 0.5,
+   "credito": "avión C-130, EE. UU., 1955"
+  },
+  {
+   "escena": "avion",
+   "texto": "sale por la",
+   "arch": "ra.mp4",
+   "ss": 17.6,
+   "dur": 1.35,
+   "x": 0.5,
+   "credito": "avión C-130, EE. UU., 1955"
+  },
+  {
+   "escena": "suelo",
+   "texto": "de TNT!",
+   "arch": "cep4.mpg",
+   "ss": 4.2,
+   "dur": 0.58,
+   "x": 0.6,
+   "credito": "prueba con explosivos, 1960",
+   "pre": "",
+   "recorte": "600:440:20:20"
+  },
+  {
+   "escena": "historia",
+   "texto": "La MOAB nació",
+   "arch": "cep5.mpg",
+   "ss": 3,
+   "dur": 1.0,
+   "x": 0.5,
+   "credito": "prueba con explosivos, 1960",
+   "pre": "",
+   "recorte": "600:440:20:20"
+  },
+  {
+   "escena": "cierre",
+   "texto": "¿Qué",
+   "arch": "cep4.mpg",
+   "ss": 2.2,
+   "dur": 1.5,
+   "x": 0.6,
+   "credito": "prueba con explosivos, 1960",
+   "pre": "",
+   "recorte": "600:440:20:20"
+  }
+ ]
+}

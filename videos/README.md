@@ -38,3 +38,9 @@ Cifras: CSIS Missile Threat (Iron Dome) (estimación, no hay precio oficial) y C
 Imagen real: *Man and the FBM*, U.S. Navy, 1960 (misil Polaris), https://archive.org/details/330-dvic-24673. En `montaje.json`, `ss` es el segundo de la película y `desde` el segundo en que empieza cada trozo descargado (`g45.mp4`, `g265.mp4`, `g1163.mp4`, `g1312.mp4`).
 
 Cifras: CRS R41129 (clase Columbia, 126.400 millones $ por 12, presupuesto FY2025; 16 tubos), US Navy (Trident II: 30,9 M$ de 1987, unos 88 M$ con inflación; reactor sin recarga), presupuesto FY2025 (Mk 48, 4,2 M$) y NAVAIR (Tomahawk Block V, 3,64 M$).
+
+## MOAB (borrador: falta la narración de Archie)
+
+Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National Archives 342-USAF-23442, gov.archives.arc.66768; `ra.mp4` empieza hacia el segundo 732) y Operation Dugout, 1960 (CEP00094 y CEP00095). Ningún plano es de la MOAB y así se rotula.
+
+Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). Uso único comprobado con noticias hasta octubre de 2026: volver a comprobar antes de publicar.

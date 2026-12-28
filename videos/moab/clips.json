@@ -1,0 +1,37 @@
+[
+ {
+  "dir": "0",
+  "t0": 11.052,
+  "t1": 12.252,
+  "credito": "avión C-130, EE. UU., 1955",
+  "n": 39
+ },
+ {
+  "dir": "1",
+  "t0": 12.32,
+  "t1": 13.67,
+  "credito": "avión C-130, EE. UU., 1955",
+  "n": 45
+ },
+ {
+  "dir": "2",
+  "t0": 20.188,
+  "t1": 20.768,
+  "credito": "prueba con explosivos, 1960",
+  "n": 28
+ },
+ {
+  "dir": "3",
+  "t0": 29.932,
+  "t1": 30.932,
+  "credito": "prueba con explosivos, 1960",
+  "n": 33
+ },
+ {
+  "dir": "4",
+  "t0": 47.512,
+  "t1": 49.012,
+  "credito": "prueba con explosivos, 1960",
+  "n": 55
+ }
+]
