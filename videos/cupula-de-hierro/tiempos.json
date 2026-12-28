@@ -1,398 +1,408 @@
 {
- "total": 59.568571428571424,
+ "total": 65.56272108843538,
  "scenes": [
   {
    "id": "gancho",
    "a": 0.25,
-   "b": 6.178,
+   "b": 6.437,
    "caps": [
     [
      0.25,
-     1.122,
-     "Este misil cuesta"
+     1.243,
+     "¡Este misil cuesta"
     ],
     [
-     1.122,
-     2.037,
-     "unos cincuenta mil"
+     1.243,
+     2.424,
+     "cincuenta mil dólares!"
     ],
     [
-     2.037,
-     2.516,
-     "dólares."
+     2.494,
+     3.291,
+     "¿Y su trabajo?"
     ],
     [
-     2.656,
-     3.446,
-     "Y su trabajo es"
+     3.361,
+     4.456,
+     "¡Destruir un cohete"
     ],
     [
-     3.446,
-     4.369,
-     "destruir un cohete"
+     4.456,
+     4.953,
+     "casero,"
     ],
     [
-     4.369,
-     5.203,
-     "casero muchísimo"
-    ],
-    [
-     5.203,
-     5.818,
-     "más barato."
+     4.953,
+     6.147,
+     "muchísimo más barato!"
     ]
    ]
   },
   {
    "id": "piezas",
-   "a": 6.178,
-   "b": 13.105,
+   "a": 6.437,
+   "b": 14.204,
    "caps": [
     [
-     6.178,
-     6.997,
+     6.437,
+     7.282,
      "Lo llaman Cúpula"
     ],
     [
-     6.997,
-     7.558,
-     "de Hierro,"
+     7.282,
+     7.948,
+     "de Hierro..."
     ],
     [
-     7.558,
-     8.635,
-     "pero no es una cúpula."
+     8.018,
+     8.751,
+     "¡pero no es una"
     ],
     [
-     8.775,
-     9.755,
+     8.751,
+     9.158,
+     "cúpula!"
+    ],
+    [
+     9.228,
+     10.355,
      "Son tres piezas:"
     ],
     [
-     9.755,
-     10.374,
+     10.355,
+     11.067,
      "un radar,"
     ],
     [
-     10.374,
-     11.559,
-     "un centro de control"
+     11.067,
+     12.49,
+     "un centro de control,"
     ],
     [
-     11.559,
-     12.745,
-     "y varios lanzadores."
+     12.49,
+     13.914,
+     "¡y varios lanzadores!"
     ]
    ]
   },
   {
    "id": "radar",
-   "a": 13.105,
-   "b": 20.471,
+   "a": 14.204,
+   "b": 22.373,
    "caps": [
     [
-     13.105,
-     13.49,
-     "Primero,"
+     14.204,
+     14.829,
+     "¿Lo primero?"
     ],
     [
-     13.49,
-     13.91,
-     "el radar."
+     14.899,
+     15.524,
+     "¡El radar!"
     ],
     [
-     14.05,
-     15.105,
-     "Detecta el lanzamiento"
+     15.594,
+     16.912,
+     "Detecta el lanzamiento,"
     ],
     [
-     15.105,
-     15.948,
-     "y sigue al cohete"
+     16.912,
+     17.976,
+     "¡y sigue al cohete"
     ],
     [
-     15.948,
-     16.707,
-     "en pleno vuelo."
+     17.976,
+     18.888,
+     "en pleno vuelo!"
     ],
     [
-     16.847,
-     17.709,
-     "El sistema cubre"
+     18.958,
+     19.983,
+     "Cubre amenazas de"
     ],
     [
-     17.709,
-     18.615,
-     "amenazas de entre"
+     19.983,
+     20.802,
+     "entre cuatro,"
     ],
     [
-     18.615,
-     19.476,
-     "cuatro y setenta"
-    ],
-    [
-     19.476,
-     20.111,
-     "kilómetros."
+     20.802,
+     22.083,
+     "¡y setenta kilómetros!"
     ]
    ]
   },
   {
    "id": "calculo",
-   "a": 20.471,
-   "b": 24.936,
+   "a": 22.373,
+   "b": 27.916,
    "caps": [
     [
-     20.471,
-     20.875,
-     "Segundo,"
+     22.373,
+     22.984,
+     "¿Lo segundo?"
     ],
     [
-     20.875,
-     21.389,
-     "el cerebro."
+     23.054,
+     23.78,
+     "¡El cerebro!"
     ],
     [
-     21.529,
-     22.516,
+     23.85,
+     25.04,
      "Un ordenador calcula"
     ],
     [
-     22.516,
-     23.331,
-     "la trayectoria y"
+     25.04,
+     25.971,
+     "la trayectoria,"
     ],
     [
-     23.331,
-     24.147,
-     "predice dónde va"
+     25.971,
+     26.954,
+     "¡y predice dónde"
     ],
     [
-     24.147,
-     24.576,
-     "a caer."
+     26.954,
+     27.626,
+     "va a caer!"
     ]
    ]
   },
   {
    "id": "campo",
-   "a": 24.936,
-   "b": 29.633,
+   "a": 27.916,
+   "b": 32.514,
    "caps": [
     [
-     24.936,
-     25.975,
-     "Y aquí está el truco."
+     27.916,
+     28.651,
+     "¡Y aquí viene el"
     ],
     [
-     26.115,
-     26.94,
-     "Si va a caer en"
+     28.651,
+     28.999,
+     "truco!"
     ],
     [
-     26.94,
-     27.766,
-     "un campo vacío,"
+     29.069,
+     29.772,
+     "¿Que va a caer en"
     ],
     [
-     27.766,
-     28.408,
-     "no dispara."
+     29.772,
+     30.404,
+     "un campo vacío?"
     ],
     [
-     28.548,
-     29.273,
+     30.474,
+     31.355,
+     "¡No dispara!"
+    ],
+    [
+     31.425,
+     32.224,
      "Lo deja caer."
     ]
    ]
   },
   {
    "id": "disparo",
-   "a": 29.633,
-   "b": 34.706,
+   "a": 32.514,
+   "b": 38.313,
    "caps": [
     [
-     29.633,
-     30.501,
-     "Pero si va hacia"
+     32.514,
+     33.239,
+     "¿Y si va hacia una"
     ],
     [
-     30.501,
-     31.141,
-     "una ciudad,"
+     33.239,
+     33.585,
+     "ciudad?"
     ],
     [
-     31.141,
-     32.192,
-     "sale el interceptor:"
+     33.655,
+     34.754,
+     "¡Sale el interceptor!"
     ],
     [
-     32.192,
-     32.74,
-     "el Tamir."
+     34.824,
+     35.8,
+     "Se llama Tamir,"
     ],
     [
-     32.88,
-     33.729,
-     "Cada lanzador lleva"
+     35.8,
+     36.83,
+     "¡y cada lanzador"
     ],
     [
-     33.729,
-     34.346,
-     "hasta veinte."
+     36.83,
+     38.023,
+     "lleva hasta veinte!"
     ]
    ]
   },
   {
    "id": "impacto",
-   "a": 34.706,
-   "b": 42.662,
+   "a": 38.313,
+   "b": 47.348,
    "caps": [
     [
-     34.706,
-     35.581,
+     38.313,
+     39.296,
      "El radar lo guía"
     ],
     [
-     35.581,
-     36.501,
-     "durante el vuelo,"
+     39.296,
+     39.917,
+     "en vuelo,"
     ],
     [
-     36.501,
-     37.421,
-     "y al final usa su"
+     39.917,
+     40.849,
+     "¡y al final usa"
     ],
     [
-     37.421,
-     38.204,
-     "propio sensor."
+     40.849,
+     41.884,
+     "su propio sensor!"
     ],
     [
-     38.344,
-     39.393,
-     "No necesita chocar:"
+     41.954,
+     42.672,
+     "¿Y sabes qué?"
     ],
     [
-     39.393,
-     40.299,
-     "estalla al lado,"
+     42.742,
+     43.839,
+     "¡No necesita chocar!"
     ],
     [
-     40.299,
-     41.205,
-     "y los fragmentos"
+     43.909,
+     44.874,
+     "Explota al lado,"
     ],
     [
-     41.205,
-     42.302,
-     "destruyen el cohete."
+     44.874,
+     45.89,
+     "¡y los fragmentos"
+    ],
+    [
+     45.89,
+     47.058,
+     "destruyen el cohete!"
     ]
    ]
   },
   {
    "id": "coste",
-   "a": 42.662,
-   "b": 51.083,
+   "a": 47.348,
+   "b": 56.473,
    "caps": [
     [
-     42.662,
-     43.468,
+     47.348,
+     48.158,
      "¿Y cuánto cuesta?"
     ],
     [
-     43.608,
-     44.431,
-     "Entre cuarenta y"
+     48.228,
+     49.052,
+     "¡Entre cuarenta"
     ],
     [
-     44.431,
-     45.471,
-     "cincuenta mil dólares"
+     49.052,
+     49.875,
+     "y cincuenta mil"
     ],
     [
-     45.471,
-     46.294,
-     "por interceptor."
+     49.875,
+     50.79,
+     "dólares cada uno!"
     ],
     [
-     46.434,
-     47.249,
+     50.86,
+     51.833,
      "Y solo hasta dos"
     ],
     [
-     47.249,
-     47.892,
+     51.833,
+     52.6,
      "mil catorce,"
     ],
     [
-     47.892,
-     48.75,
+     52.6,
+     53.624,
      "Estados Unidos ya"
     ],
     [
-     48.75,
-     49.565,
-     "había puesto más"
+     53.624,
+     54.443,
+     "había puesto,"
     ],
     [
-     49.565,
-     50.723,
-     "de novecientos millones."
+     54.443,
+     55.569,
+     "¡más de novecientos"
+    ],
+    [
+     55.569,
+     56.183,
+     "millones!"
     ]
    ]
   },
   {
    "id": "balanza",
-   "a": 51.083,
-   "b": 54.912,
+   "a": 56.473,
+   "b": 60.411,
    "caps": [
     [
-     51.083,
-     52.126,
-     "Ese es su gran problema."
+     56.473,
+     57.414,
+     "¿El gran problema?"
     ],
     [
-     52.266,
-     53.342,
-     "Atacar sale barato."
+     57.484,
+     58.49,
+     "Atacar es barato."
     ],
     [
-     53.482,
-     54.058,
-     "Defenderse,"
+     58.56,
+     59.432,
+     "¡Pero defenderse"
     ],
     [
-     54.058,
-     54.552,
-     "carísimo."
+     59.432,
+     60.121,
+     "es carísimo!"
     ]
    ]
   },
   {
    "id": "cierre",
-   "a": 54.912,
-   "b": 59.569,
+   "a": 60.411,
+   "b": 65.563,
    "caps": [
     [
-     54.912,
-     55.575,
+     60.411,
+     61.174,
      "¿Qué desmontamos"
     ],
     [
-     55.575,
-     55.89,
+     61.174,
+     61.536,
      "ahora?"
     ],
     [
-     56.03,
-     57.0,
-     "¿Un submarino nuclear,"
+     61.606,
+     62.673,
+     "¿Un submarino nuclear?"
     ],
     [
-     57.0,
-     58.009,
-     "o una bomba antibúnker?"
+     62.743,
+     64.073,
+     "¡O una bomba antibúnker!"
     ]
    ]
   }

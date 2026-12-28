@@ -6,7 +6,7 @@
 - `render.js`: render a MP4 vertical 1080x1920
 
 ```bash
-python audio.py cupula-de-hierro <carpeta_modelo_supertonic> 7
+python audio.py cupula-de-hierro <carpeta_modelo_supertonic> 5
 ```
 
 ```bash

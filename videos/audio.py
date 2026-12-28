@@ -1,12 +1,12 @@
 """Voz (Supertonic 3) + efectos sintetizados. Uso: python audio.py <carpeta_video> <carpeta_modelo> [voz 0-9]"""
 import sys,json,re,numpy as np,soundfile as sf
 import voz
-d,m=sys.argv[1:3]; sid=int(sys.argv[3]) if len(sys.argv)>3 else 7; k=voz.carga(m); SR=k.sample_rate
+d,m=sys.argv[1:3]; sid=int(sys.argv[3]) if len(sys.argv)>3 else 5; k=voz.carga(m); SR=k.sample_rate
 G=json.load(open(d+'/guion.json')); t=.25; parts=[]; T=[]
 for g in G:
     start=t; caps=[]
     for s in re.findall(r'[^.?!]+[.?!]+',g['txt']):
-        a=np.array(voz.habla(k,s.strip(),sid,1.0,20).samples)
+        a=voz.expresiva(k,s.strip().replace('Tamir','Tamír'),sid)
         nz=np.where(np.abs(a)>.012)[0]; a=a[max(0,nz[0]-int(.02*SR)):nz[-1]+int(.08*SR)]; a=a*(.09/np.sqrt(np.mean(a**2)))
         L=len(a)/SR; parts.append((t,a)); ch=[]; cur=[]
         for w in s.split():
@@ -16,7 +16,7 @@ for g in G:
         n=sum(len(c)+3 for c in ch); x=t
         for c in ch:
             q=L*(len(c)+3)/n; caps.append([round(x,3),round(x+q,3),c]); x+=q
-        t+=L+.14
+        t+=L+.07
     t+=.22; T.append(dict(id=g['id'],a=round(start,3),b=round(t,3),caps=caps))
 total=t+1.2; T[-1]['b']=round(total,3)
 N=int(total*SR); v=np.zeros(N); f=np.zeros(N); rng=np.random.default_rng(4)
