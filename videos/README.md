@@ -45,10 +45,16 @@ Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National 
 
 Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). Uso único comprobado con noticias hasta octubre de 2026: volver a comprobar antes de publicar.
 
+## Typhoon (borrador: falta la narración)
+
+Imagen real actual, dominio público (DVIDS, Departamento de Defensa de EE. UU.; `arch` es el número de `dvidshub.net/video/<número>`): USS Hartford 2018 (589398), USS Pasadena 2022 (834520), Trident II 2016 (1009260), USS Pennsylvania 2021 (780040), USS Toledo 2020 (742094). Ninguno es un Typhoon y así se rotula. `alto` en `montaje.json` trabaja los clips en HD.
+
+Datos (fuentes secundarias, consultadas en diciembre de 2026): 48.000 t, 175 m, 20 misiles, 160 tripulantes, 120 días, sauna y piscina (Wikipedia, The National Interest, GlobalSecurity, 19FortyFive); dos cascos de presión; hielo de unos 2,5 m (TheCollector); R-39: 84 t, 16,1 m, 10 cabezas, 8.300 km (Wikipedia, GlobalSecurity); último retirado en febrero de 2023 (Wikipedia, TWZ); modernizar uno costaba como dos Borei (Marina rusa, 2012, citada por Wikipedia); ocho Borei en servicio (Army Recognition, Jamestown, 2026); primer Columbia, unos 15.000 M$ con diseño (Naval News, noviembre de 2026).
+
 ## Escenas 3D
 
 `lib/tres.js` (sobre three.js, licencia MIT en `lib/three.LICENSE`) trae modelos y efectos reutilizables: bombas, avión, relieve, cielo, humo, explosión y billetes.
-`lib/mar.js` añade lo naval: mar con olas, vista submarina, submarino, torpedo, Tomahawk, Trident, barco que se parte, columna de agua y Tierra.
+`lib/mar.js` añade lo naval: mar con olas, vista submarina, submarino, torpedo, Tomahawk, Trident, barco que se parte, columna de agua, Tierra, Typhoon (`typhoon()`, a escala 1:12,5 m), misil R-39 y submarino moderno.
 Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/` y `submarino-nuclear/`. El render va por software: unos 8 minutos por video; `TROZO=a,b` rehace solo esos segundos.
 `"pausa"` en `guion.json` añade segundos de silencio tras la escena, para un ritmo más lento.
 En `efectos.json` la posición puede ser un trozo de frase: el sonido sigue a esa palabra.

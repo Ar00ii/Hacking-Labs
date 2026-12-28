@@ -1,7 +1,7 @@
 // Modelos y escenas 3D (three.js) para los videos. Todo es determinista: depende solo del tiempo.
 import * as T from './three.module.min.js'
 const W=720,H=1280,TAU=Math.PI*2,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),L=(a,b,p)=>a+(b-a)*p,sm=x=>{x=cl(x);return x*x*(3-2*x)}
-const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;R.localClippingEnabled=true
 const h2=(x,y)=>{let n=Math.imul(x|0,0x27d4eb2d)^Math.imul((y|0)+0x3c6ef,0x165667b1);n^=n>>>15;n=Math.imul(n,0x2c1b3c6d);n^=n>>>12;n=Math.imul(n,0x297a2d39);n^=n>>>15;return(n>>>0)/4294967296},rn=i=>h2(i,77)
 const vn=(x,y,per)=>{let a=Math.floor(x),b=Math.floor(y),u=x-a,v=y-b;u=u*u*(3-2*u);v=v*v*(3-2*v);const m=per?q=>((q%per)+per)%per:q=>q;return L(L(h2(m(a),m(b)),h2(m(a+1),m(b)),u),L(h2(m(a),m(b+1)),h2(m(a+1),m(b+1)),u),v)}
 const fbm=(x,y,o=5,per=0)=>{let s=0,a=.5,n=0;for(let i=0;i<o;i++){s+=a*vn(x,y,per);n+=a;x*=2;y*=2;if(per)per*=2;a*=.5}return s/n}

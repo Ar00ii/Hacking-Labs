@@ -1,0 +1,14 @@
+[
+{"id": "gancho", "txt": "¡Cuarenta y ocho mil toneladas! El submarino más grande jamás construido: ¡el Typhoon!", "pausa": 0.7},
+{"id": "talla", "txt": "Mide ciento setenta y cinco metros, ¡más que un campo y medio de fútbol!", "pausa": 0.7},
+{"id": "peso", "txt": "El nuevo submarino de Estados Unidos mide casi lo mismo, ¡y pesa menos de la mitad!", "pausa": 0.8},
+{"id": "cascos", "txt": "¿El truco? Por dentro son dos submarinos, uno al lado del otro, ¡con dos reactores nucleares!", "pausa": 0.9},
+{"id": "vida", "txt": "Ciento sesenta marineros, ciento veinte días sin salir. Por eso lleva sauna, ¡y hasta piscina!", "pausa": 0.9},
+{"id": "hielo", "txt": "Se esconde bajo el Ártico. Y para subir, ¡rompe hasta dos metros y medio de hielo!", "pausa": 3.4},
+{"id": "misiles", "txt": "Delante lleva veinte misiles, de ochenta y cuatro toneladas. Cada uno, con diez cabezas nucleares: ¡doscientas en total!", "pausa": 0.9},
+{"id": "salva", "txt": "Salen entre el hielo, ¡y llegan a ocho mil trescientos kilómetros!", "pausa": 1.3},
+{"id": "hoy", "txt": "¿Y hoy? El último se retiró en dos mil veintitrés. Modernizar uno costaba lo mismo, ¡que construir dos nuevos!", "pausa": 0.8},
+{"id": "relevo", "txt": "Su relevo es el Borei. Rusia ya tiene ocho en servicio.", "pausa": 0.7},
+{"id": "eeuu", "txt": "Y Estados Unidos responde con el Columbia. ¿El primero? ¡Quince mil millones de dólares!", "pausa": 1.1},
+{"id": "cierre", "txt": "¿Qué desmontamos ahora? ¿Una bomba antibúnker o un caza invisible?"}
+]

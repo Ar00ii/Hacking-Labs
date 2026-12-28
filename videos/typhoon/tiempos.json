@@ -1,0 +1,414 @@
+{
+ "total": 92.636,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.284,
+     "¡Cuarenta y ocho"
+    ],
+    [
+     1.284,
+     2.6,
+     "mil toneladas!"
+    ],
+    [
+     2.6,
+     3.812,
+     "El submarino más"
+    ],
+    [
+     3.812,
+     5.82,
+     "grande jamás construido:"
+    ],
+    [
+     5.82,
+     7.602,
+     "¡el Typhoon!"
+    ]
+   ],
+   "b": 7.532
+  },
+  {
+   "id": "talla",
+   "a": 7.532,
+   "caps": [
+    [
+     7.602,
+     9.048,
+     "Mide ciento setenta"
+    ],
+    [
+     9.048,
+     10.264,
+     "y cinco metros,"
+    ],
+    [
+     10.264,
+     11.438,
+     "¡más que un campo"
+    ],
+    [
+     11.438,
+     13.69,
+     "y medio de fútbol!"
+    ]
+   ],
+   "b": 13.62
+  },
+  {
+   "id": "peso",
+   "a": 13.62,
+   "caps": [
+    [
+     13.69,
+     15.058,
+     "El nuevo submarino"
+    ],
+    [
+     15.058,
+     16.348,
+     "de Estados Unidos"
+    ],
+    [
+     16.348,
+     17.838,
+     "mide casi lo mismo,"
+    ],
+    [
+     17.838,
+     18.934,
+     "¡y pesa menos de"
+    ],
+    [
+     18.934,
+     20.66,
+     "la mitad!"
+    ]
+   ],
+   "b": 20.59
+  },
+  {
+   "id": "cascos",
+   "a": 20.59,
+   "caps": [
+    [
+     20.66,
+     21.586,
+     "¿El truco?"
+    ],
+    [
+     21.586,
+     22.916,
+     "Por dentro son dos"
+    ],
+    [
+     22.916,
+     23.896,
+     "submarinos,"
+    ],
+    [
+     23.896,
+     24.992,
+     "uno al lado del"
+    ],
+    [
+     24.992,
+     25.504,
+     "otro,"
+    ],
+    [
+     25.504,
+     26.794,
+     "¡con dos reactores"
+    ],
+    [
+     26.794,
+     28.736,
+     "nucleares!"
+    ]
+   ],
+   "b": 28.666
+  },
+  {
+   "id": "vida",
+   "a": 28.666,
+   "caps": [
+    [
+     28.736,
+     30.732,
+     "Ciento sesenta marineros,"
+    ],
+    [
+     30.732,
+     32.1,
+     "ciento veinte días"
+    ],
+    [
+     32.1,
+     33.104,
+     "sin salir."
+    ],
+    [
+     33.104,
+     34.672,
+     "Por eso lleva sauna,"
+    ],
+    [
+     34.672,
+     37.006,
+     "¡y hasta piscina!"
+    ]
+   ],
+   "b": 36.936
+  },
+  {
+   "id": "hielo",
+   "a": 36.936,
+   "caps": [
+    [
+     37.006,
+     38.14,
+     "Se esconde bajo"
+    ],
+    [
+     38.14,
+     39.144,
+     "el Ártico."
+    ],
+    [
+     39.144,
+     40.204,
+     "Y para subir,"
+    ],
+    [
+     40.204,
+     41.338,
+     "¡rompe hasta dos"
+    ],
+    [
+     41.338,
+     42.59,
+     "metros y medio de"
+    ],
+    [
+     42.59,
+     45.79,
+     "hielo!"
+    ]
+   ],
+   "b": 46.65
+  },
+  {
+   "id": "misiles",
+   "a": 46.65,
+   "caps": [
+    [
+     46.72,
+     48.244,
+     "Delante lleva veinte"
+    ],
+    [
+     48.244,
+     48.99,
+     "misiles,"
+    ],
+    [
+     48.99,
+     50.398,
+     "de ochenta y cuatro"
+    ],
+    [
+     50.398,
+     51.44,
+     "toneladas."
+    ],
+    [
+     51.44,
+     52.226,
+     "Cada uno,"
+    ],
+    [
+     52.226,
+     53.438,
+     "con diez cabezas"
+    ],
+    [
+     53.438,
+     54.43,
+     "nucleares:"
+    ],
+    [
+     54.43,
+     57.076,
+     "¡doscientas en total!"
+    ]
+   ],
+   "b": 57.006
+  },
+  {
+   "id": "salva",
+   "a": 57.006,
+   "caps": [
+    [
+     57.076,
+     58.722,
+     "Salen entre el hielo,"
+    ],
+    [
+     58.722,
+     59.818,
+     "¡y llegan a ocho"
+    ],
+    [
+     59.818,
+     60.99,
+     "mil trescientos"
+    ],
+    [
+     60.99,
+     63.41,
+     "kilómetros!"
+    ]
+   ],
+   "b": 63.34
+  },
+  {
+   "id": "hoy",
+   "a": 63.34,
+   "caps": [
+    [
+     63.41,
+     64.102,
+     "¿Y hoy?"
+    ],
+    [
+     64.102,
+     65.51,
+     "El último se retiró"
+    ],
+    [
+     65.51,
+     67.374,
+     "en dos mil veintitrés."
+    ],
+    [
+     67.374,
+     69.054,
+     "Modernizar uno costaba"
+    ],
+    [
+     69.054,
+     69.84,
+     "lo mismo,"
+    ],
+    [
+     69.84,
+     71.13,
+     "¡que construir dos"
+    ],
+    [
+     71.13,
+     72.738,
+     "nuevos!"
+    ]
+   ],
+   "b": 72.668
+  },
+  {
+   "id": "relevo",
+   "a": 72.668,
+   "caps": [
+    [
+     72.738,
+     73.834,
+     "Su relevo es el"
+    ],
+    [
+     73.834,
+     74.564,
+     "Borei."
+    ],
+    [
+     74.564,
+     75.972,
+     "Rusia ya tiene ocho"
+    ],
+    [
+     75.972,
+     77.832,
+     "en servicio."
+    ]
+   ],
+   "b": 77.762
+  },
+  {
+   "id": "eeuu",
+   "a": 77.762,
+   "caps": [
+    [
+     77.832,
+     79.044,
+     "Y Estados Unidos"
+    ],
+    [
+     79.044,
+     80.178,
+     "responde con el"
+    ],
+    [
+     80.178,
+     81.142,
+     "Columbia."
+    ],
+    [
+     81.142,
+     82.224,
+     "¿El primero?"
+    ],
+    [
+     82.224,
+     83.67,
+     "¡Quince mil millones"
+    ],
+    [
+     83.67,
+     85.852,
+     "de dólares!"
+    ]
+   ],
+   "b": 85.782
+  },
+  {
+   "id": "cierre",
+   "a": 85.782,
+   "caps": [
+    [
+     85.852,
+     87.024,
+     "¿Qué desmontamos"
+    ],
+    [
+     87.024,
+     87.754,
+     "ahora?"
+    ],
+    [
+     87.754,
+     89.278,
+     "¿Una bomba antibúnker"
+    ],
+    [
+     89.278,
+     91.136,
+     "o un caza invisible?"
+    ]
+   ],
+   "b": 92.636
+  }
+ ]
+}
