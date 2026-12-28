@@ -20,11 +20,11 @@ if VOZ:
         for k in range(n): hx[i+k]=W[j+k][1]
     print('coincidencia guion/audio: %.1f%%'%(100*m.ratio()))
 else:
-    SR=44100; t=LEAD  # ritmo medio de Archie: letras + pausas de puntuacion
+    SR=44100; t=LEAD  # ritmo medio de la voz: letras + pausas de puntuacion
     for w in words:
         n=len(nor(w[1]))
-        for q in range(n): hx[w[2]+q]=t+q*.062
-        t+=n*.062+.03+{',':.16,':':.25,'.':.3,'?':.3,'!':.3}.get(w[1][-1],0)
+        for q in range(n): hx[w[2]+q]=t+q*.078
+        t+=n*.078+.04+{',':.16,':':.25,'.':.3,'?':.3,'!':.3}.get(w[1][-1],0)
     a=np.zeros(int((t-LEAD)*SR),'float32')
 ok=[i for i,x in enumerate(hx) if x is not None]
 tm=np.interp(range(len(C)),ok,[hx[i] for i in ok])

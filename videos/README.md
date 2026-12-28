@@ -31,7 +31,7 @@ Imagen real: U.S. Army AMCOM (misil Patriot), https://archive.org/details/patrio
 
 Cifras: CSIS Missile Threat (Iron Dome) (estimación, no hay precio oficial) y CRS RL33222 (más de 6.000 millones $ de EE. UU.).
 
-## Submarino nuclear (borrador: falta la narración de Archie)
+## Submarino nuclear (borrador: falta la narración)
 
 `python narracion.py submarino-nuclear` sin audio estima los tiempos; con la narración grabada los ajusta a la voz. Las animaciones y los clips van enganchados a las palabras del guion.
 
@@ -39,7 +39,7 @@ Imagen real: *Man and the FBM*, U.S. Navy, 1960 (misil Polaris), https://archive
 
 Cifras: CRS R41129 (clase Columbia, 126.400 millones $ por 12, presupuesto FY2025; 16 tubos), US Navy (Trident II: 30,9 M$ de 1987, unos 88 M$ con inflación; reactor sin recarga), presupuesto FY2025 (Mk 48, 4,2 M$) y NAVAIR (Tomahawk Block V, 3,64 M$).
 
-## MOAB (borrador: falta la narración de Archie)
+## MOAB (narración: voz «Mark - Warm, Calm Narrator» de ElevenLabs)
 
 Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National Archives 342-USAF-23442, gov.archives.arc.66768; `ra.mp4` empieza hacia el segundo 732) y Operation Dugout, 1960 (CEP00094 y CEP00095). Ningún plano es de la MOAB y así se rotula.
 
@@ -48,6 +48,7 @@ Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmien
 ## Escenas 3D
 
 `lib/tres.js` (sobre three.js, licencia MIT en `lib/three.LICENSE`) trae modelos y efectos reutilizables: bombas, avión, relieve, cielo, humo, explosión y billetes.
-Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/`. El render va por software: unos 8 minutos por video.
+`lib/mar.js` añade lo naval: mar con olas, vista submarina, submarino, torpedo, Tomahawk, Trident, barco que se parte, columna de agua y Tierra.
+Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/` y `submarino-nuclear/`. El render va por software: unos 8 minutos por video; `TROZO=a,b` rehace solo esos segundos.
 `"pausa"` en `guion.json` añade segundos de silencio tras la escena, para un ritmo más lento.
 En `efectos.json` la posición puede ser un trozo de frase: el sonido sigue a esa palabra.
