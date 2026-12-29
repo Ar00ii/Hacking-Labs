@@ -1,37 +1,30 @@
 [
  {
   "dir": "0",
-  "t0": 28.736,
-  "t1": 30.636,
-  "credito": "sala de control, USS Hartford, 2018",
-  "n": 61
+  "t0": 82.566,
+  "t1": 84.966,
+  "credito": "interior del USS Hartford, 2018",
+  "n": 76
  },
  {
   "dir": "1",
-  "t0": 44.89,
-  "t1": 47.19,
-  "credito": "USS Pasadena, Ártico, 2022",
-  "n": 70
+  "t0": 95.762,
+  "t1": 97.662,
+  "credito": "submarino nuclear de EE. UU., 2021",
+  "n": 59
  },
  {
   "dir": "2",
-  "t0": 59.018,
-  "t1": 60.618,
-  "credito": "misil Trident II, US Navy, 2016",
-  "n": 51
+  "t0": 111.382,
+  "t1": 112.782,
+  "credito": "sala de control, USS Indiana, 2018",
+  "n": 45
  },
  {
   "dir": "3",
-  "t0": 77.832,
-  "t1": 79.832,
-  "credito": "USS Pennsylvania, 2021",
-  "n": 63
- },
- {
-  "dir": "4",
-  "t0": 85.852,
-  "t1": 87.752,
-  "credito": "USS Toledo, Ártico, 2020",
-  "n": 60
+  "t0": 169.352,
+  "t1": 171.252,
+  "credito": "USS Pasadena, Ártico, 2022",
+  "n": 58
  }
 ]

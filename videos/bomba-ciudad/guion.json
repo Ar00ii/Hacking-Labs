@@ -1,41 +1,56 @@
 [
  {
-  "id": "gancho",
-  "txt": "¿Cuántas bombas nucleares hacen falta para arrasar una gran ciudad? La respuesta da miedo.",
+  "id": "e1",
+  "txt": "¿Cuántas bombas nucleares hacen falta para acabar con una gran ciudad? La respuesta da miedo, y se entiende mejor si vemos qué pasa, segundo a segundo.",
   "pausa": 0.8
  },
  {
-  "id": "hiroshima",
-  "txt": "Empecemos por Hiroshima. Una sola bomba, de quince kilotones, ¡y la ciudad quedó destruida!",
+  "id": "e2",
+  "txt": "Una bomba normal rompe moléculas. Una nuclear parte el corazón de los átomos, y ahí hay millones de veces más energía. Por eso cabe tanto en tan poco.",
   "pausa": 0.8
  },
  {
-  "id": "moderna",
-  "txt": "Hoy, una cabeza moderna suele tener entre cien y quinientos. ¡Hasta más de treinta veces más!",
+  "id": "e3",
+  "txt": "Primero llega la luz. En menos de un segundo aparece una bola de fuego, más caliente que la superficie del sol. Provoca quemaduras a kilómetros.",
   "pausa": 0.8
  },
  {
-  "id": "area",
-  "txt": "Con cien kilotones, casi todas las casas caerían en unos treinta kilómetros cuadrados. ¡Más de cuatro mil campos de fútbol!",
+  "id": "e4",
+  "txt": "Después llega el golpe. El aire sale empujado como una pared, y tira edificios. Si ves el destello, el ruido tarda unos segundos, igual que en una tormenta.",
   "pausa": 0.8
  },
  {
-  "id": "respuesta",
-  "txt": "Así que la respuesta es: ¡una! Una basta para que una ciudad deje de funcionar. Sin hospitales, sin luz y sin agua.",
+  "id": "e5",
+  "txt": "Luego, el aire vuelve hacia dentro y sube. Así nace el hongo: el aire caliente sube como un globo, y arrastra polvo.",
   "pausa": 0.8
  },
  {
-  "id": "zar",
-  "txt": "Y la mayor de la historia, la Bomba del Zar, llegó a cincuenta megatones. ¡Más de tres mil Hiroshimas!",
+  "id": "e6",
+  "txt": "Ese polvo se vuelve radiactivo y cae con el viento. Es más peligroso las primeras horas, y va perdiendo fuerza cada día.",
   "pausa": 0.8
  },
  {
-  "id": "mundo",
-  "txt": "¿Y cuántas hay en el mundo? ¡Doce mil ciento ochenta y siete! Casi nueve de cada diez son de Rusia o de Estados Unidos.",
+  "id": "e7",
+  "txt": "En Hiroshima bastó una sola bomba, de quince kilotones. Las de hoy suelen tener entre cien y quinientos.",
   "pausa": 0.8
  },
  {
-  "id": "cierre",
+  "id": "e8",
+  "txt": "Con cien, casi todas las casas caerían en unos treinta kilómetros cuadrados. ¡Más de cuatro mil campos de fútbol!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e9",
+  "txt": "Una gran ciudad es más grande que eso. Pero sin hospitales, sin luz y sin agua, deja de funcionar entera. Así que la respuesta es: ¡una!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e10",
+  "txt": "Y en el mundo hay doce mil ciento ochenta y siete. Casi nueve de cada diez son de Rusia, o de Estados Unidos.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e11",
   "txt": "¿Deberían desaparecer todas? Te leo en comentarios.",
   "pausa": 0.8
  }

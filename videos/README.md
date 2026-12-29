@@ -31,6 +31,14 @@ Imagen real: U.S. Army AMCOM (misil Patriot), https://archive.org/details/patrio
 
 Cifras: CSIS Missile Threat (Iron Dome) (estimación, no hay precio oficial) y CRS RL33222 (más de 6.000 millones $ de EE. UU.).
 
+## Norma para todos los guiones
+
+1. Un vídeo = un solo modelo. No se salta a otro a mitad (solo comparaciones de una frase).
+2. Lo principal es el funcionamiento: qué hace cada parte, en orden de causa y efecto (qué entra, qué pasa, qué sale).
+3. Cada idea tiene tiempo para entenderse: una pieza por escena, señalada en la animación. Nada de listas de datos.
+4. Los números solo entran si ayudan a entender algo, siempre comprobados.
+5. Lenguaje sencillo; el término técnico se dice y se explica.
+
 ## Submarino nuclear (borrador: falta la narración)
 
 `python narracion.py submarino-nuclear` sin audio estima los tiempos; con la narración grabada los ajusta a la voz. Las animaciones y los clips van enganchados a las palabras del guion.
@@ -45,11 +53,17 @@ Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National 
 
 Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). Uso único comprobado con noticias hasta octubre de 2026: volver a comprobar antes de publicar.
 
-## Typhoon (borrador: falta la narración)
+## Typhoon (borrador técnico: falta la narración)
 
-Imagen real actual, dominio público (DVIDS, Departamento de Defensa de EE. UU.; `arch` es el número de `dvidshub.net/video/<número>`): USS Hartford 2018 (589398), USS Pasadena 2022 (834520), Trident II 2016 (1009260), USS Pennsylvania 2021 (780040), USS Toledo 2020 (742094). Ninguno es un Typhoon y así se rotula. `alto` en `montaje.json` trabaja los clips en HD.
+Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, reactor, generador de vapor, turbina, oxígeno, sonar, torpedos, misiles, disparo, hielo y escape.
 
-Datos (fuentes secundarias, consultadas en diciembre de 2026): 48.000 t, 175 m, 20 misiles, 160 tripulantes, 120 días, sauna y piscina (Wikipedia, The National Interest, GlobalSecurity, 19FortyFive); dos cascos de presión; hielo de unos 2,5 m (TheCollector); R-39: 84 t, 16,1 m, 10 cabezas, 8.300 km (Wikipedia, GlobalSecurity); último retirado en febrero de 2023 (Wikipedia, TWZ); modernizar uno costaba como dos Borei (Marina rusa, 2012, citada por Wikipedia); ocho Borei en servicio (Army Recognition, Jamestown, 2026); primer Columbia, unos 15.000 M$ con diseño (Naval News, noviembre de 2026).
+- 20 misiles R-39 (84 t, 16 m, 10 cabezas), 6 tubos y 22 armas, dos OK-650, 160 tripulantes: Wikipedia, GlobalSecurity, NTI.
+- Autonomía: 120 días (Wikipedia); fuentes rusas citan 180. Dos cámaras de rescate junto a la torre para toda la tripulación, hielo de 2,5 m: fuentes rusas.
+- Goma antisonar, unas 800 t: GlobalSecurity. Hélices en anillo, protección contra el hielo: USNI.
+- Reactor de agua a presión y circuito secundario: US Navy (NNPO). Oxígeno por electrólisis: HowStuffWorks, Marine Insight.
+- Lanzamiento con gas y motor encendido fuera: conocimiento general del R-39, sin fuente primaria consultada.
+- La planta 3D es un esquema simplificado, no un plano.
+- Clips reales (DVIDS, dominio público; ninguno es un Typhoon y así se rotula): 589398, 627423, 780040, 834520.
 
 ## Status-6 / Poseidón (borrador: falta la narración)
 
@@ -64,10 +78,10 @@ Datos (fuentes secundarias, consultadas en diciembre de 2026): 48.000 t, 175 m, 
 | Carpeta | Fuentes |
 |---|---|
 | `icbm` | Ficha de la USAF (Mach 23, 1.120 km, 400 misiles); Sentinel hasta 185.000 M$: Breaking Defense, dic. 2026 |
-| `dron-vs-tanque` | Abrams SEPv3 ~24 M$ (exportación, paquete); pérdidas en Ucrania: Asia Times, 2026, estimación. 24 M / 500 = 48.000 |
+| `dron-fpv` | Abrams SEPv3 ~24 M$ (exportación, paquete); pérdidas en Ucrania: Asia Times, 2026, estimación. 24 M / 500 = 48.000 |
 | `bomba-ciudad` | SIPRI 2026 (12.187 cabezas); radio de 5 psi con 100 kt ~3 km = ~30 km2; Bomba del Zar 50 Mt |
-| `blindados-minas` | CRS RS22707 (bajas: MRAP 6 %, Humvee blindado 22 %); JLTV ~400.000 $ |
-| `tanques-precio` | Medias de contrato: K2 Polonia ~18,7 M$, Abrams ~24 M$, Leopard 2A8 Noruega 1.900 M$ / 54 |
+| `blindado-uve` | CRS RS22707 (bajas: MRAP 6 %, Humvee blindado 22 %); JLTV ~400.000 $ |
+| `leopard-2a8` | Contrato de Noruega: 1.900 M$ / 54 tanques. Trophy de serie (Janes, Shephard). Motor: 1.500 CV, alguna fuente dice 1.600 |
 
 ## Escenas 3D
 

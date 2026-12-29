@@ -1,0 +1,57 @@
+[
+ {
+  "id": "e1",
+  "txt": "Un torpedo con motor nuclear, tan largo como un vagón de tren. Se llama Poseidón, o Status seis. Vamos a ver cómo funciona.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e2",
+  "txt": "Un torpedo normal lleva combustible, o baterías, y a los cincuenta kilómetros se queda sin fuerza. Este lleva dentro un reactor pequeño. Por eso, puede cruzar un océano entero.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e3",
+  "txt": "¿Cómo se lanza? Viaja dentro de un submarino gigante. Un motor de arranque lo empuja fuera. Y cuando ya está lejos, enciende el reactor.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e4",
+  "txt": "El reactor calienta un líquido, ese calor hace vapor, y el vapor mueve la hélice. No necesita aire, así que nunca tiene que subir.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e5",
+  "txt": "Navega solo, sin nadie a los mandos. Un ordenador lleva la cuenta de cada giro y de cada metro, porque ahí abajo no llega el GPS.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e6",
+  "txt": "Y baja a unos mil metros. La mayoría de submarinos no pasa de quinientos. Por eso es tan difícil alcanzarlo.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e7",
+  "txt": "Pero tiene un punto débil: ¡el ruido! Si corre mucho, la hélice hace burbujas que se oyen a kilómetros. Si quiere esconderse, tiene que ir despacio.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e8",
+  "txt": "¿Y el famoso tsunami? La explosión levanta una columna de agua enorme, y olas muy altas cerca. Pero pierden fuerza al alejarse, porque la bomba empuja un solo punto. Un terremoto mueve cientos de kilómetros de fondo.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e9",
+  "txt": "Lo peor sería otra cosa: el agua se vuelve radiactiva, cae como lluvia, y podría dejar la costa inservible durante años.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e10",
+  "txt": "¿Está listo? Putin lo presentó en dos mil dieciocho, y en dos mil veinticinco anunció la primera prueba con el reactor en marcha. Nadie de fuera lo ha podido confirmar.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e11",
+  "txt": "¿Arma real, o arma para dar miedo? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

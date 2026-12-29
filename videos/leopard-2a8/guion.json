@@ -1,0 +1,62 @@
+[
+ {
+  "id": "e1",
+  "txt": "Más de sesenta toneladas de acero, ¡y puede disparar corriendo sin fallar! Es el Leopard dos A ocho. Vamos a abrirlo para ver cómo funciona.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e2",
+  "txt": "Dentro van cuatro personas. El conductor, delante, casi tumbado. Y en la torre: el jefe, el que apunta, y el que carga.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e3",
+  "txt": "Lo mueve un motor diésel de unos mil quinientos caballos, como diez coches juntos. Las cadenas reparten el peso por el suelo, y por eso no se hunde en el barro.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e4",
+  "txt": "¿Cómo acierta en movimiento? Unos sensores notan cada bache, y unos motores corrigen el cañón al instante. El tanque salta, ¡pero el cañón se queda quieto!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e5",
+  "txt": "Para apuntar, un láser mide la distancia. El ordenador calcula el viento, la temperatura y hasta la velocidad del otro. Solo queda apretar.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e6",
+  "txt": "Su proyectil más temido no explota. Es una flecha de metal muy pesado, que sale a unos seis mil kilómetros por hora. Atraviesa el blindaje solo por la fuerza del golpe.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e7",
+  "txt": "¿Y su propio blindaje? No es una sola plancha: son capas de materiales distintos. Cada una frena, desvía o rompe lo que entra.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e8",
+  "txt": "Además lleva un escudo activo, el Trophy. Unos radares ven venir el misil. Y antes de que toque el tanque, ¡le disparan una nube de metal!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e9",
+  "txt": "Si algo prende dentro, unos sensores lo notan y echan gas para apagarlo antes de que la tripulación se queme.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e10",
+  "txt": "¿Su punto débil? El techo es más fino, y los drones atacan justo por ahí. Por eso, los tanques nuevos miran también hacia arriba.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e11",
+  "txt": "En el contrato de Noruega sale a unos treinta y cinco millones de dólares por tanque, con repuestos y entrenamiento.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e12",
+  "txt": "¿Los tanques tienen futuro? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

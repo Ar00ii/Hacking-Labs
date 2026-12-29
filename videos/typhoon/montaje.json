@@ -3,57 +3,46 @@
  "alto": 1006,
  "clips": [
   {
-   "escena": "vida",
-   "texto": "Ciento sesenta",
-   "dur": 1.9,
+   "escena": "aire",
+   "texto": "¿Y qué",
+   "dur": 2.4,
    "arch": "589398.mp4",
    "ss": 22,
    "x": 0.5,
-   "credito": "sala de control, USS Hartford, 2018",
+   "credito": "interior del USS Hartford, 2018",
    "recorte": "1024:576:0:0"
   },
   {
+   "escena": "dias",
+   "texto": "¿Cuánto",
+   "dur": 1.9,
+   "arch": "780040.mp4",
+   "ss": 56,
+   "x": 0.45,
+   "credito": "submarino nuclear de EE. UU., 2021",
+   "recorte": "iw:ih:0:0",
+   "vel": 2
+  },
+  {
+   "escena": "sonido",
+   "texto": "así que",
+   "dur": 1.4,
+   "arch": "627423.mp4",
+   "ss": 206,
+   "x": 0.45,
+   "credito": "sala de control, USS Indiana, 2018",
+   "recorte": "iw:ih:0:0"
+  },
+  {
    "escena": "hielo",
-   "texto": "hielo!",
-   "dur": 2.3,
+   "texto": "Y si",
+   "dur": 1.9,
    "arch": "834520.mp4",
    "ss": 8.6,
    "x": 0.42,
    "credito": "USS Pasadena, Ártico, 2022",
-   "antes": -2.3,
    "recorte": "1400:800:200:160",
    "vel": 3
-  },
-  {
-   "escena": "salva",
-   "texto": "mil trescientos",
-   "dur": 1.6,
-   "arch": "1009260.mp4",
-   "ss": 12.9,
-   "x": 0.5,
-   "credito": "misil Trident II, US Navy, 2016",
-   "antes": 0.8,
-   "recorte": "620:350:10:65"
-  },
-  {
-   "escena": "eeuu",
-   "texto": "Y Estados",
-   "dur": 2,
-   "arch": "780040.mp4",
-   "ss": 36,
-   "x": 0.5,
-   "credito": "USS Pennsylvania, 2021",
-   "recorte": "1024:576:0:0"
-  },
-  {
-   "escena": "cierre",
-   "texto": "¿Qué",
-   "dur": 1.9,
-   "arch": "742094.mp4",
-   "ss": 54,
-   "x": 0.5,
-   "credito": "USS Toledo, Ártico, 2020",
-   "recorte": "1024:576:0:0"
   }
  ]
 }

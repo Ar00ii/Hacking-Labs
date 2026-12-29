@@ -1,5 +1,5 @@
 {
- "total": 92.636,
+ "total": 196.994,
  "scenes": [
   {
    "id": "gancho",
@@ -7,408 +7,874 @@
    "caps": [
     [
      0.15,
-     1.284,
-     "¡Cuarenta y ocho"
+     1.674,
+     "Este submarino puede"
     ],
     [
-     1.284,
-     2.6,
-     "mil toneladas!"
+     1.674,
+     2.886,
+     "pasar meses bajo"
     ],
     [
-     2.6,
-     3.812,
-     "El submarino más"
+     2.886,
+     4.138,
+     "el agua sin salir"
     ],
     [
-     3.812,
-     5.82,
-     "grande jamás construido:"
+     4.138,
+     5.182,
+     "ni una vez."
     ],
     [
-     5.82,
-     7.602,
-     "¡el Typhoon!"
+     5.182,
+     6.32,
+     "Es el Typhoon,"
+    ],
+    [
+     6.32,
+     7.728,
+     "¡el más grande jamás"
+    ],
+    [
+     7.728,
+     8.848,
+     "construido!"
+    ],
+    [
+     8.848,
+     9.982,
+     "Vamos a abrirlo"
+    ],
+    [
+     9.982,
+     12.724,
+     "para ver cómo funciona."
     ]
    ],
-   "b": 7.532
-  },
-  {
-   "id": "talla",
-   "a": 7.532,
-   "caps": [
-    [
-     7.602,
-     9.048,
-     "Mide ciento setenta"
-    ],
-    [
-     9.048,
-     10.264,
-     "y cinco metros,"
-    ],
-    [
-     10.264,
-     11.438,
-     "¡más que un campo"
-    ],
-    [
-     11.438,
-     13.69,
-     "y medio de fútbol!"
-    ]
-   ],
-   "b": 13.62
-  },
-  {
-   "id": "peso",
-   "a": 13.62,
-   "caps": [
-    [
-     13.69,
-     15.058,
-     "El nuevo submarino"
-    ],
-    [
-     15.058,
-     16.348,
-     "de Estados Unidos"
-    ],
-    [
-     16.348,
-     17.838,
-     "mide casi lo mismo,"
-    ],
-    [
-     17.838,
-     18.934,
-     "¡y pesa menos de"
-    ],
-    [
-     18.934,
-     20.66,
-     "la mitad!"
-    ]
-   ],
-   "b": 20.59
+   "b": 12.654
   },
   {
    "id": "cascos",
-   "a": 20.59,
+   "a": 12.654,
    "caps": [
     [
-     20.66,
-     21.586,
-     "¿El truco?"
+     12.724,
+     13.936,
+     "Por fuera parece"
     ],
     [
-     21.586,
-     22.916,
-     "Por dentro son dos"
+     13.936,
+     14.51,
+     "uno."
     ],
     [
-     22.916,
-     23.896,
-     "submarinos,"
+     14.51,
+     15.956,
+     "Pero dentro esconde"
     ],
     [
-     23.896,
-     24.992,
+     15.956,
+     17.21,
+     "dos submarinos,"
+    ],
+    [
+     17.21,
+     18.306,
      "uno al lado del"
     ],
     [
-     24.992,
-     25.504,
-     "otro,"
+     18.306,
+     18.958,
+     "otro."
     ],
     [
-     25.504,
-     26.794,
-     "¡con dos reactores"
+     18.958,
+     19.392,
+     "Así,"
     ],
     [
-     26.794,
-     28.736,
-     "nucleares!"
+     19.392,
+     20.566,
+     "si uno tiene una"
+    ],
+    [
+     20.566,
+     21.234,
+     "avería,"
+    ],
+    [
+     21.234,
+     24.21,
+     "el otro sigue funcionando."
     ]
    ],
-   "b": 28.666
+   "b": 24.14
   },
   {
-   "id": "vida",
-   "a": 28.666,
+   "id": "lastre",
+   "a": 24.14,
    "caps": [
     [
-     28.736,
-     30.732,
-     "Ciento sesenta marineros,"
+     24.21,
+     25.488,
+     "¿Cómo se hunde?"
     ],
     [
-     30.732,
-     32.1,
-     "ciento veinte días"
+     25.488,
+     26.66,
+     "Alrededor lleva"
     ],
     [
-     32.1,
-     33.104,
-     "sin salir."
+     26.66,
+     27.95,
+     "tanques llenos de"
     ],
     [
-     33.104,
-     34.672,
-     "Por eso lleva sauna,"
+     27.95,
+     28.602,
+     "aire."
     ],
     [
-     34.672,
-     37.006,
-     "¡y hasta piscina!"
+     28.602,
+     30.052,
+     "Abre las válvulas,"
+    ],
+    [
+     30.052,
+     31.464,
+     "entra agua de mar,"
+    ],
+    [
+     31.464,
+     32.716,
+     "y como ahora pesa"
+    ],
+    [
+     32.716,
+     33.15,
+     "más,"
+    ],
+    [
+     33.15,
+     33.802,
+     "baja."
+    ],
+    [
+     33.802,
+     34.744,
+     "Para subir,"
+    ],
+    [
+     34.744,
+     36.312,
+     "mete aire a presión,"
+    ],
+    [
+     36.312,
+     37.33,
+     "¡y echa el agua"
+    ],
+    [
+     37.33,
+     38.86,
+     "fuera!"
     ]
    ],
-   "b": 36.936
+   "b": 38.79
   },
   {
-   "id": "hielo",
-   "a": 36.936,
+   "id": "reactor",
+   "a": 38.79,
    "caps": [
     [
-     37.006,
-     38.14,
-     "Se esconde bajo"
+     38.86,
+     40.19,
+     "Su corazón son dos"
     ],
     [
-     38.14,
-     39.144,
-     "el Ártico."
+     40.19,
+     41.974,
+     "reactores nucleares."
     ],
     [
-     39.144,
-     40.204,
-     "Y para subir,"
+     41.974,
+     42.642,
+     "Dentro,"
     ],
     [
-     40.204,
-     41.338,
-     "¡rompe hasta dos"
+     42.642,
+     44.128,
+     "los átomos de uranio"
     ],
     [
-     41.338,
-     42.59,
-     "metros y medio de"
+     44.128,
+     44.992,
+     "se parten,"
     ],
     [
-     42.59,
-     45.79,
-     "hielo!"
+     44.992,
+     46.438,
+     "y sueltan muchísimo"
+    ],
+    [
+     46.438,
+     47.168,
+     "calor."
+    ],
+    [
+     47.168,
+     48.42,
+     "Ese calor pasa al"
+    ],
+    [
+     48.42,
+     49.072,
+     "agua."
+    ],
+    [
+     49.072,
+     50.44,
+     "Está a trescientos"
+    ],
+    [
+     50.44,
+     51.108,
+     "grados,"
+    ],
+    [
+     51.108,
+     52.464,
+     "¡pero no hierve!"
+    ],
+    [
+     52.464,
+     54.028,
+     "Porque va a muchísima"
+    ],
+    [
+     54.028,
+     55.714,
+     "presión."
     ]
    ],
-   "b": 46.65
+   "b": 55.644
+  },
+  {
+   "id": "vapor",
+   "a": 55.644,
+   "caps": [
+    [
+     55.714,
+     57.044,
+     "Esa agua viaja por"
+    ],
+    [
+     57.044,
+     57.986,
+     "unos tubos,"
+    ],
+    [
+     57.986,
+     59.12,
+     "y calienta otra"
+    ],
+    [
+     59.12,
+     60.296,
+     "agua distinta,"
+    ],
+    [
+     60.296,
+     61.574,
+     "que sí hierve."
+    ],
+    [
+     61.574,
+     63.048,
+     "¿Por qué usar dos?"
+    ],
+    [
+     63.048,
+     64.612,
+     "Para que la radiación"
+    ],
+    [
+     64.612,
+     65.98,
+     "se quede encerrada"
+    ],
+    [
+     65.98,
+     68.058,
+     "en la primera."
+    ]
+   ],
+   "b": 67.988
+  },
+  {
+   "id": "turbina",
+   "a": 67.988,
+   "caps": [
+    [
+     68.058,
+     69.31,
+     "El vapor sale con"
+    ],
+    [
+     69.31,
+     70.718,
+     "fuerza y hace girar"
+    ],
+    [
+     70.718,
+     71.878,
+     "una turbina."
+    ],
+    [
+     71.878,
+     73.05,
+     "Unos engranajes"
+    ],
+    [
+     73.05,
+     74.344,
+     "frenan ese giro,"
+    ],
+    [
+     74.344,
+     75.974,
+     "y mueven la hélice."
+    ],
+    [
+     75.974,
+     76.72,
+     "Después,"
+    ],
+    [
+     76.72,
+     77.894,
+     "el mar enfría el"
+    ],
+    [
+     77.894,
+     78.624,
+     "vapor."
+    ],
+    [
+     78.624,
+     80.036,
+     "Vuelve a ser agua,"
+    ],
+    [
+     80.036,
+     81.092,
+     "¡y empieza otra"
+    ],
+    [
+     81.092,
+     82.566,
+     "vez!"
+    ]
+   ],
+   "b": 82.496
+  },
+  {
+   "id": "aire",
+   "a": 82.496,
+   "caps": [
+    [
+     82.566,
+     83.622,
+     "¿Y qué respiran"
+    ],
+    [
+     83.622,
+     85.68,
+     "ciento sesenta personas?"
+    ],
+    [
+     85.68,
+     86.854,
+     "Quitan la sal al"
+    ],
+    [
+     86.854,
+     87.836,
+     "agua de mar,"
+    ],
+    [
+     87.836,
+     89.204,
+     "y con electricidad"
+    ],
+    [
+     89.204,
+     90.628,
+     "la parten en dos:"
+    ],
+    [
+     90.628,
+     92.39,
+     "oxígeno para respirar,"
+    ],
+    [
+     92.39,
+     93.41,
+     "e hidrógeno,"
+    ],
+    [
+     93.41,
+     95.762,
+     "que se tira fuera."
+    ]
+   ],
+   "b": 95.692
+  },
+  {
+   "id": "dias",
+   "a": 95.692,
+   "caps": [
+    [
+     95.762,
+     96.856,
+     "¿Cuánto aguanta"
+    ],
+    [
+     96.856,
+     98.564,
+     "sin volver a puerto?"
+    ],
+    [
+     98.564,
+     99.932,
+     "Unos ciento veinte"
+    ],
+    [
+     99.932,
+     100.584,
+     "días."
+    ],
+    [
+     100.584,
+     101.758,
+     "¡Y lo primero que"
+    ],
+    [
+     101.758,
+     103.584,
+     "se acaba es la comida!"
+    ],
+    [
+     103.584,
+     104.796,
+     "Para no volverse"
+    ],
+    [
+     104.796,
+     105.386,
+     "locos,"
+    ],
+    [
+     105.386,
+     106.484,
+     "tienen sauna,"
+    ],
+    [
+     106.484,
+     107.892,
+     "y hasta una pequeña"
+    ],
+    [
+     107.892,
+     109.578,
+     "piscina."
+    ]
+   ],
+   "b": 109.508
+  },
+  {
+   "id": "sonido",
+   "a": 109.508,
+   "caps": [
+    [
+     109.578,
+     110.674,
+     "Ahí abajo no se"
+    ],
+    [
+     110.674,
+     111.382,
+     "ve nada,"
+    ],
+    [
+     111.382,
+     112.816,
+     "así que escucha."
+    ],
+    [
+     112.816,
+     113.99,
+     "Su sonar oye los"
+    ],
+    [
+     113.99,
+     115.202,
+     "motores de otros"
+    ],
+    [
+     115.202,
+     116.01,
+     "barcos."
+    ],
+    [
+     116.01,
+     117.146,
+     "Y para que no lo"
+    ],
+    [
+     117.146,
+     118.05,
+     "oigan a él,"
+    ],
+    [
+     118.05,
+     119.54,
+     "va forrado de goma,"
+    ],
+    [
+     119.54,
+     120.636,
+     "que se traga el"
+    ],
+    [
+     120.636,
+     121.444,
+     "sonido."
+    ],
+    [
+     121.444,
+     122.578,
+     "Las hélices van"
+    ],
+    [
+     122.578,
+     124.146,
+     "dentro de un anillo,"
+    ],
+    [
+     124.146,
+     125.28,
+     "que las protege"
+    ],
+    [
+     125.28,
+     127.084,
+     "del hielo."
+    ]
+   ],
+   "b": 127.014
+  },
+  {
+   "id": "torpedos",
+   "a": 127.014,
+   "caps": [
+    [
+     127.084,
+     128.518,
+     "¿Qué armas lleva?"
+    ],
+    [
+     128.518,
+     129.264,
+     "Delante,"
+    ],
+    [
+     129.264,
+     131.144,
+     "seis tubos con torpedos,"
+    ],
+    [
+     131.144,
+     132.616,
+     "para defenderse."
+    ],
+    [
+     132.616,
+     133.75,
+     "Una máquina los"
+    ],
+    [
+     133.75,
+     134.782,
+     "carga sola:"
+    ],
+    [
+     134.782,
+     136.076,
+     "mete el torpedo,"
+    ],
+    [
+     136.076,
+     136.744,
+     "cierra,"
+    ],
+    [
+     136.744,
+     137.918,
+     "llena el tubo de"
+    ],
+    [
+     137.918,
+     138.43,
+     "agua,"
+    ],
+    [
+     138.43,
+     140.078,
+     "¡y fuera!"
+    ]
+   ],
+   "b": 140.008
   },
   {
    "id": "misiles",
-   "a": 46.65,
+   "a": 140.008,
    "caps": [
     [
-     46.72,
-     48.244,
-     "Delante lleva veinte"
+     140.078,
+     141.252,
+     "Pero lo suyo son"
     ],
     [
-     48.244,
-     48.99,
-     "misiles,"
+     141.252,
+     142.362,
+     "los misiles:"
     ],
     [
-     48.99,
-     50.398,
-     "de ochenta y cuatro"
+     142.362,
+     143.03,
+     "veinte,"
     ],
     [
-     50.398,
-     51.44,
-     "toneladas."
+     143.03,
+     144.738,
+     "delante de la torre."
     ],
     [
-     51.44,
-     52.226,
-     "Cada uno,"
+     144.738,
+     146.068,
+     "Cada uno mide como"
     ],
     [
-     52.226,
-     53.438,
-     "con diez cabezas"
+     146.068,
+     147.554,
+     "un edificio de cinco"
     ],
     [
-     53.438,
-     54.43,
-     "nucleares:"
+     147.554,
+     148.144,
+     "pisos,"
     ],
     [
-     54.43,
-     57.076,
-     "¡doscientas en total!"
+     148.144,
+     149.552,
+     "y podía llevar diez"
+    ],
+    [
+     149.552,
+     151.98,
+     "cabezas nucleares."
     ]
    ],
-   "b": 57.006
+   "b": 151.91
   },
   {
-   "id": "salva",
-   "a": 57.006,
+   "id": "disparo",
+   "a": 151.91,
    "caps": [
     [
-     57.076,
-     58.722,
-     "Salen entre el hielo,"
+     151.98,
+     153.218,
+     "¿Cómo dispara?"
     ],
     [
-     58.722,
-     59.818,
-     "¡y llegan a ocho"
+     153.218,
+     154.9,
+     "El motor no se enciende"
     ],
     [
-     59.818,
-     60.99,
-     "mil trescientos"
+     154.9,
+     155.708,
+     "dentro."
     ],
     [
-     60.99,
-     63.41,
-     "kilómetros!"
+     155.708,
+     156.454,
+     "Primero,"
+    ],
+    [
+     156.454,
+     157.628,
+     "un gas a presión"
+    ],
+    [
+     157.628,
+     158.762,
+     "empuja el misil"
+    ],
+    [
+     158.762,
+     160.118,
+     "fuera del tubo."
+    ],
+    [
+     160.118,
+     162.038,
+     "Y ya lejos del submarino,"
+    ],
+    [
+     162.038,
+     164.098,
+     "¡se enciende!"
     ]
    ],
-   "b": 63.34
+   "b": 164.028
   },
   {
-   "id": "hoy",
-   "a": 63.34,
+   "id": "hielo",
+   "a": 164.028,
    "caps": [
     [
-     63.41,
-     64.102,
-     "¿Y hoy?"
+     164.098,
+     165.31,
+     "Su escondite era"
     ],
     [
-     64.102,
-     65.51,
-     "El último se retiró"
+     165.31,
+     166.314,
+     "el Ártico."
     ],
     [
-     65.51,
-     67.374,
-     "en dos mil veintitrés."
+     166.314,
+     167.644,
+     "El hielo lo tapaba"
     ],
     [
-     67.374,
-     69.054,
-     "Modernizar uno costaba"
+     167.644,
+     169.352,
+     "de aviones y barcos."
     ],
     [
-     69.054,
-     69.84,
-     "lo mismo,"
+     169.352,
+     170.686,
+     "Y si hacía falta,"
     ],
     [
-     69.84,
-     71.13,
-     "¡que construir dos"
+     170.686,
+     171.94,
+     "subía despacio,"
     ],
     [
-     71.13,
-     72.738,
-     "nuevos!"
+     171.94,
+     173.036,
+     "¡y lo rompía con"
+    ],
+    [
+     173.036,
+     174.762,
+     "la torre!"
     ]
    ],
-   "b": 72.668
+   "b": 174.692
   },
   {
-   "id": "relevo",
-   "a": 72.668,
+   "id": "escape",
+   "a": 174.692,
    "caps": [
     [
-     72.738,
-     73.834,
-     "Su relevo es el"
+     174.762,
+     175.78,
+     "¿Y si algo sale"
     ],
     [
-     73.834,
-     74.564,
-     "Borei."
+     175.78,
+     176.354,
+     "mal?"
     ],
     [
-     74.564,
-     75.972,
-     "Rusia ya tiene ocho"
+     176.354,
+     177.528,
+     "Junto a la torre"
     ],
     [
-     75.972,
-     77.832,
-     "en servicio."
+     177.528,
+     179.04,
+     "hay dos cápsulas."
+    ],
+    [
+     179.04,
+     181.138,
+     "Cabe toda la tripulación."
+    ],
+    [
+     181.138,
+     182.08,
+     "Se sueltan,"
+    ],
+    [
+     182.08,
+     183.292,
+     "¡y suben flotando"
+    ],
+    [
+     183.292,
+     184.822,
+     "solas!"
     ]
    ],
-   "b": 77.762
-  },
-  {
-   "id": "eeuu",
-   "a": 77.762,
-   "caps": [
-    [
-     77.832,
-     79.044,
-     "Y Estados Unidos"
-    ],
-    [
-     79.044,
-     80.178,
-     "responde con el"
-    ],
-    [
-     80.178,
-     81.142,
-     "Columbia."
-    ],
-    [
-     81.142,
-     82.224,
-     "¿El primero?"
-    ],
-    [
-     82.224,
-     83.67,
-     "¡Quince mil millones"
-    ],
-    [
-     83.67,
-     85.852,
-     "de dólares!"
-    ]
-   ],
-   "b": 85.782
+   "b": 184.752
   },
   {
    "id": "cierre",
-   "a": 85.782,
+   "a": 184.752,
    "caps": [
     [
-     85.852,
-     87.024,
-     "¿Qué desmontamos"
+     184.822,
+     186.23,
+     "El último se retiró"
     ],
     [
-     87.024,
-     87.754,
-     "ahora?"
+     186.23,
+     187.954,
+     "en dos mil veintitrés,"
     ],
     [
-     87.754,
-     89.278,
-     "¿Una bomba antibúnker"
+     187.954,
+     189.128,
+     "y nadie ha hecho"
     ],
     [
-     89.278,
-     91.136,
-     "o un caza invisible?"
+     189.128,
+     190.562,
+     "otro tan grande."
+    ],
+    [
+     190.562,
+     191.968,
+     "¿Aguantarías cuatro"
+    ],
+    [
+     191.968,
+     193.48,
+     "meses ahí dentro?"
+    ],
+    [
+     193.48,
+     195.494,
+     "Te leo en comentarios."
     ]
    ],
-   "b": 92.636
+   "b": 196.994
   }
  ]
 }

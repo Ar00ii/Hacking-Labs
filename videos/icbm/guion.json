@@ -1,47 +1,57 @@
 [
  {
-  "id": "gancho",
-  "txt": "¡Treinta minutos! Es lo que tarda, más o menos, un misil nuclear en cruzar el planeta.",
+  "id": "e1",
+  "txt": "Este misil sale de un agujero en el suelo, sube al espacio, y cae al otro lado del mundo en media hora. Es el Minuteman tres. Vamos a ver cómo funciona.",
   "pausa": 0.8
  },
  {
-  "id": "silo",
-  "txt": "Este es el Minuteman tres. Espera bajo tierra, en un silo de hormigón. ¡Y hay cuatrocientos listos para salir!",
+  "id": "e2",
+  "txt": "Espera dentro de un silo: un tubo de hormigón bajo tierra, con una tapa de unas cien toneladas. Está pensado para aguantar una explosión cerca.",
   "pausa": 0.8
  },
  {
-  "id": "fases",
-  "txt": "¿Cómo funciona? Son tres cohetes, uno encima de otro. Se encienden por turnos, y cada uno se suelta al gastarse.",
+  "id": "e3",
+  "txt": "A varios kilómetros, en un búnker, hay dos personas de guardia. Para lanzar tienen que girar sus llaves a la vez. ¿Por qué dos? Para que nadie pueda hacerlo solo.",
   "pausa": 0.8
  },
  {
-  "id": "espacio",
-  "txt": "En pocos minutos ya está en el espacio, ¡a más de mil cien kilómetros de altura! Casi tres veces más arriba que la Estación Espacial.",
+  "id": "e4",
+  "txt": "El combustible es sólido, como una goma dura. Por eso puede pasar años esperando, y salir en un minuto. Con combustible líquido, habría que llenarlo antes.",
   "pausa": 0.8
  },
  {
-  "id": "velocidad",
-  "txt": "¿Su velocidad? ¡Veinticuatro mil kilómetros por hora! Veintitrés veces la del sonido.",
+  "id": "e5",
+  "txt": "Lleva tres motores, uno encima de otro. Cuando el primero se gasta, se suelta. Así deja de cargar peso muerto, y el siguiente acelera mucho más.",
   "pausa": 0.8
  },
  {
-  "id": "caida",
-  "txt": "Arriba suelta la cabeza nuclear. Y desde ahí cae sola, como una piedra ardiendo.",
+  "id": "e6",
+  "txt": "En unos tres minutos ya no quedan motores. Va a veinticuatro mil kilómetros por hora, y sigue subiendo solo, como una piedra lanzada con la mano.",
   "pausa": 0.8
  },
  {
-  "id": "viejo",
-  "txt": "Pero hay un problema: ¡es de los años setenta! Por eso Estados Unidos fabrica otro, el Sentinel.",
+  "id": "e7",
+  "txt": "Llega a más de mil kilómetros de altura, más arriba que la Estación Espacial. Allí se guía con giroscopios: notan cada movimiento, y no necesitan GPS, así que nadie los puede engañar.",
   "pausa": 0.8
  },
  {
-  "id": "precio",
-  "txt": "¿Y cuánto cuesta cambiarlos? ¡Hasta ciento ochenta y cinco mil millones de dólares!",
+  "id": "e8",
+  "txt": "Luego suelta la cabeza, y cae. Al entrar en el aire se pone a miles de grados. ¿Por qué no se quema? Porque su escudo se va deshaciendo poco a poco, y se lleva el calor.",
   "pausa": 0.8
  },
  {
-  "id": "cierre",
-  "txt": "¿Seguridad o una locura de dinero? Te leo en comentarios.",
+  "id": "e9",
+  "txt": "¿Se puede parar? Es dificilísimo: va veinte veces más rápido que el sonido, y es como acertar a una bala con otra bala.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e10",
+  "txt": "Estos misiles son de los años setenta. Cambiarlos por otros nuevos puede costar, ¡ciento ochenta y cinco mil millones de dólares!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e11",
+  "txt": "¿Tú girarías la llave? Te leo en comentarios.",
   "pausa": 0.8
  }
 ]
