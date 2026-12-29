@@ -77,13 +77,20 @@ Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, r
 - Torpedo normal "50 km": orden de magnitud. Submarino militar "unos 500 m": orden de magnitud; las cotas reales son secretas.
 - Clips reales: DVIDS (dominio público) y foto oficial de la prueba Baker, 1946.
 
+## Bombas para una ciudad (animado; falta la voz)
+
+- Ejemplo de 100 kt (Hiroshima: 15 kt, 64 kg de uranio, menos de 1 kg fisionado: Little Boy, OSTI/Wikipedia). 100.000 t / 25 t = 4.000 camiones.
+- 5 psi con 100 kt: ~3,2 km de radio = ~32 km2 (ley de escala, Glasstone); 600 / 30 = 20. Quemaduras a ~4 km, hongo de ~13 km y ~13 s a 5 km: estimaciones.
+- Polvo: regla 7-10 (DHS/FEMA). Medicos: 270 de 298 (ciudad de Hiroshima, CICR). 12.187 cabezas, ~86 % de Rusia y EE. UU.: SIPRI Yearbook 2026.
+- Clips (archive.org): 0707AtomBombEffects (Ejercito de EE. UU.), TaleofTw1946 (Departamento de Guerra), 202270_Operation_Doorstep (lleva aviso de copyright de Byron Inc., 1953; Public Domain Review lo da como dominio publico; no comprobada la renovacion).
+- La ciudad es ficticia y la animacion no esta a escala.
+
 ## Guiones preparados (sin animar)
 
 | Carpeta | Fuentes |
 |---|---|
 | `icbm` | Ficha de la USAF (Mach 23, 1.120 km, 400 misiles); Sentinel hasta 185.000 M$: Breaking Defense, dic. 2026 |
 | `dron-fpv` | Abrams SEPv3 ~24 M$ (exportación, paquete); pérdidas en Ucrania: Asia Times, 2026, estimación. 24 M / 500 = 48.000 |
-| `bomba-ciudad` | SIPRI 2026 (12.187 cabezas); radio de 5 psi con 100 kt ~3 km = ~30 km2; Bomba del Zar 50 Mt |
 | `blindado-uve` | CRS RS22707 (bajas: MRAP 6 %, Humvee blindado 22 %); JLTV ~400.000 $ |
 | `leopard-2a8` | Contrato de Noruega: 1.900 M$ / 54 tanques. Trophy de serie (Janes, Shephard). Motor: 1.500 CV, alguna fuente dice 1.600 |
 
