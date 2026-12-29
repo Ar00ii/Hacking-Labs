@@ -53,7 +53,7 @@ Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National 
 
 Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). Uso único comprobado con noticias hasta octubre de 2026: volver a comprobar antes de publicar.
 
-## Typhoon (borrador técnico: falta la narración)
+## Typhoon
 
 Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, reactor, generador de vapor, turbina, oxígeno, sonar, torpedos, misiles, disparo, hielo y escape.
 
