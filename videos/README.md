@@ -71,6 +71,8 @@ Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, r
 - Lanzamiento (motor de arranque y luego reactor): palabras de Putin, 29-10-2025 (TWZ, Bloomberg). Nadie independiente lo ha confirmado.
 - Ola de 500 m: Dmitri Kiseliov, Rusia-1, mayo de 2022; los expertos no la creen (Euronews, Fortune). La escena es una recreación de esa afirmación.
 - Precio: el del torpedo no se ha publicado; ~1.000 M$ por submarino es estimación de prensa.
+- Interior, planta de vapor y giroscopio: esquemas generales de cómo funcionan estos sistemas; el interior real es secreto (hay expertos que suponen un reactor de metal líquido).
+- Torpedo normal "50 km": orden de magnitud. Submarino militar "unos 500 m": orden de magnitud; las cotas reales son secretas.
 - Clips reales: DVIDS (dominio público) y foto oficial de la prueba Baker, 1946.
 
 ## Guiones preparados (sin animar)
