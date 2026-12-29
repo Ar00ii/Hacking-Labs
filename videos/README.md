@@ -65,7 +65,9 @@ Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, r
 - La planta 3D es un esquema simplificado, no un plano.
 - Clips reales (DVIDS, dominio público; ninguno es un Typhoon y así se rotula): 589398, 627423, 780040, 834520.
 
-## Status-6 / Poseidón (borrador: falta la narración)
+## Status-6 / Poseidón
+
+- Escena de película: tráiler de *When Worlds Collide* (1951), archive.org/details/when-worlds-collide-1951-movie-trailer. No se ve aviso de copyright en el tráiler; en EE. UU. eso apunta a dominio público, pero no está confirmado legalmente. Va rotulada como película.
 
 - Tamaño (20 m x 2 m, ~30 torpedos en volumen, ~1.000 m): H. I. Sutton. Alcance 10.000 km y 2 Mt: estimaciones; los datos reales son secretos.
 - Lanzamiento (motor de arranque y luego reactor): palabras de Putin, 29-10-2025 (TWZ, Bloomberg). Nadie independiente lo ha confirmado.
@@ -89,6 +91,8 @@ Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, r
 
 `lib/tres.js` (sobre three.js, licencia MIT en `lib/three.LICENSE`) trae modelos y efectos reutilizables: bombas, avión, relieve, cielo, humo, explosión y billetes.
 `lib/mar.js` añade lo naval: mar con olas, vista submarina, submarino, torpedo, Tomahawk, Trident, barco que se parte, columna de agua, Tierra, Typhoon (`typhoon()`, a escala 1:12,5 m), misil R-39 y submarino moderno.
+
+`lib/tsunami.js`: ola rompiente gigante (shader propio) y ciudad costera detallada. `lib/tierra.jpg`: Blue Marble de la NASA (dominio público), con el océano aclarado. `window.R3W` fija el ancho del render 3D (720 por defecto; 1080 en Status-6).
 Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/` y `submarino-nuclear/`. El render va por software: unos 8 minutos por video; `TROZO=a,b` rehace solo esos segundos.
 `"pausa"` en `guion.json` añade segundos de silencio tras la escena, para un ritmo más lento.
 En `efectos.json` la posición puede ser un trozo de frase: el sonido sigue a esa palabra.
