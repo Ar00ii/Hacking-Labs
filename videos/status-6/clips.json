@@ -1,29 +1,29 @@
 [
  {
   "dir": "0",
-  "t0": 18.23,
-  "t1": 19.48,
+  "t0": 40.272,
+  "t1": 41.522,
   "credito": "submarino nuclear de EE. UU., 2021",
   "n": 39
  },
  {
   "dir": "1",
-  "t0": 19.508,
-  "t1": 21.008,
+  "t0": 41.55,
+  "t1": 42.85,
   "credito": "interior del USS Hartford, 2018",
-  "n": 49
+  "n": 43
  },
  {
   "dir": "2",
-  "t0": 49.786,
-  "t1": 52.186,
+  "t0": 109.766,
+  "t1": 113.166,
   "credito": "explosión nuclear submarina real, 1946",
-  "n": 75
+  "n": 105
  },
  {
   "dir": "3",
-  "t0": 103.672,
-  "t1": 105.672,
+  "t0": 82.492,
+  "t1": 84.492,
   "credito": "USS Pasadena, Ártico, 2022",
   "n": 61
  }

@@ -1,5 +1,5 @@
 {
- "total": 107.186,
+ "total": 176.388,
  "scenes": [
   {
    "id": "gancho",
@@ -7,456 +7,752 @@
    "caps": [
     [
      0.15,
-     1.518,
-     "¿Puede un submarino"
+     1.636,
+     "Un torpedo con motor"
     ],
     [
-     1.518,
-     2.964,
-     "provocar un tsunami"
+     1.636,
+     2.382,
+     "nuclear,"
     ],
     [
-     2.964,
-     3.85,
-     "nuclear?"
+     2.382,
+     3.79,
+     "casi tan largo como"
     ],
     [
-     3.85,
-     5.262,
-     "Rusia dice que sí,"
+     3.79,
+     5.106,
+     "dos autobuses."
     ],
     [
-     5.262,
-     6.696,
-     "¡con el Poseidón!"
+     5.106,
+     7.126,
+     "Rusia lo llama Poseidón."
     ],
     [
-     6.696,
-     7.868,
-     "También llamado"
+     7.126,
+     7.716,
+     "Antes,"
     ],
     [
-     7.868,
-     9.728,
+     7.716,
+     8.876,
      "Status seis."
+    ],
+    [
+     8.876,
+     10.01,
+     "Vamos a abrirlo"
+    ],
+    [
+     10.01,
+     12.752,
+     "para ver cómo funciona."
     ]
    ],
-   "b": 9.658
+   "b": 12.682
   },
   {
-   "id": "talla",
-   "a": 9.658,
+   "id": "normal",
+   "a": 12.682,
    "caps": [
     [
-     9.728,
-     10.902,
-     "Es un torpedo de"
+     12.752,
+     14.042,
+     "Un torpedo normal"
     ],
     [
-     10.902,
-     12.218,
-     "veinte metros."
+     14.042,
+     15.254,
+     "lleva baterías o"
     ],
     [
-     12.218,
-     13.392,
-     "Más largo que un"
+     15.254,
+     16.312,
+     "combustible,"
     ],
     [
-     13.392,
-     14.138,
-     "autobús,"
+     16.312,
+     17.564,
+     "y a los cincuenta"
     ],
     [
-     14.138,
-     15.702,
-     "¡y abulta como treinta"
+     17.564,
+     19.232,
+     "kilómetros se para."
     ],
     [
-     15.702,
-     18.23,
-     "torpedos normales!"
+     19.232,
+     20.796,
+     "Este lleva un reactor"
+    ],
+    [
+     20.796,
+     21.682,
+     "nuclear."
+    ],
+    [
+     21.682,
+     23.168,
+     "Por eso puede cruzar"
+    ],
+    [
+     23.168,
+     24.54,
+     "un océano entero,"
+    ],
+    [
+     24.54,
+     27.086,
+     "¡diez mil kilómetros!"
     ]
    ],
-   "b": 18.16
+   "b": 27.016
+  },
+  {
+   "id": "partes",
+   "a": 27.016,
+   "caps": [
+    [
+     27.086,
+     28.298,
+     "Por dentro tiene"
+    ],
+    [
+     28.298,
+     29.536,
+     "cuatro zonas."
+    ],
+    [
+     29.536,
+     30.282,
+     "Delante,"
+    ],
+    [
+     30.282,
+     31.208,
+     "la bomba."
+    ],
+    [
+     31.208,
+     31.876,
+     "Detrás,"
+    ],
+    [
+     31.876,
+     33.088,
+     "el ordenador que"
+    ],
+    [
+     33.088,
+     33.936,
+     "lo guía."
+    ],
+    [
+     33.936,
+     34.996,
+     "En el centro,"
+    ],
+    [
+     34.996,
+     36.078,
+     "el reactor."
+    ],
+    [
+     36.078,
+     36.982,
+     "Y al final,"
+    ],
+    [
+     36.982,
+     38.468,
+     "la turbina que mueve"
+    ],
+    [
+     38.468,
+     40.272,
+     "la hélice."
+    ]
+   ],
+   "b": 40.202
   },
   {
    "id": "lanzar",
-   "a": 18.16,
+   "a": 40.202,
    "caps": [
     [
-     18.23,
-     19.508,
+     40.272,
+     41.55,
      "¿Cómo se lanza?"
     ],
     [
-     19.508,
-     20.642,
+     41.55,
+     42.684,
      "Viaja dentro de"
     ],
     [
-     20.642,
-     21.88,
-     "un submarino."
+     42.684,
+     44.368,
+     "un submarino gigante,"
     ],
     [
-     21.88,
-     23.366,
+     44.368,
+     45.88,
+     "donde caben seis."
+    ],
+    [
+     45.88,
+     47.366,
      "Un motor de arranque"
     ],
     [
-     23.366,
-     24.66,
-     "lo empuja fuera,"
+     47.366,
+     48.8,
+     "lo empuja fuera."
     ],
     [
-     24.66,
-     26.302,
-     "¡y entonces se enciende"
+     48.8,
+     49.974,
+     "Y cuando ya está"
     ],
     [
-     26.302,
-     28.77,
-     "su reactor nuclear!"
+     49.974,
+     50.564,
+     "lejos,"
+    ],
+    [
+     50.564,
+     53.11,
+     "¡enciende el reactor!"
     ]
    ],
-   "b": 28.7
+   "b": 53.04
   },
   {
-   "id": "viaje",
-   "a": 28.7,
+   "id": "reactor",
+   "a": 53.04,
    "caps": [
     [
-     28.77,
-     30.178,
-     "Con él puede cruzar"
+     53.11,
+     54.818,
+     "El reactor da calor."
     ],
     [
-     30.178,
-     31.042,
-     "un océano,"
+     54.818,
+     56.264,
+     "Ese calor convierte"
     ],
     [
-     31.042,
-     32.788,
-     "¡diez mil kilómetros!"
+     56.264,
+     57.542,
+     "agua en vapor."
     ],
     [
-     32.788,
-     34.002,
-     "Y a mil metros de"
+     57.542,
+     58.716,
+     "Y el vapor mueve"
     ],
     [
-     34.002,
-     35.06,
-     "profundidad,"
+     58.716,
+     59.72,
+     "la hélice."
     ],
     [
-     35.06,
-     36.194,
-     "casi nada puede"
+     59.72,
+     61.21,
+     "Como no quema nada,"
     ],
     [
-     36.194,
-     38.114,
-     "alcanzarlo."
+     61.21,
+     62.672,
+     "no necesita aire:"
+    ],
+    [
+     62.672,
+     63.806,
+     "nunca tiene que"
+    ],
+    [
+     63.806,
+     66.47,
+     "subir a la superficie."
     ]
    ],
-   "b": 38.044
+   "b": 66.4
   },
   {
-   "id": "carga",
-   "a": 38.044,
+   "id": "guia",
+   "a": 66.4,
    "caps": [
     [
-     38.114,
-     39.04,
-     "¿La carga?"
+     66.47,
+     67.8,
+     "Ahí abajo no llega"
     ],
     [
-     39.04,
-     40.174,
-     "Se calculan dos"
+     67.8,
+     68.57,
+     "el GPS."
     ],
     [
-     40.174,
-     41.216,
-     "megatones."
+     68.57,
+     69.704,
+     "¿Cómo sabe dónde"
     ],
     [
-     41.216,
-     42.78,
-     "¡Más de ciento treinta"
+     69.704,
+     70.356,
+     "está?"
     ],
     [
-     42.78,
-     44.032,
-     "bombas como la de"
+     70.356,
+     71.828,
+     "Con giroscopios."
     ],
     [
-     44.032,
-     45.974,
-     "Hiroshima!"
+     71.828,
+     73.08,
+     "El disco gira tan"
+    ],
+    [
+     73.08,
+     73.748,
+     "rápido,"
+    ],
+    [
+     73.748,
+     75.116,
+     "que siempre apunta"
+    ],
+    [
+     75.116,
+     76.472,
+     "al mismo sitio."
+    ],
+    [
+     76.472,
+     77.962,
+     "Así nota cada giro,"
+    ],
+    [
+     77.962,
+     80.47,
+     "y calcula su camino."
     ]
    ],
-   "b": 45.904
+   "b": 80.4
   },
   {
-   "id": "explota",
-   "a": 45.904,
+   "id": "fondo",
+   "a": 80.4,
    "caps": [
     [
-     45.974,
-     47.582,
-     "Se acerca a la costa,"
+     80.47,
+     81.684,
+     "Y baja a unos mil"
     ],
     [
-     47.582,
-     48.0,
-     "y..."
-    ],
-    [
-     48.0,
-     49.134,
-     "¡explota bajo el"
-    ],
-    [
-     49.134,
-     49.786,
-     "agua!"
-    ],
-    [
-     49.786,
-     51.232,
-     "Una columna gigante"
-    ],
-    [
-     51.232,
-     52.37,
-     "sube al cielo,"
-    ],
-    [
-     52.37,
-     55.39,
-     "¡y todo queda radiactivo!"
-    ]
-   ],
-   "b": 55.32
-  },
-  {
-   "id": "ola",
-   "a": 55.32,
-   "caps": [
-    [
-     55.39,
-     56.836,
-     "Según la televisión"
-    ],
-    [
-     56.836,
-     57.348,
-     "rusa,"
-    ],
-    [
-     57.348,
-     59.224,
-     "la ola tendría quinientos"
-    ],
-    [
-     59.224,
-     60.032,
+     81.684,
+     82.492,
      "metros."
     ],
     [
-     60.032,
-     61.4,
+     82.492,
+     84.016,
+     "Un submarino militar"
+    ],
+    [
+     84.016,
+     85.306,
+     "suele quedarse en"
+    ],
+    [
+     85.306,
+     86.092,
+     "la mitad,"
+    ],
+    [
+     86.092,
+     86.94,
+     "o menos."
+    ],
+    [
+     86.94,
+     88.544,
+     "Por eso es tan difícil"
+    ],
+    [
+     88.544,
+     90.464,
+     "alcanzarlo."
+    ]
+   ],
+   "b": 90.394
+  },
+  {
+   "id": "ruido",
+   "a": 90.394,
+   "caps": [
+    [
+     90.464,
+     91.872,
+     "Pero tiene un punto"
+    ],
+    [
+     91.872,
+     92.552,
+     "débil:"
+    ],
+    [
+     92.552,
+     93.478,
+     "¡el ruido!"
+    ],
+    [
+     93.478,
+     94.694,
+     "Si corre mucho,"
+    ],
+    [
+     94.694,
+     96.22,
+     "se le oye a muchísima"
+    ],
+    [
+     96.22,
+     97.262,
+     "distancia."
+    ],
+    [
+     97.262,
+     98.594,
+     "Para esconderse,"
+    ],
+    [
+     98.594,
+     101.258,
+     "tiene que ir despacio."
+    ]
+   ],
+   "b": 101.188
+  },
+  {
+   "id": "explota",
+   "a": 101.188,
+   "caps": [
+    [
+     101.258,
+     102.866,
+     "Al llegar a la costa,"
+    ],
+    [
+     102.866,
+     104.0,
+     "¡explota bajo el"
+    ],
+    [
+     104.0,
+     104.652,
+     "agua!"
+    ],
+    [
+     104.652,
+     106.138,
+     "El agua se convierte"
+    ],
+    [
+     106.138,
+     107.55,
+     "en vapor de golpe,"
+    ],
+    [
+     107.55,
+     108.88,
+     "y sube una columna"
+    ],
+    [
+     108.88,
+     109.766,
+     "gigante."
+    ],
+    [
+     109.766,
+     110.916,
+     "Esto es real:"
+    ],
+    [
+     110.916,
+     112.168,
+     "una prueba de mil"
+    ],
+    [
+     112.168,
+     113.73,
+     "novecientos cuarenta"
+    ],
+    [
+     113.73,
+     115.3,
+     "y seis."
+    ]
+   ],
+   "b": 115.23
+  },
+  {
+   "id": "ola",
+   "a": 115.23,
+   "caps": [
+    [
+     115.3,
+     116.5,
+     "¿Y el tsunami?"
+    ],
+    [
+     116.5,
+     117.868,
+     "La televisión rusa"
+    ],
+    [
+     117.868,
+     118.964,
+     "dijo que la ola"
+    ],
+    [
+     118.964,
+     120.566,
+     "llegaría a quinientos"
+    ],
+    [
+     120.566,
+     121.374,
+     "metros."
+    ],
+    [
+     121.374,
+     122.742,
      "¡Taparía una ciudad"
     ],
     [
-     61.4,
-     63.308,
+     122.742,
+     124.35,
      "entera!"
     ]
    ],
-   "b": 63.238
+   "b": 124.28
   },
   {
    "id": "verdad",
-   "a": 63.238,
+   "a": 124.28,
    "caps": [
     [
-     63.308,
-     64.598,
+     124.35,
+     125.64,
      "Pero los expertos"
     ],
     [
-     64.598,
-     65.916,
+     125.64,
+     126.958,
      "no se lo creen."
     ],
     [
-     65.916,
-     67.128,
-     "Una bomba empuja"
-    ],
-    [
-     67.128,
-     68.054,
-     "un punto."
-    ],
-    [
-     68.054,
-     69.422,
+     126.958,
+     128.326,
      "Un terremoto mueve"
     ],
     [
-     69.422,
-     70.7,
-     "todo el fondo."
+     128.326,
+     129.928,
+     "cientos de kilómetros"
     ],
     [
-     70.7,
-     71.834,
-     "El peligro real"
+     129.928,
+     130.854,
+     "de fondo."
     ],
     [
-     71.834,
-     74.402,
-     "sería la radiación."
+     130.854,
+     132.066,
+     "Una bomba empuja"
+    ],
+    [
+     132.066,
+     133.204,
+     "un solo punto,"
+    ],
+    [
+     133.204,
+     134.534,
+     "y sus olas pierden"
+    ],
+    [
+     134.534,
+     136.084,
+     "fuerza enseguida."
+    ],
+    [
+     136.084,
+     137.258,
+     "Lo peor sería la"
+    ],
+    [
+     137.258,
+     138.16,
+     "radiación,"
+    ],
+    [
+     138.16,
+     139.294,
+     "que caería como"
+    ],
+    [
+     139.294,
+     140.428,
+     "lluvia sobre la"
+    ],
+    [
+     140.428,
+     141.958,
+     "costa."
     ]
    ],
-   "b": 74.332
+   "b": 141.888
   },
   {
    "id": "putin",
-   "a": 74.332,
+   "a": 141.888,
    "caps": [
     [
-     74.402,
-     75.692,
-     "Putin la presentó"
+     141.958,
+     143.248,
+     "Putin lo presentó"
     ],
     [
-     75.692,
-     77.478,
+     143.248,
+     145.034,
      "en dos mil dieciocho."
     ],
     [
-     77.478,
-     79.124,
+     145.034,
+     146.68,
      "En dos mil veintidós,"
     ],
     [
-     79.124,
-     80.726,
+     146.68,
+     148.282,
      "su televisión amenazó"
     ],
     [
-     80.726,
-     81.938,
-     "con hundir Reino"
+     148.282,
+     149.572,
+     "con usarlo contra"
     ],
     [
-     81.938,
-     82.668,
-     "Unido."
+     149.572,
+     150.732,
+     "Reino Unido."
     ],
     [
-     82.668,
-     84.588,
+     150.732,
+     152.652,
      "Y en dos mil veinticinco,"
     ],
     [
-     84.588,
-     85.8,
+     152.652,
+     153.864,
      "Putin anunció la"
     ],
     [
-     85.8,
-     87.054,
-     "primera prueba,"
+     153.864,
+     155.232,
+     "primera prueba con"
     ],
     [
-     87.054,
-     88.11,
-     "¡con el reactor"
+     155.232,
+     157.018,
+     "el reactor en marcha."
     ],
     [
-     88.11,
-     90.052,
-     "encendido!"
+     157.018,
+     158.27,
+     "Nadie de fuera lo"
+    ],
+    [
+     158.27,
+     160.386,
+     "ha confirmado."
     ]
    ],
-   "b": 89.982
+   "b": 160.316
   },
   {
    "id": "precio",
-   "a": 89.982,
+   "a": 160.316,
    "caps": [
     [
-     90.052,
-     91.212,
+     160.386,
+     161.546,
      "¿Cuánto vale?"
     ],
     [
-     91.212,
-     92.776,
-     "El precio del torpedo"
+     161.546,
+     162.628,
+     "Es secreto."
     ],
     [
-     92.776,
-     93.858,
-     "es secreto."
-    ],
-    [
-     93.858,
-     95.188,
+     162.628,
+     163.958,
      "Pero solo el nuevo"
     ],
     [
-     95.188,
-     96.4,
+     163.958,
+     165.17,
      "submarino que lo"
     ],
     [
-     96.4,
-     97.654,
+     165.17,
+     166.424,
      "lleva costaría,"
     ],
     [
-     97.654,
-     98.944,
+     166.424,
+     167.714,
      "¡unos mil millones"
     ],
     [
-     98.944,
-     101.026,
+     167.714,
+     169.596,
      "de dólares!"
     ]
    ],
-   "b": 100.956
+   "b": 169.526
   },
   {
    "id": "cierre",
-   "a": 100.956,
+   "a": 169.526,
    "caps": [
     [
-     101.026,
-     102.746,
-     "¿Crees que se atreverían"
+     169.596,
+     170.852,
+     "¿Es un arma real,"
     ],
     [
-     102.746,
-     103.672,
-     "a usarla?"
+     170.852,
+     172.144,
+     "o un arma para dar"
     ],
     [
-     103.672,
-     105.686,
+     172.144,
+     172.874,
+     "miedo?"
+    ],
+    [
+     172.874,
+     174.888,
      "Te leo en comentarios."
     ]
    ],
-   "b": 107.186
+   "b": 176.388
   }
  ]
 }
