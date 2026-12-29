@@ -1,0 +1,47 @@
+[
+ {
+  "id": "gancho",
+  "txt": "¡Treinta minutos! Es lo que tarda, más o menos, un misil nuclear en cruzar el planeta.",
+  "pausa": 0.8
+ },
+ {
+  "id": "silo",
+  "txt": "Este es el Minuteman tres. Espera bajo tierra, en un silo de hormigón. ¡Y hay cuatrocientos listos para salir!",
+  "pausa": 0.8
+ },
+ {
+  "id": "fases",
+  "txt": "¿Cómo funciona? Son tres cohetes, uno encima de otro. Se encienden por turnos, y cada uno se suelta al gastarse.",
+  "pausa": 0.8
+ },
+ {
+  "id": "espacio",
+  "txt": "En pocos minutos ya está en el espacio, ¡a más de mil cien kilómetros de altura! Casi tres veces más arriba que la Estación Espacial.",
+  "pausa": 0.8
+ },
+ {
+  "id": "velocidad",
+  "txt": "¿Su velocidad? ¡Veinticuatro mil kilómetros por hora! Veintitrés veces la del sonido.",
+  "pausa": 0.8
+ },
+ {
+  "id": "caida",
+  "txt": "Arriba suelta la cabeza nuclear. Y desde ahí cae sola, como una piedra ardiendo.",
+  "pausa": 0.8
+ },
+ {
+  "id": "viejo",
+  "txt": "Pero hay un problema: ¡es de los años setenta! Por eso Estados Unidos fabrica otro, el Sentinel.",
+  "pausa": 0.8
+ },
+ {
+  "id": "precio",
+  "txt": "¿Y cuánto cuesta cambiarlos? ¡Hasta ciento ochenta y cinco mil millones de dólares!",
+  "pausa": 0.8
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Seguridad o una locura de dinero? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

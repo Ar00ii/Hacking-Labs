@@ -1,0 +1,42 @@
+[
+ {
+  "id": "gancho",
+  "txt": "¿Cuántas bombas nucleares hacen falta para arrasar una gran ciudad? La respuesta da miedo.",
+  "pausa": 0.8
+ },
+ {
+  "id": "hiroshima",
+  "txt": "Empecemos por Hiroshima. Una sola bomba, de quince kilotones, ¡y la ciudad quedó destruida!",
+  "pausa": 0.8
+ },
+ {
+  "id": "moderna",
+  "txt": "Hoy, una cabeza moderna suele tener entre cien y quinientos. ¡Hasta más de treinta veces más!",
+  "pausa": 0.8
+ },
+ {
+  "id": "area",
+  "txt": "Con cien kilotones, casi todas las casas caerían en unos treinta kilómetros cuadrados. ¡Más de cuatro mil campos de fútbol!",
+  "pausa": 0.8
+ },
+ {
+  "id": "respuesta",
+  "txt": "Así que la respuesta es: ¡una! Una basta para que una ciudad deje de funcionar. Sin hospitales, sin luz y sin agua.",
+  "pausa": 0.8
+ },
+ {
+  "id": "zar",
+  "txt": "Y la mayor de la historia, la Bomba del Zar, llegó a cincuenta megatones. ¡Más de tres mil Hiroshimas!",
+  "pausa": 0.8
+ },
+ {
+  "id": "mundo",
+  "txt": "¿Y cuántas hay en el mundo? ¡Doce mil ciento ochenta y siete! Casi nueve de cada diez son de Rusia o de Estados Unidos.",
+  "pausa": 0.8
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Deberían desaparecer todas? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

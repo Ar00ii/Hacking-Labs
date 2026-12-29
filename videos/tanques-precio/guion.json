@@ -1,0 +1,37 @@
+[
+ {
+  "id": "gancho",
+  "txt": "Tres tanques modernos. ¿Cuál crees que es el más caro?",
+  "pausa": 0.8
+ },
+ {
+  "id": "k2",
+  "txt": "Tercero: el K dos, de Corea del Sur. Polonia los compra por casi, ¡diecinueve millones de dólares cada uno!",
+  "pausa": 0.8
+ },
+ {
+  "id": "abrams",
+  "txt": "Segundo: el Abrams, de Estados Unidos. Pesa casi sesenta y siete toneladas. ¿Su precio? ¡Unos veinticuatro millones!",
+  "pausa": 0.8
+ },
+ {
+  "id": "leopard",
+  "txt": "Y primero: el Leopard dos A ocho, de Alemania. En el contrato de Noruega sale por, ¡unos treinta y cinco millones!",
+  "pausa": 0.8
+ },
+ {
+  "id": "porque",
+  "txt": "Ojo: es el precio del contrato entero, repartido entre los tanques. No es solo el tanque, también van cosas como repuestos y entrenamiento.",
+  "pausa": 0.8
+ },
+ {
+  "id": "escudo",
+  "txt": "Y el Leopard trae de serie una locura: un escudo que ve venir el misil, ¡y le dispara antes de que llegue!",
+  "pausa": 0.8
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Con cuál te quedas? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

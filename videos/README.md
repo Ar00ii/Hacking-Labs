@@ -51,6 +51,24 @@ Imagen real actual, dominio público (DVIDS, Departamento de Defensa de EE. UU.;
 
 Datos (fuentes secundarias, consultadas en diciembre de 2026): 48.000 t, 175 m, 20 misiles, 160 tripulantes, 120 días, sauna y piscina (Wikipedia, The National Interest, GlobalSecurity, 19FortyFive); dos cascos de presión; hielo de unos 2,5 m (TheCollector); R-39: 84 t, 16,1 m, 10 cabezas, 8.300 km (Wikipedia, GlobalSecurity); último retirado en febrero de 2023 (Wikipedia, TWZ); modernizar uno costaba como dos Borei (Marina rusa, 2012, citada por Wikipedia); ocho Borei en servicio (Army Recognition, Jamestown, 2026); primer Columbia, unos 15.000 M$ con diseño (Naval News, noviembre de 2026).
 
+## Status-6 / Poseidón (borrador: falta la narración)
+
+- Tamaño (20 m x 2 m, ~30 torpedos en volumen, ~1.000 m): H. I. Sutton. Alcance 10.000 km y 2 Mt: estimaciones; los datos reales son secretos.
+- Lanzamiento (motor de arranque y luego reactor): palabras de Putin, 29-10-2025 (TWZ, Bloomberg). Nadie independiente lo ha confirmado.
+- Ola de 500 m: Dmitri Kiseliov, Rusia-1, mayo de 2022; los expertos no la creen (Euronews, Fortune). La escena es una recreación de esa afirmación.
+- Precio: el del torpedo no se ha publicado; ~1.000 M$ por submarino es estimación de prensa.
+- Clips reales: DVIDS (dominio público) y foto oficial de la prueba Baker, 1946.
+
+## Guiones preparados (sin animar)
+
+| Carpeta | Fuentes |
+|---|---|
+| `icbm` | Ficha de la USAF (Mach 23, 1.120 km, 400 misiles); Sentinel hasta 185.000 M$: Breaking Defense, dic. 2026 |
+| `dron-vs-tanque` | Abrams SEPv3 ~24 M$ (exportación, paquete); pérdidas en Ucrania: Asia Times, 2026, estimación. 24 M / 500 = 48.000 |
+| `bomba-ciudad` | SIPRI 2026 (12.187 cabezas); radio de 5 psi con 100 kt ~3 km = ~30 km2; Bomba del Zar 50 Mt |
+| `blindados-minas` | CRS RS22707 (bajas: MRAP 6 %, Humvee blindado 22 %); JLTV ~400.000 $ |
+| `tanques-precio` | Medias de contrato: K2 Polonia ~18,7 M$, Abrams ~24 M$, Leopard 2A8 Noruega 1.900 M$ / 54 |
+
 ## Escenas 3D
 
 `lib/tres.js` (sobre three.js, licencia MIT en `lib/three.LICENSE`) trae modelos y efectos reutilizables: bombas, avión, relieve, cielo, humo, explosión y billetes.
