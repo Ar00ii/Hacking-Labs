@@ -1,29 +1,29 @@
 [
  {
   "dir": "0",
-  "t0": 82.566,
-  "t1": 84.966,
+  "t0": 77.39,
+  "t1": 79.79,
   "credito": "interior del USS Hartford, 2018",
   "n": 76
  },
  {
   "dir": "1",
-  "t0": 95.762,
-  "t1": 97.662,
+  "t0": 89.13,
+  "t1": 91.03,
   "credito": "submarino nuclear de EE. UU., 2021",
   "n": 59
  },
  {
   "dir": "2",
-  "t0": 111.382,
-  "t1": 112.782,
+  "t0": 102.95,
+  "t1": 104.35,
   "credito": "sala de control, USS Indiana, 2018",
   "n": 45
  },
  {
   "dir": "3",
-  "t0": 169.352,
-  "t1": 171.252,
+  "t0": 154.47,
+  "t1": 156.37,
   "credito": "USS Pasadena, Ártico, 2022",
   "n": 58
  }
