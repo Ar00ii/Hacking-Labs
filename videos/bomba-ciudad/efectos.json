@@ -7,13 +7,13 @@
 ],
 [
 "gancho",
-"¿Cien?",
+"¿Diez?",
 "whoosh",
 0.6
 ],
 [
 "gancho",
-"¿Veinte?",
+"¿Cien?",
 "whoosh",
 0.6
 ],
@@ -139,7 +139,7 @@
 ],
 [
 "cuenta",
-"Una gran",
+"Pero Yak",
 "whoosh",
 0.6
 ],
@@ -178,5 +178,23 @@
 "Casi nueve",
 "boom",
 0.8
+],
+[
+"yakarta",
+"Es Yakarta",
+"boom",
+1.1
+],
+[
+"yakarta",
+"Allí",
+"whoosh",
+0.6
+],
+[
+"yakarta",
+"Y mide",
+"whoosh",
+0.7
 ]
 ]

@@ -1,29 +1,29 @@
 [
  {
   "dir": "0",
-  "t0": 6.874,
-  "t1": 8.974,
+  "t0": 7.852,
+  "t1": 9.952,
   "credito": "prueba nuclear en Nevada, EE. UU.",
   "n": 67
  },
  {
   "dir": "1",
-  "t0": 69.186,
-  "t1": 73.886,
+  "t0": 85.538,
+  "t1": 90.238,
   "credito": "casa en la prueba Annie, 1953",
   "n": 145
  },
  {
   "dir": "2",
-  "t0": 87.902,
-  "t1": 91.302,
+  "t0": 104.254,
+  "t1": 107.654,
   "credito": "prueba nuclear en Nevada, EE. UU.",
   "n": 106
  },
  {
   "dir": "3",
-  "t0": 129.592,
-  "t1": 131.192,
+  "t0": 147.59,
+  "t1": 149.19,
   "credito": "Hiroshima, película de 1946",
   "n": 51
  }

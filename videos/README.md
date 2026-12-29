@@ -80,7 +80,8 @@ Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, r
 ## Bombas para una ciudad (animado; falta la voz)
 
 - Ejemplo de 100 kt (Hiroshima: 15 kt, 64 kg de uranio, menos de 1 kg fisionado: Little Boy, OSTI/Wikipedia). 100.000 t / 25 t = 4.000 camiones.
-- 5 psi con 100 kt: ~3,2 km de radio = ~32 km2 (ley de escala, Glasstone); 600 / 30 = 20. Quemaduras a ~4 km, hongo de ~13 km y ~13 s a 5 km: estimaciones.
+- Yakarta: 41,9 M hab. (ONU, World Urbanization Prospects 2025) y 3.546 km2 de zona urbana (Demographia 2025, citado por Wikipedia; PDF original no consultado). España: ~49 M.
+- 5 psi con 100 kt: ~3,2 km de radio = ~32 km2 (ley de escala, Glasstone); 3.546 / 30 = 118. El mapa es una forma aproximada, sin posiciones reales. Quemaduras a ~4 km, hongo de ~13 km y ~13 s a 5 km: estimaciones.
 - Polvo: regla 7-10 (DHS/FEMA). Medicos: 270 de 298 (ciudad de Hiroshima, CICR). 12.187 cabezas, ~86 % de Rusia y EE. UU.: SIPRI Yearbook 2026.
 - Clips (archive.org): 0707AtomBombEffects (Ejercito de EE. UU.), TaleofTw1946 (Departamento de Guerra), 202270_Operation_Doorstep (lleva aviso de copyright de Byron Inc., 1953; Public Domain Review lo da como dominio publico; no comprobada la renovacion).
 - La ciudad es ficticia y la animacion no esta a escala.

@@ -1,7 +1,12 @@
 [
  {
   "id": "gancho",
-  "txt": "¿Cuántas bombas nucleares hacen falta para acabar con una gran ciudad? ¿Cien? ¿Veinte? La respuesta real da miedo. Vamos a verlo, segundo a segundo.",
+  "txt": "¿Cuántas bombas nucleares harían falta para acabar con la ciudad más grande del mundo? ¿Diez? ¿Cien? La respuesta real da miedo. Vamos a verlo, segundo a segundo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "yakarta",
+  "txt": "No es Tokio, ni Nueva York. Es Yakarta, la capital de Indonesia. Allí viven cuarenta y dos millones de personas. ¡Casi como en toda España! Y mide unos tres mil quinientos kilómetros cuadrados.",
   "pausa": 0.3
  },
  {
@@ -41,12 +46,12 @@
  },
  {
   "id": "cuenta",
-  "txt": "Vamos a la cuenta. Una sola bomba tiraría casi todas las casas en treinta kilómetros cuadrados. Son más de cuatro mil campos de fútbol. Una gran ciudad puede medir seiscientos. Es decir: veinte bombas.",
+  "txt": "Vamos a la cuenta. Una sola bomba tiraría casi todas las casas en treinta kilómetros cuadrados. Son más de cuatro mil campos de fútbol. Pero Yakarta mide tres mil quinientos. Es decir: harían falta casi ciento veinte bombas.",
   "pausa": 0.3
  },
  {
   "id": "una",
-  "txt": "Pero hay trampa. No hace falta tirarla entera. En Hiroshima, nueve de cada diez médicos murieron o quedaron heridos. Sin hospitales, sin luz y sin agua, la ciudad se para. Así que la respuesta real es: ¡una!",
+  "txt": "Eso, para borrarla del mapa. Pero hay trampa. En Hiroshima, nueve de cada diez médicos murieron o quedaron heridos. Sin hospitales, sin luz y sin agua, una ciudad se para. Y para eso, podría bastar con... ¡una!",
   "pausa": 0.3
  },
  {
