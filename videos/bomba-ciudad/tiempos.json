@@ -1,0 +1,694 @@
+{
+ "total": 155.754,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.244,
+     "¿Cuántas bombas"
+    ],
+    [
+     1.244,
+     2.416,
+     "nucleares hacen"
+    ],
+    [
+     2.416,
+     3.706,
+     "falta para acabar"
+    ],
+    [
+     3.706,
+     5.414,
+     "con una gran ciudad?"
+    ],
+    [
+     5.414,
+     6.066,
+     "¿Cien?"
+    ],
+    [
+     6.066,
+     6.874,
+     "¿Veinte?"
+    ],
+    [
+     6.874,
+     8.164,
+     "La respuesta real"
+    ],
+    [
+     8.164,
+     9.09,
+     "da miedo."
+    ],
+    [
+     9.09,
+     10.228,
+     "Vamos a verlo,"
+    ],
+    [
+     10.228,
+     12.118,
+     "segundo a segundo."
+    ]
+   ],
+   "b": 12.048
+  },
+  {
+   "id": "atomo",
+   "a": 12.048,
+   "caps": [
+    [
+     12.118,
+     12.864,
+     "Primero,"
+    ],
+    [
+     12.864,
+     14.272,
+     "¿de dónde sale tanta"
+    ],
+    [
+     14.272,
+     15.08,
+     "fuerza?"
+    ],
+    [
+     15.08,
+     16.292,
+     "Una bomba normal"
+    ],
+    [
+     16.292,
+     18.116,
+     "solo rompe moléculas."
+    ],
+    [
+     18.116,
+     19.406,
+     "Una nuclear parte"
+    ],
+    [
+     19.406,
+     20.658,
+     "el corazón de los"
+    ],
+    [
+     20.658,
+     21.466,
+     "átomos."
+    ],
+    [
+     21.466,
+     22.718,
+     "Un átomo se rompe"
+    ],
+    [
+     22.718,
+     24.192,
+     "y golpea a otros."
+    ],
+    [
+     24.192,
+     25.604,
+     "Esos rompen a más,"
+    ],
+    [
+     25.604,
+     26.414,
+     "y a más."
+    ],
+    [
+     26.414,
+     28.134,
+     "¡Todo en una millonésima"
+    ],
+    [
+     28.134,
+     29.516,
+     "de segundo!"
+    ]
+   ],
+   "b": 29.446
+  },
+  {
+   "id": "kilo",
+   "a": 29.446,
+   "caps": [
+    [
+     29.516,
+     31.276,
+     "En la bomba de Hiroshima"
+    ],
+    [
+     31.276,
+     32.41,
+     "había sesenta y"
+    ],
+    [
+     32.41,
+     33.544,
+     "cuatro kilos de"
+    ],
+    [
+     33.544,
+     34.352,
+     "uranio."
+    ],
+    [
+     34.352,
+     35.604,
+     "¡Y se partió menos"
+    ],
+    [
+     35.604,
+     36.374,
+     "de uno!"
+    ],
+    [
+     36.374,
+     37.548,
+     "Con eso igualó a"
+    ],
+    [
+     37.548,
+     39.072,
+     "quince mil toneladas"
+    ],
+    [
+     39.072,
+     40.61,
+     "de explosivo."
+    ]
+   ],
+   "b": 40.54
+  },
+  {
+   "id": "camiones",
+   "a": 40.54,
+   "caps": [
+    [
+     40.61,
+     41.784,
+     "Una bomba de hoy"
+    ],
+    [
+     41.784,
+     43.27,
+     "puede ser casi siete"
+    ],
+    [
+     43.27,
+     44.782,
+     "veces más fuerte."
+    ],
+    [
+     44.782,
+     46.384,
+     "Para igualarla harían"
+    ],
+    [
+     46.384,
+     47.596,
+     "falta cuatro mil"
+    ],
+    [
+     47.596,
+     48.42,
+     "camiones,"
+    ],
+    [
+     48.42,
+     50.466,
+     "llenos de explosivo."
+    ]
+   ],
+   "b": 50.396
+  },
+  {
+   "id": "luz",
+   "a": 50.396,
+   "caps": [
+    [
+     50.466,
+     51.654,
+     "Segundo cero:"
+    ],
+    [
+     51.654,
+     52.424,
+     "la luz."
+    ],
+    [
+     52.424,
+     53.598,
+     "Nace una bola de"
+    ],
+    [
+     53.598,
+     54.188,
+     "fuego,"
+    ],
+    [
+     54.188,
+     55.4,
+     "más caliente que"
+    ],
+    [
+     55.4,
+     56.69,
+     "la superficie del"
+    ],
+    [
+     56.69,
+     57.264,
+     "sol."
+    ],
+    [
+     57.264,
+     58.36,
+     "Su luz llega al"
+    ],
+    [
+     58.36,
+     59.184,
+     "instante,"
+    ],
+    [
+     59.184,
+     60.28,
+     "y quema la piel"
+    ],
+    [
+     60.28,
+     62.678,
+     "a unos cuatro kilómetros."
+    ]
+   ],
+   "b": 62.608
+  },
+  {
+   "id": "golpe",
+   "a": 62.608,
+   "caps": [
+    [
+     62.678,
+     63.89,
+     "Después llega el"
+    ],
+    [
+     63.89,
+     64.62,
+     "golpe."
+    ],
+    [
+     64.62,
+     66.184,
+     "El aire sale empujado"
+    ],
+    [
+     66.184,
+     67.4,
+     "como una pared,"
+    ],
+    [
+     67.4,
+     69.186,
+     "y tira los edificios."
+    ],
+    [
+     69.186,
+     70.336,
+     "Esto es real:"
+    ],
+    [
+     70.336,
+     71.588,
+     "una prueba de mil"
+    ],
+    [
+     71.588,
+     73.228,
+     "novecientos cincuenta"
+    ],
+    [
+     73.228,
+     73.998,
+     "y tres."
+    ],
+    [
+     73.998,
+     75.172,
+     "Pero el golpe va"
+    ],
+    [
+     75.172,
+     76.346,
+     "más lento que la"
+    ],
+    [
+     76.346,
+     76.92,
+     "luz."
+    ],
+    [
+     76.92,
+     78.448,
+     "A cinco kilómetros,"
+    ],
+    [
+     78.448,
+     79.7,
+     "tarda más de diez"
+    ],
+    [
+     79.7,
+     80.964,
+     "segundos."
+    ]
+   ],
+   "b": 80.894
+  },
+  {
+   "id": "hongo",
+   "a": 80.894,
+   "caps": [
+    [
+     80.964,
+     82.45,
+     "Ahora el aire vuelve"
+    ],
+    [
+     82.45,
+     83.688,
+     "hacia dentro."
+    ],
+    [
+     83.688,
+     84.9,
+     "La bola caliente"
+    ],
+    [
+     84.9,
+     86.39,
+     "sube como un globo,"
+    ],
+    [
+     86.39,
+     87.902,
+     "y arrastra polvo."
+    ],
+    [
+     87.902,
+     89.454,
+     "Así nace el hongo."
+    ],
+    [
+     89.454,
+     90.51,
+     "¡Llega más alto"
+    ],
+    [
+     90.51,
+     91.644,
+     "que los aviones"
+    ],
+    [
+     91.644,
+     93.182,
+     "de pasajeros!"
+    ]
+   ],
+   "b": 93.112
+  },
+  {
+   "id": "polvo",
+   "a": 93.112,
+   "caps": [
+    [
+     93.182,
+     94.394,
+     "Si explota cerca"
+    ],
+    [
+     94.394,
+     95.258,
+     "del suelo,"
+    ],
+    [
+     95.258,
+     96.666,
+     "ese polvo se vuelve"
+    ],
+    [
+     96.666,
+     97.646,
+     "radiactivo,"
+    ],
+    [
+     97.646,
+     99.316,
+     "y cae con el viento."
+    ],
+    [
+     99.316,
+     100.684,
+     "Pero pierde fuerza"
+    ],
+    [
+     100.684,
+     101.442,
+     "rápido:"
+    ],
+    [
+     101.442,
+     102.658,
+     "en siete horas,"
+    ],
+    [
+     102.658,
+     103.87,
+     "queda una décima"
+    ],
+    [
+     103.87,
+     104.6,
+     "parte."
+    ],
+    [
+     104.6,
+     105.774,
+     "Por eso lo mejor"
+    ],
+    [
+     105.774,
+     107.302,
+     "es quedarse dentro,"
+    ],
+    [
+     107.302,
+     108.476,
+     "en el centro del"
+    ],
+    [
+     108.476,
+     109.74,
+     "edificio."
+    ]
+   ],
+   "b": 109.67
+  },
+  {
+   "id": "cuenta",
+   "a": 109.67,
+   "caps": [
+    [
+     109.74,
+     111.292,
+     "Vamos a la cuenta."
+    ],
+    [
+     111.292,
+     112.934,
+     "Una sola bomba tiraría"
+    ],
+    [
+     112.934,
+     114.42,
+     "casi todas las casas"
+    ],
+    [
+     114.42,
+     116.022,
+     "en treinta kilómetros"
+    ],
+    [
+     116.022,
+     117.064,
+     "cuadrados."
+    ],
+    [
+     117.064,
+     118.316,
+     "Son más de cuatro"
+    ],
+    [
+     118.316,
+     120.102,
+     "mil campos de fútbol."
+    ],
+    [
+     120.102,
+     121.236,
+     "Una gran ciudad"
+    ],
+    [
+     121.236,
+     123.294,
+     "puede medir seiscientos."
+    ],
+    [
+     123.294,
+     124.17,
+     "Es decir:"
+    ],
+    [
+     124.17,
+     125.786,
+     "veinte bombas."
+    ]
+   ],
+   "b": 125.716
+  },
+  {
+   "id": "una",
+   "a": 125.716,
+   "caps": [
+    [
+     125.786,
+     127.22,
+     "Pero hay trampa."
+    ],
+    [
+     127.22,
+     128.784,
+     "No hace falta tirarla"
+    ],
+    [
+     128.784,
+     129.592,
+     "entera."
+    ],
+    [
+     129.592,
+     130.69,
+     "En Hiroshima,"
+    ],
+    [
+     130.69,
+     132.02,
+     "nueve de cada diez"
+    ],
+    [
+     132.02,
+     133.27,
+     "médicos murieron"
+    ],
+    [
+     133.27,
+     134.938,
+     "o quedaron heridos."
+    ],
+    [
+     134.938,
+     136.192,
+     "Sin hospitales,"
+    ],
+    [
+     136.192,
+     137.644,
+     "sin luz y sin agua,"
+    ],
+    [
+     137.644,
+     139.196,
+     "la ciudad se para."
+    ],
+    [
+     139.196,
+     140.682,
+     "Así que la respuesta"
+    ],
+    [
+     140.682,
+     141.48,
+     "real es:"
+    ],
+    [
+     141.48,
+     142.354,
+     "¡una!"
+    ]
+   ],
+   "b": 142.284
+  },
+  {
+   "id": "mundo",
+   "a": 142.284,
+   "caps": [
+    [
+     142.354,
+     143.802,
+     "Y en el mundo quedan"
+    ],
+    [
+     143.802,
+     145.198,
+     "más de doce mil."
+    ],
+    [
+     145.198,
+     146.528,
+     "Casi nueve de cada"
+    ],
+    [
+     146.528,
+     147.94,
+     "diez son de Rusia,"
+    ],
+    [
+     147.94,
+     149.948,
+     "o de Estados Unidos."
+    ]
+   ],
+   "b": 149.878
+  },
+  {
+   "id": "cierre",
+   "a": 149.878,
+   "caps": [
+    [
+     149.948,
+     151.51,
+     "¿Deberían desaparecer"
+    ],
+    [
+     151.51,
+     152.24,
+     "todas?"
+    ],
+    [
+     152.24,
+     154.254,
+     "Te leo en comentarios."
+    ]
+   ],
+   "b": 155.754
+  }
+ ]
+}
