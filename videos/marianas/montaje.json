@@ -5,7 +5,7 @@
   {
    "escena": "gancho",
    "texto": "Mira",
-   "dur": 1.3,
+   "dur": 1.68,
    "arch": "baker.mp4",
    "ss": 5.95,
    "x": 0,
@@ -15,7 +15,7 @@
   {
    "escena": "burbuja",
    "texto": "En el aire",
-   "dur": 2.6,
+   "dur": 2.93,
    "arch": "efectos.mp4",
    "ss": 192.8,
    "x": 0.36,
