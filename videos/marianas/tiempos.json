@@ -1,0 +1,421 @@
+{
+ "total": 93.86,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     0.662,
+     "Tres,"
+    ],
+    [
+     0.662,
+     1.096,
+     "dos,"
+    ],
+    [
+     1.096,
+     1.67,
+     "uno..."
+    ],
+    [
+     1.67,
+     2.96,
+     "Acaba de explotar"
+    ],
+    [
+     2.96,
+     4.446,
+     "la bomba más potente"
+    ],
+    [
+     4.446,
+     5.662,
+     "de la historia,"
+    ],
+    [
+     5.662,
+     6.758,
+     "en el punto más"
+    ],
+    [
+     6.758,
+     8.622,
+     "profundo de la Tierra."
+    ],
+    [
+     8.622,
+     10.33,
+     "¿Se parte el planeta?"
+    ],
+    [
+     10.33,
+     12.104,
+     "Mira lo que pasa."
+    ]
+   ],
+   "b": 12.034
+  },
+  {
+   "id": "fosa",
+   "a": 12.034,
+   "caps": [
+    [
+     12.104,
+     13.238,
+     "Este agujero es"
+    ],
+    [
+     13.238,
+     15.22,
+     "la fosa de las Marianas."
+    ],
+    [
+     15.22,
+     17.396,
+     "Baja casi once kilómetros."
+    ],
+    [
+     17.396,
+     18.608,
+     "El monte Everest"
+    ],
+    [
+     18.608,
+     19.628,
+     "cabe entero,"
+    ],
+    [
+     19.628,
+     20.724,
+     "¡y aún le sobran"
+    ],
+    [
+     20.724,
+     22.014,
+     "dos kilómetros de"
+    ],
+    [
+     22.014,
+     23.748,
+     "agua por encima!"
+    ]
+   ],
+   "b": 23.678
+  },
+  {
+   "id": "peso",
+   "a": 23.678,
+   "caps": [
+    [
+     23.748,
+     24.844,
+     "Y toda esa agua"
+    ],
+    [
+     24.844,
+     25.496,
+     "pesa."
+    ],
+    [
+     25.496,
+     26.748,
+     "Ahí abajo es como"
+    ],
+    [
+     26.748,
+     28.312,
+     "tener un coche entero"
+    ],
+    [
+     28.312,
+     29.564,
+     "apoyado en la uña"
+    ],
+    [
+     29.564,
+     30.608,
+     "de un dedo."
+    ],
+    [
+     30.608,
+     32.058,
+     "Acuérdate de esto,"
+    ],
+    [
+     32.058,
+     33.27,
+     "porque lo cambia"
+    ],
+    [
+     33.27,
+     34.222,
+     "todo."
+    ]
+   ],
+   "b": 34.152
+  },
+  {
+   "id": "zar",
+   "a": 34.152,
+   "caps": [
+    [
+     34.222,
+     35.396,
+     "Esta es la Bomba"
+    ],
+    [
+     35.396,
+     36.244,
+     "del Zar."
+    ],
+    [
+     36.244,
+     37.496,
+     "Rusia la probó en"
+    ],
+    [
+     37.496,
+     38.668,
+     "mil novecientos"
+    ],
+    [
+     38.668,
+     39.946,
+     "sesenta y uno."
+    ],
+    [
+     39.946,
+     41.12,
+     "Es como tres mil"
+    ],
+    [
+     41.12,
+     42.566,
+     "bombas de Hiroshima"
+    ],
+    [
+     42.566,
+     43.674,
+     "juntas."
+    ]
+   ],
+   "b": 43.604
+  },
+  {
+   "id": "burbuja",
+   "a": 43.604,
+   "caps": [
+    [
+     43.674,
+     44.56,
+     "Explota."
+    ],
+    [
+     44.56,
+     46.046,
+     "El agua se convierte"
+    ],
+    [
+     46.046,
+     47.458,
+     "en vapor de golpe,"
+    ],
+    [
+     47.458,
+     48.984,
+     "y se abre una burbuja"
+    ],
+    [
+     48.984,
+     50.888,
+     "de más de un kilómetro."
+    ],
+    [
+     50.888,
+     51.792,
+     "En el aire,"
+    ],
+    [
+     51.792,
+     53.082,
+     "esa bola seguiría"
+    ],
+    [
+     53.082,
+     54.124,
+     "creciendo."
+    ],
+    [
+     54.124,
+     55.258,
+     "Pero aquí tiene"
+    ],
+    [
+     55.258,
+     56.888,
+     "todo el mar encima."
+    ],
+    [
+     56.888,
+     58.456,
+     "La burbuja se frena,"
+    ],
+    [
+     58.456,
+     59.304,
+     "se para..."
+    ],
+    [
+     59.304,
+     61.274,
+     "¡y el mar la aplasta!"
+    ]
+   ],
+   "b": 61.204
+  },
+  {
+   "id": "rebote",
+   "a": 61.204,
+   "caps": [
+    [
+     61.274,
+     62.606,
+     "Entonces rebota,"
+    ],
+    [
+     62.606,
+     64.158,
+     "y vuelve a crecer."
+    ],
+    [
+     64.158,
+     64.866,
+     "Una vez,"
+    ],
+    [
+     64.866,
+     65.496,
+     "y otra,"
+    ],
+    [
+     65.496,
+     66.986,
+     "cada vez más débil,"
+    ],
+    [
+     66.986,
+     68.772,
+     "hasta que se deshace."
+    ],
+    [
+     68.772,
+     69.44,
+     "Arriba,"
+    ],
+    [
+     69.44,
+     70.422,
+     "en un barco,"
+    ],
+    [
+     70.422,
+     71.712,
+     "notarías un golpe"
+    ],
+    [
+     71.712,
+     73.042,
+     "brutal a los siete"
+    ],
+    [
+     73.042,
+     74.306,
+     "segundos."
+    ]
+   ],
+   "b": 74.236
+  },
+  {
+   "id": "tsunami",
+   "a": 74.236,
+   "caps": [
+    [
+     74.306,
+     75.506,
+     "¿Y el tsunami?"
+    ],
+    [
+     75.506,
+     77.148,
+     "Para hacer uno gigante"
+    ],
+    [
+     77.148,
+     78.712,
+     "hay que mover cientos"
+    ],
+    [
+     78.712,
+     79.924,
+     "de kilómetros de"
+    ],
+    [
+     79.924,
+     81.022,
+     "suelo marino,"
+    ],
+    [
+     81.022,
+     82.964,
+     "como hace un terremoto."
+    ],
+    [
+     82.964,
+     84.45,
+     "La bomba solo empuja"
+    ],
+    [
+     84.45,
+     85.676,
+     "un punto."
+    ]
+   ],
+   "b": 85.606
+  },
+  {
+   "id": "fin",
+   "a": 85.606,
+   "caps": [
+    [
+     85.676,
+     87.006,
+     "Así que el planeta"
+    ],
+    [
+     87.006,
+     88.206,
+     "ni se entera."
+    ],
+    [
+     88.206,
+     89.614,
+     "La bomba más bestia"
+    ],
+    [
+     89.614,
+     90.97,
+     "de la historia..."
+    ],
+    [
+     90.97,
+     92.36,
+     "¡y gana el mar!"
+    ]
+   ],
+   "b": 93.86
+  }
+ ]
+}

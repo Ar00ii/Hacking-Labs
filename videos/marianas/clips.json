@@ -1,0 +1,16 @@
+[
+ {
+  "dir": "0",
+  "t0": 10.33,
+  "t1": 11.63,
+  "credito": "prueba nuclear bajo el agua, 1946",
+  "n": 43
+ },
+ {
+  "dir": "1",
+  "t0": 50.888,
+  "t1": 53.488,
+  "credito": "prueba nuclear en Nevada",
+  "n": 82
+ }
+]

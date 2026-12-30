@@ -104,3 +104,13 @@ Versión centrada solo en el Typhoon y en cómo funciona: doble casco, lastre, r
 Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/` y `submarino-nuclear/`. El render va por software: unos 8 minutos por video; `TROZO=a,b` rehace solo esos segundos.
 `"pausa"` en `guion.json` añade segundos de silencio tras la escena, para un ritmo más lento.
 En `efectos.json` la posición puede ser un trozo de frase: el sonido sigue a esa palabra.
+
+## Bomba del Zar en la fosa de las Marianas (animado; falta la voz)
+
+Carpeta `marianas`. Datos:
+- Profundidad: 10.935 m (+-6 m, 2021, NOAA repository 33477). Everest 8.849 m: quedarian ~2,1 km de agua encima.
+- Presion a esa profundidad: ~1.100 kg por cm2 (calculo propio: densidad x g x altura).
+- Bomba del Zar (AN602): 50 Mt, 30-10-1961, ~27 t y 8 m; 50.000 / 15 kt = 3.333 veces Hiroshima.
+- Estimaciones propias, no medidas: burbuja de ~1,2 km de ancho (mitad de la energia / presion del agua) y golpe a los ~7 s (11 km a 1,5 km/s).
+- Tsunami: un terremoto grande mueve cientos de km de fondo; USGS: Cannikin (5 Mt, 1971) no provoco terremotos en la zona.
+- Video real (archive.org): `1946-underwater-nuclear-test-1080p` (prueba Baker, coloreada) y `0707AtomBombEffects`.
