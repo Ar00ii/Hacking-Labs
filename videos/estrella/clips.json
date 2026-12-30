@@ -1,0 +1,90 @@
+[
+ {
+  "dir": "0",
+  "t0": 0.0,
+  "t1": 1.12,
+  "credito": "el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 37
+ },
+ {
+  "dir": "1",
+  "t0": 1.11,
+  "t1": 2.63,
+  "credito": "erupción solar, NASA/SDO",
+  "modo": "lleno",
+  "n": 48
+ },
+ {
+  "dir": "2",
+  "t0": 2.63,
+  "t1": 3.63,
+  "credito": "la Tierra desde la estación espacial",
+  "modo": "lleno",
+  "n": 33
+ },
+ {
+  "dir": "3",
+  "t0": 7.91,
+  "t1": 9.79,
+  "credito": "el Sol en 4K, NASA/SDO",
+  "modo": "lleno",
+  "n": 60
+ },
+ {
+  "dir": "4",
+  "t0": 11.65,
+  "t1": 13.35,
+  "credito": "el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 54
+ },
+ {
+  "dir": "5",
+  "t0": 13.31,
+  "t1": 16.08,
+  "credito": "arcos de plasma, NASA/SDO",
+  "modo": "lleno",
+  "n": 87
+ },
+ {
+  "dir": "6",
+  "t0": 16.0,
+  "t1": 19.1,
+  "credito": "erupción solar, NASA/SDO",
+  "modo": "lleno",
+  "n": 96
+ },
+ {
+  "dir": "7",
+  "t0": 31.87,
+  "t1": 34.07,
+  "credito": "Mercurio ante el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 75
+ },
+ {
+  "dir": "8",
+  "t0": 60.31,
+  "t1": 62.19,
+  "credito": "la Tierra desde la estación espacial",
+  "modo": "lleno",
+  "n": 60
+ },
+ {
+  "dir": "9",
+  "t0": 71.85,
+  "t1": 73.45,
+  "credito": "erupción solar, NASA/SDO",
+  "modo": "lleno",
+  "n": 51
+ },
+ {
+  "dir": "10",
+  "t0": 81.79,
+  "t1": 84.23,
+  "credito": "erupción solar, NASA/SDO",
+  "modo": "lleno",
+  "n": 77
+ }
+]

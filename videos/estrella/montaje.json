@@ -1,0 +1,136 @@
+{
+ "fuente": "NASA (dominio público)",
+ "alto": 1006,
+ "clips": [
+  {
+   "escena": "gancho",
+   "texto": "Con la energía",
+   "antes": 0.15,
+   "dur": 1.12,
+   "arch": "y5.mp4",
+   "ss": 77.2,
+   "x": 0.42,
+   "modo": "lleno",
+   "credito": "el Sol, NASA/SDO",
+   "pre": "eq=gamma=1.1:saturation=1.1,"
+  },
+  {
+   "escena": "gancho",
+   "texto": "sol se puede",
+   "antes": 0.08,
+   "dur": 1.52,
+   "arch": "arch.mp4",
+   "ss": 28.2,
+   "vel": 1.4,
+   "x": 0.8,
+   "modo": "lleno",
+   "credito": "erupción solar, NASA/SDO",
+   "pre": "hue=h=-10:s=1.25,eq=gamma=1.18:contrast=1.08,"
+  },
+  {
+   "escena": "gancho",
+   "texto": "un planeta",
+   "antes": 0.0,
+   "dur": 1.0,
+   "arch": "iss.mp4",
+   "ss": 637,
+   "x": 0.62,
+   "modo": "lleno",
+   "pre": "crop=iw:ih*.9:0:ih*.05,",
+   "credito": "la Tierra desde la estación espacial"
+  },
+  {
+   "escena": "gancho",
+   "texto": "pero con",
+   "antes": 0.08,
+   "dur": 1.88,
+   "arch": "flare.mp4",
+   "ss": 24.4,
+   "x": 0.62,
+   "modo": "lleno",
+   "credito": "el Sol en 4K, NASA/SDO",
+   "pre": "crop=iw:ih*.92:0:ih*.04,eq=gamma=1.15,"
+  },
+  {
+   "escena": "pila",
+   "texto": "Esta es",
+   "antes": 0.08,
+   "dur": 1.7,
+   "arch": "arch.mp4",
+   "ss": 10.0,
+   "x": 0.52,
+   "modo": "lleno",
+   "credito": "el Sol, NASA/SDO",
+   "pre": "hue=h=-10:s=1.25,eq=gamma=1.18:contrast=1.08,"
+  },
+  {
+   "escena": "pila",
+   "texto": "En un solo",
+   "antes": 0.02,
+   "dur": 2.77,
+   "arch": "y5.mp4",
+   "ss": 143.5,
+   "x": 0.52,
+   "modo": "lleno",
+   "credito": "arcos de plasma, NASA/SDO",
+   "pre": "eq=gamma=1.1,"
+  },
+  {
+   "escena": "pila",
+   "texto": "energía",
+   "antes": 0.05,
+   "dur": 3.1,
+   "arch": "y5.mp4",
+   "ss": 225.5,
+   "x": 0.72,
+   "modo": "lleno",
+   "credito": "erupción solar, NASA/SDO"
+  },
+  {
+   "escena": "espejos",
+   "texto": "¿Y de dónde",
+   "antes": 0.08,
+   "dur": 2.2,
+   "arch": "transito.mp4",
+   "ss": 19.6,
+   "x": 0.16,
+   "modo": "lleno",
+   "credito": "Mercurio ante el Sol, NASA/SDO",
+   "vel": 0.45
+  },
+  {
+   "escena": "reventar",
+   "texto": "Y aquí",
+   "antes": 0.08,
+   "dur": 1.88,
+   "arch": "iss.mp4",
+   "ss": 1057,
+   "x": 0.75,
+   "modo": "lleno",
+   "pre": "crop=iw:ih*.9:0:ih*.05,",
+   "credito": "la Tierra desde la estación espacial"
+  },
+  {
+   "escena": "tiempo",
+   "texto": "¿Y cuánto",
+   "antes": 0.08,
+   "dur": 1.6,
+   "arch": "y5.mp4",
+   "ss": 100.5,
+   "x": 0.35,
+   "modo": "lleno",
+   "credito": "erupción solar, NASA/SDO"
+  },
+  {
+   "escena": "cierre",
+   "texto": "Así que",
+   "antes": 0.08,
+   "dur": 2.44,
+   "arch": "arch.mp4",
+   "ss": 64.0,
+   "x": 0.8,
+   "modo": "lleno",
+   "credito": "erupción solar, NASA/SDO"
+  }
+ ]
+}

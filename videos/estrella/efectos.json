@@ -1,0 +1,176 @@
+[
+ [
+  "gancho",
+  "Con la energía",
+  "boom",
+  0.5
+ ],
+ [
+  "gancho",
+  "sol se puede",
+  "whoosh",
+  0.4
+ ],
+ [
+  "gancho",
+  "¡Y se puede",
+  "whoosh",
+  0.6
+ ],
+ [
+  "gancho",
+  "cuánto tard",
+  "boom",
+  1.0
+ ],
+ [
+  "gancho",
+  "Es la Estrella",
+  "whoosh",
+  0.6
+ ],
+ [
+  "gancho",
+  "Vamos",
+  "ping",
+  0.4
+ ],
+ [
+  "pila",
+  "En un solo",
+  "whoosh",
+  0.4
+ ],
+ [
+  "pila",
+  "energía",
+  "boom",
+  0.5
+ ],
+ [
+  "pila",
+  "A la Tierra",
+  "ping",
+  0.5
+ ],
+ [
+  "espejos",
+  "Paso uno",
+  "ping",
+  0.5
+ ],
+ [
+  "espejos",
+  "Rodeamos",
+  "whoosh",
+  0.4
+ ],
+ [
+  "espejos",
+  "¡Desmont",
+  "boom",
+  0.6
+ ],
+ [
+  "espejos",
+  "con robots",
+  "whoosh",
+  0.4
+ ],
+ [
+  "espejos",
+  "más robots",
+  "ping",
+  0.4
+ ],
+ [
+  "rayo",
+  "Paso dos",
+  "ping",
+  0.5
+ ],
+ [
+  "rayo",
+  "disparar",
+  "boom",
+  0.8
+ ],
+ [
+  "rayo",
+  "en láser",
+  "whoosh",
+  0.6
+ ],
+ [
+  "rayo",
+  "Tardaría",
+  "whoosh",
+  0.4
+ ],
+ [
+  "reventar",
+  "Paso tres",
+  "ping",
+  0.5
+ ],
+ [
+  "reventar",
+  "Si solo",
+  "boom",
+  0.8
+ ],
+ [
+  "reventar",
+  "la gravedad",
+  "whoosh",
+  0.6
+ ],
+ [
+  "reventar",
+  "Tienes",
+  "boom",
+  1.0
+ ],
+ [
+  "tiempo",
+  "¿Y cuánto",
+  "whoosh",
+  0.4
+ ],
+ [
+  "tiempo",
+  0.3,
+  "boom",
+  0.9
+ ],
+ [
+  "tiempo",
+  0.6,
+  "boom",
+  0.9
+ ],
+ [
+  "tiempo",
+  0.91,
+  "boom",
+  1.0
+ ],
+ [
+  "cierre",
+  "Solo nos",
+  "whoosh",
+  0.4
+ ],
+ [
+  "cierre",
+  "destruir otro",
+  "boom",
+  0.8
+ ],
+ [
+  "cierre",
+  "¿Tú",
+  "ping",
+  0.5
+ ]
+]

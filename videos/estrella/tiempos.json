@@ -1,0 +1,439 @@
+{
+ "total": 91.36,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.19,
+     "Con la energía del"
+    ],
+    [
+     1.19,
+     2.63,
+     "sol se puede destruir"
+    ],
+    [
+     2.63,
+     3.67,
+     "un planeta entero."
+    ],
+    [
+     3.67,
+     4.95,
+     "¡Y se puede calcular"
+    ],
+    [
+     4.95,
+     6.086,
+     "cuánto tardaría!"
+    ],
+    [
+     6.31,
+     7.35,
+     "Es la Estrella de"
+    ],
+    [
+     7.35,
+     7.977,
+     "la Muerte,"
+    ],
+    [
+     7.99,
+     9.03,
+     "pero con física"
+    ],
+    [
+     9.03,
+     9.584,
+     "de verdad."
+    ],
+    [
+     9.83,
+     11.191,
+     "Vamos a construirla."
+    ]
+   ],
+   "b": 11.66
+  },
+  {
+   "id": "pila",
+   "a": 11.66,
+   "caps": [
+    [
+     11.73,
+     12.93,
+     "Esta es nuestra"
+    ],
+    [
+     12.93,
+     13.326,
+     "pila."
+    ],
+    [
+     13.33,
+     14.69,
+     "En un solo segundo,"
+    ],
+    [
+     14.69,
+     16.05,
+     "el sol suelta más"
+    ],
+    [
+     16.05,
+     17.01,
+     "energía de la que"
+    ],
+    [
+     17.01,
+     18.13,
+     "hemos gastado en"
+    ],
+    [
+     18.13,
+     19.17,
+     "toda la historia."
+    ],
+    [
+     19.17,
+     20.45,
+     "Pero casi toda se"
+    ],
+    [
+     20.45,
+     21.65,
+     "pierde en el espacio."
+    ],
+    [
+     21.65,
+     23.09,
+     "A la Tierra le llega"
+    ],
+    [
+     23.09,
+     24.29,
+     "menos de una parte"
+    ],
+    [
+     24.29,
+     25.83,
+     "entre mil millones."
+    ]
+   ],
+   "b": 26.12
+  },
+  {
+   "id": "espejos",
+   "a": 26.12,
+   "caps": [
+    [
+     26.19,
+     27.146,
+     "Paso uno:"
+    ],
+    [
+     27.15,
+     28.637,
+     "atraparla toda."
+    ],
+    [
+     28.75,
+     29.87,
+     "Rodeamos el sol"
+    ],
+    [
+     29.87,
+     31.07,
+     "con miles de millones"
+    ],
+    [
+     31.07,
+     31.944,
+     "de espejos."
+    ],
+    [
+     31.95,
+     33.15,
+     "¿Y de dónde sacamos"
+    ],
+    [
+     33.15,
+     33.984,
+     "tanto metal?"
+    ],
+    [
+     34.11,
+     35.71,
+     "¡Desmontando Mercurio!"
+    ],
+    [
+     35.71,
+     36.75,
+     "Dos investigadores"
+    ],
+    [
+     36.75,
+     38.27,
+     "de Oxford lo calcularon:"
+    ],
+    [
+     38.27,
+     39.87,
+     "con robots que fabrican"
+    ],
+    [
+     39.87,
+     40.83,
+     "más robots,"
+    ],
+    [
+     40.83,
+     41.87,
+     "tardaríamos solo"
+    ],
+    [
+     41.87,
+     42.823,
+     "unas décadas."
+    ]
+   ],
+   "b": 43.14
+  },
+  {
+   "id": "rayo",
+   "a": 43.14,
+   "caps": [
+    [
+     43.21,
+     44.17,
+     "Paso dos:"
+    ],
+    [
+     44.17,
+     45.097,
+     "disparar."
+    ],
+    [
+     45.21,
+     46.33,
+     "Juntar la luz con"
+    ],
+    [
+     46.33,
+     47.53,
+     "espejos no basta,"
+    ],
+    [
+     47.53,
+     48.57,
+     "porque se abre por"
+    ],
+    [
+     48.57,
+     49.233,
+     "el camino."
+    ],
+    [
+     49.29,
+     50.41,
+     "Hay que convertirla"
+    ],
+    [
+     50.41,
+     51.45,
+     "en láser:"
+    ],
+    [
+     51.45,
+     52.73,
+     "luz que viaja toda"
+    ],
+    [
+     52.73,
+     53.26,
+     "junta,"
+    ],
+    [
+     53.29,
+     54.65,
+     "en la misma dirección."
+    ],
+    [
+     54.65,
+     56.17,
+     "Tardaría ocho minutos"
+    ],
+    [
+     56.17,
+     57.365,
+     "en llegar a la Tierra."
+    ]
+   ],
+   "b": 57.68
+  },
+  {
+   "id": "reventar",
+   "a": 57.68,
+   "caps": [
+    [
+     57.75,
+     58.79,
+     "Paso tres:"
+    ],
+    [
+     58.79,
+     60.39,
+     "reventar el planeta."
+    ],
+    [
+     60.39,
+     61.67,
+     "Y aquí viene lo"
+    ],
+    [
+     61.67,
+     62.23,
+     "difícil."
+    ],
+    [
+     62.23,
+     63.59,
+     "Si solo lo rompes,"
+    ],
+    [
+     63.59,
+     64.79,
+     "la gravedad vuelve"
+    ],
+    [
+     64.79,
+     65.99,
+     "a juntar los trozos."
+    ],
+    [
+     65.99,
+     67.27,
+     "Tienes que lanzarlos"
+    ],
+    [
+     67.27,
+     68.23,
+     "a más de cuarenta"
+    ],
+    [
+     68.23,
+     69.51,
+     "mil kilómetros por"
+    ],
+    [
+     69.51,
+     69.91,
+     "hora,"
+    ],
+    [
+     69.91,
+     71.11,
+     "para que no vuelvan"
+    ],
+    [
+     71.11,
+     71.581,
+     "nunca."
+    ]
+   ],
+   "b": 71.86
+  },
+  {
+   "id": "tiempo",
+   "a": 71.86,
+   "caps": [
+    [
+     71.93,
+     73.49,
+     "¿Y cuánto tardaría?"
+    ],
+    [
+     73.49,
+     74.121,
+     "Marte,"
+    ],
+    [
+     74.13,
+     75.49,
+     "unas cuatro horas."
+    ],
+    [
+     75.49,
+     76.29,
+     "La Tierra,"
+    ],
+    [
+     76.29,
+     77.81,
+     "una semana disparando"
+    ],
+    [
+     77.81,
+     78.61,
+     "sin parar."
+    ],
+    [
+     78.61,
+     79.81,
+     "Y Júpiter,"
+    ],
+    [
+     79.81,
+     81.564,
+     "¡más de cien años!"
+    ]
+   ],
+   "b": 81.8
+  },
+  {
+   "id": "cierre",
+   "a": 81.8,
+   "caps": [
+    [
+     81.87,
+     83.31,
+     "Así que la física"
+    ],
+    [
+     83.31,
+     84.27,
+     "no lo prohíbe."
+    ],
+    [
+     84.27,
+     85.87,
+     "Solo nos falta desmontar"
+    ],
+    [
+     85.87,
+     86.59,
+     "un planeta para"
+    ],
+    [
+     86.59,
+     87.59,
+     "destruir otro."
+    ],
+    [
+     87.59,
+     89.23,
+     "¿Tú cuál destruirías"
+    ],
+    [
+     89.23,
+     89.654,
+     "primero?"
+    ]
+   ],
+   "b": 91.36
+  }
+ ]
+}

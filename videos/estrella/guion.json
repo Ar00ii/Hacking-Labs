@@ -1,0 +1,37 @@
+[
+ {
+  "id": "gancho",
+  "txt": "Con la energía del sol se puede destruir un planeta entero. ¡Y se puede calcular cuánto tardaría! Es la Estrella de la Muerte, pero con física de verdad. Vamos a construirla.",
+  "pausa": 0.3
+ },
+ {
+  "id": "pila",
+  "txt": "Esta es nuestra pila. En un solo segundo, el sol suelta más energía de la que hemos gastado en toda la historia. Pero casi toda se pierde en el espacio. A la Tierra le llega menos de una parte entre mil millones.",
+  "pausa": 0.3
+ },
+ {
+  "id": "espejos",
+  "txt": "Paso uno: atraparla toda. Rodeamos el sol con miles de millones de espejos. ¿Y de dónde sacamos tanto metal? ¡Desmontando Mercurio! Dos investigadores de Oxford lo calcularon: con robots que fabrican más robots, tardaríamos solo unas décadas.",
+  "pausa": 0.3
+ },
+ {
+  "id": "rayo",
+  "txt": "Paso dos: disparar. Juntar la luz con espejos no basta, porque se abre por el camino. Hay que convertirla en láser: luz que viaja toda junta, en la misma dirección. Tardaría ocho minutos en llegar a la Tierra.",
+  "pausa": 0.3
+ },
+ {
+  "id": "reventar",
+  "txt": "Paso tres: reventar el planeta. Y aquí viene lo difícil. Si solo lo rompes, la gravedad vuelve a juntar los trozos. Tienes que lanzarlos a más de cuarenta mil kilómetros por hora, para que no vuelvan nunca.",
+  "pausa": 0.3
+ },
+ {
+  "id": "tiempo",
+  "txt": "¿Y cuánto tardaría? Marte, unas cuatro horas. La Tierra, una semana disparando sin parar. Y Júpiter, ¡más de cien años!",
+  "pausa": 0.3
+ },
+ {
+  "id": "cierre",
+  "txt": "Así que la física no lo prohíbe. Solo nos falta desmontar un planeta para destruir otro. ¿Tú cuál destruirías primero?",
+  "pausa": 0.3
+ }
+]

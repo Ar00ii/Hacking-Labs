@@ -1,0 +1,2 @@
+- `sol.jpg`: fotograma del Observatorio de Dinámica Solar, NASA/SDO (dominio público).
+- `mercurio.jpg`, `marte.jpg`, `jupiter.jpg`, `estrellas.jpg`: Solar System Scope (https://www.solarsystemscope.com/textures/), CC BY 4.0, hechas con datos de la NASA.

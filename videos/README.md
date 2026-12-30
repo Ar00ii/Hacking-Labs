@@ -128,3 +128,12 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 - Video real (DVIDS, dominio publico): 1007230 (vuelta a Norfolk, mayo de 2026), 865184 (Ford con aliados de la OTAN, 2022), 876281 (operaciones de vuelo, 2023) y 978417 (Neptune Strike, 2025). En `montaje.json`, `modo` "lleno" recorta a pantalla completa y "mar" prolonga cielo y mar.
 - Miniatura: foto real de la Marina de EE. UU. (8-04-2017, Wikimedia Commons, "Bow view of USS Gerald R. Ford"), con cielo y mar prolongados.
 - Voz: ElevenLabs, Mark - Warm, Calm Narrator.
+
+## `estrella/` · Un arma con la energía del Sol (la Estrella de la Muerte con física real)
+
+- Cuentas propias: energía para dispersar un planeta = 3GM²/5R, dividida entre la luminosidad del Sol (3,828·10²⁶ W), con un 100 % de eficiencia. Marte: 3,5 h. Tierra: 6,8 días (7,5 con su densidad real). Júpiter: unos 171 años ("más de cien").
+- A la Tierra le llega 1 parte de cada 2.200 millones de la luz del Sol. Un segundo de Sol equivale a unos 600.000 años del consumo mundial actual.
+- Enjambre hecho con Mercurio: Armstrong y Sandberg, "Eternity in six hours", Acta Astronautica 89 (2013). Es un estudio teórico y discutido; el video lo avisa.
+- Velocidad de escape de la Tierra: 40.270 km/h.
+- Imagen real: NASA/SDO, NASA/JSC y Blue Marble 2012 (NASA/NOAA/GSFC), dominio público. Texturas: ver `lib/planetas/CREDITOS.md`.
+- El 3D está en `lib/espacio.js`: Sol, planetas que se parten en trozos, enjambre de espejos y láser.
