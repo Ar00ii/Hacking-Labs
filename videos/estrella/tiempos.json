@@ -1,5 +1,5 @@
 {
- "total": 135.16,
+ "total": 78.483,
  "scenes": [
   {
    "id": "gancho",
@@ -7,637 +7,374 @@
    "caps": [
     [
      0.15,
-     1.51,
-     "Con toda la energía"
+     1.35,
+     "¡Así se destruye"
     ],
     [
-     1.51,
-     2.07,
-     "del Sol,"
+     1.35,
+     2.31,
+     "un planeta de un"
     ],
     [
-     2.07,
-     3.11,
-     "los océanos de la"
+     2.31,
+     3.283,
+     "solo disparo!"
     ],
     [
-     3.11,
-     4.15,
-     "Tierra hervirían"
+     3.35,
+     4.55,
+     "Y la munición ya"
     ],
     [
-     4.15,
-     5.35,
-     "en diez segundos."
+     4.55,
+     5.348,
+     "la tenemos:"
     ],
     [
-     5.35,
-     6.63,
-     "En una semana no"
-    ],
-    [
-     6.63,
-     7.808,
-     "quedaría planeta."
-    ],
-    [
-     7.99,
-     9.27,
-     "¡Esta es la Estrella"
-    ],
-    [
-     9.27,
-     9.99,
-     "de la Muerte!"
-    ],
-    [
-     9.99,
-     11.43,
-     "Y así funcionaría"
-    ],
-    [
-     11.43,
-     11.909,
-     "de verdad."
+     5.43,
+     6.296,
+     "es el Sol."
     ]
    ],
-   "b": 12.46
+   "b": 6.5
   },
   {
-   "id": "fusion",
-   "a": 12.46,
+   "id": "problema",
+   "a": 6.5,
    "caps": [
     [
-     12.53,
-     14.13,
-     "El Sol es un reactor"
+     6.57,
+     8.318,
+     "Pero hay un problema."
     ],
     [
-     14.13,
-     14.912,
-     "de fusión."
+     8.33,
+     9.45,
+     "Si le disparas a"
     ],
     [
-     14.93,
-     16.45,
-     "Cada segundo convierte"
+     9.45,
+     10.49,
+     "la Tierra toda la"
     ],
     [
-     16.45,
-     17.65,
-     "seiscientos millones"
+     10.49,
+     11.45,
+     "luz del Sol,"
     ],
     [
-     17.65,
-     18.53,
-     "de toneladas de"
+     11.45,
+     12.57,
+     "tarda una semana"
     ],
     [
-     18.53,
-     19.987,
-     "hidrógeno en helio."
+     12.57,
+     13.69,
+     "en reventar."
     ],
     [
-     20.05,
-     21.09,
-     "Y por el camino,"
-    ],
-    [
-     21.09,
-     22.05,
-     "cuatro millones"
-    ],
-    [
-     22.05,
-     23.74,
-     "de toneladas desaparecen:"
-    ],
-    [
-     23.81,
-     25.33,
-     "se vuelven energía"
-    ],
-    [
-     25.33,
-     25.874,
-     "pura."
+     13.69,
+     15.102,
+     "¡Demasiado lento!"
     ]
    ],
-   "b": 26.12
+   "b": 15.32
+  },
+  {
+   "id": "truco",
+   "a": 15.32,
+   "caps": [
+    [
+     15.39,
+     16.185,
+     "¿El truco?"
+    ],
+    [
+     16.35,
+     17.675,
+     "Cargar el disparo."
+    ],
+    [
+     17.87,
+     19.15,
+     "Juntas energía,"
+    ],
+    [
+     19.15,
+     20.11,
+     "juntas más..."
+    ],
+    [
+     20.11,
+     21.55,
+     "y la sueltas toda"
+    ],
+    [
+     21.55,
+     22.116,
+     "de golpe."
+    ]
+   ],
+   "b": 23.18
   },
   {
    "id": "espejos",
-   "a": 26.12,
+   "a": 23.18,
    "caps": [
     [
-     26.19,
-     27.55,
-     "Para atraparla hay"
+     23.25,
+     24.05,
+     "Primero,"
     ],
     [
-     27.55,
-     28.51,
-     "que rodear el Sol"
+     24.05,
+     25.25,
+     "rodeas el Sol con"
     ],
     [
-     28.51,
-     29.384,
-     "de espejos."
+     25.25,
+     26.586,
+     "millones de espejos,"
     ],
     [
-     29.39,
-     30.51,
-     "El metal sale de"
+     26.61,
+     27.81,
+     "para que no se escape"
     ],
     [
-     30.51,
-     31.306,
-     "Mercurio,"
-    ],
-    [
-     31.31,
-     32.35,
-     "que es casi todo"
-    ],
-    [
-     32.35,
-     32.91,
-     "hierro."
-    ],
-    [
-     32.91,
-     34.19,
-     "Con medio planeta"
-    ],
-    [
-     34.19,
-     35.23,
-     "fabricas espejos"
-    ],
-    [
-     35.23,
-     36.51,
-     "de medio milímetro"
-    ],
-    [
-     36.51,
-     37.71,
-     "que lo tapan entero."
-    ],
-    [
-     37.71,
-     38.99,
-     "Lo harían robots"
-    ],
-    [
-     38.99,
-     40.168,
-     "que se copian solos:"
-    ],
-    [
-     40.19,
-     41.47,
-     "uno hace dos,"
-    ],
-    [
-     41.47,
-     42.67,
-     "dos hacen cuatro..."
-    ],
-    [
-     42.67,
-     44.03,
-     "En unas décadas,"
-    ],
-    [
-     44.03,
-     44.889,
-     "terminado."
+     27.81,
+     28.728,
+     "nada de luz."
     ]
    ],
-   "b": 45.06
+   "b": 28.8
   },
   {
-   "id": "limite",
-   "a": 45.06,
+   "id": "canon",
+   "a": 28.8,
    "caps": [
     [
-     45.13,
-     46.25,
-     "¡Pero los espejos"
+     28.87,
+     30.31,
+     "Después montas el"
     ],
     [
-     46.25,
-     47.519,
-     "solos no sirven!"
+     30.31,
+     30.812,
+     "cañón:"
     ],
     [
-     47.53,
-     48.97,
-     "Por muchos que pongas,"
+     30.87,
+     32.23,
+     "un anillo más grande"
     ],
     [
-     48.97,
-     50.01,
-     "nunca calientas"
+     32.23,
+     33.03,
+     "que la Tierra,"
     ],
     [
-     50.01,
-     50.81,
-     "algo más que la"
+     33.03,
+     34.15,
+     "flotando delante"
     ],
     [
-     50.81,
-     52.25,
-     "superficie del Sol:"
+     34.15,
+     34.667,
+     "del Sol."
     ],
     [
-     52.25,
-     53.53,
-     "cinco mil quinientos"
+     34.79,
+     36.39,
+     "Los espejos le mandan"
     ],
     [
-     53.53,
-     54.01,
-     "grados."
+     36.39,
+     37.19,
+     "toda la luz,"
     ],
     [
-     54.01,
-     55.37,
-     "Así tardarías más"
-    ],
-    [
-     55.37,
-     56.942,
-     "de doscientos años."
+     37.19,
+     38.821,
+     "y él la guarda dentro."
     ]
    ],
-   "b": 57.12
+   "b": 39.0
   },
   {
-   "id": "laser",
-   "a": 57.12,
+   "id": "carga",
+   "a": 39.0,
    "caps": [
     [
-     57.19,
-     58.63,
-     "Por eso hace falta"
+     39.07,
+     39.907,
+     "Y ahora,"
     ],
     [
-     58.63,
-     59.424,
-     "un láser."
+     39.95,
+     41.07,
+     "a cargar."
     ],
     [
-     59.59,
-     60.58,
-     "Funciona así:"
+     41.07,
+     42.27,
+     "Un día..."
     ],
     [
-     60.71,
-     62.07,
-     "la luz del Sol carga"
+     42.27,
+     43.39,
+     "Tres días..."
     ],
     [
-     62.07,
-     63.51,
-     "de energía los átomos"
+     43.39,
+     44.51,
+     "¡Siete días!"
     ],
     [
-     63.51,
-     64.373,
-     "de un cristal."
+     44.51,
+     45.95,
+     "Ahí dentro ya hay"
     ],
     [
-     64.39,
-     65.51,
-     "Cuando un rayo de"
+     45.95,
+     47.15,
+     "energía para volar"
     ],
     [
-     65.51,
-     66.71,
-     "luz toca un átomo"
-    ],
-    [
-     66.71,
-     67.27,
-     "cargado,"
-    ],
-    [
-     67.27,
-     68.55,
-     "el átomo suelta"
-    ],
-    [
-     68.55,
-     70.23,
-     "otro rayo idéntico."
-    ],
-    [
-     70.23,
-     71.67,
-     "Uno son dos,"
-    ],
-    [
-     71.67,
-     72.839,
-     "dos son cuatro,"
-    ],
-    [
-     72.87,
-     74.07,
-     "y todos salen en"
-    ],
-    [
-     74.07,
-     75.27,
-     "la misma dirección."
-    ],
-    [
-     75.27,
-     76.47,
-     "Estos láseres de"
-    ],
-    [
-     76.47,
-     77.746,
-     "Sol ya existen."
+     47.15,
+     49.05,
+     "un planeta entero."
     ]
    ],
-   "b": 78.06
-  },
-  {
-   "id": "apuntar",
-   "a": 78.06,
-   "caps": [
-    [
-     78.13,
-     78.77,
-     "Ahora,"
-    ],
-    [
-     78.77,
-     79.793,
-     "apunta bien."
-    ],
-    [
-     79.81,
-     81.17,
-     "La luz tarda ocho"
-    ],
-    [
-     81.17,
-     82.339,
-     "minutos en llegar,"
-    ],
-    [
-     82.37,
-     83.41,
-     "y mientras tanto"
-    ],
-    [
-     83.41,
-     84.61,
-     "la Tierra se mueve"
-    ],
-    [
-     84.61,
-     86.174,
-     "quince mil kilómetros:"
-    ],
-    [
-     86.29,
-     87.41,
-     "más que su propio"
-    ],
-    [
-     87.41,
-     87.97,
-     "tamaño."
-    ],
-    [
-     87.97,
-     89.01,
-     "Hay que disparar"
-    ],
-    [
-     89.01,
-     90.83,
-     "adonde va a estar."
-    ]
-   ],
-   "b": 90.76
+   "b": 48.98
   },
   {
    "id": "fuego",
-   "a": 90.76,
+   "a": 48.98,
    "caps": [
     [
-     90.83,
-     91.47,
+     49.05,
+     49.782,
      "¡Fuego!"
-    ],
-    [
-     91.47,
-     92.91,
-     "A los diez segundos,"
-    ],
-    [
-     92.91,
-     94.345,
-     "adiós océanos."
-    ],
-    [
-     94.35,
-     95.63,
-     "A los dos minutos,"
-    ],
-    [
-     95.63,
-     96.83,
-     "la corteza entera"
-    ],
-    [
-     96.83,
-     97.63,
-     "es lava."
-    ],
-    [
-     97.63,
-     98.99,
-     "Pero romperla no"
-    ],
-    [
-     98.99,
-     99.39,
-     "basta,"
-    ],
-    [
-     99.39,
-     100.35,
-     "porque la gravedad"
-    ],
-    [
-     100.35,
-     101.31,
-     "vuelve a juntar"
-    ],
-    [
-     101.31,
-     102.03,
-     "los trozos."
-    ],
-    [
-     102.03,
-     103.15,
-     "Cada uno tiene que"
-    ],
-    [
-     103.15,
-     104.43,
-     "salir a más de cuarenta"
-    ],
-    [
-     104.43,
-     105.63,
-     "mil kilómetros por"
-    ],
-    [
-     105.63,
-     105.97,
-     "hora."
-    ],
-    [
-     106.03,
-     107.31,
-     "Eso cuesta lo mismo"
-    ],
-    [
-     107.31,
-     108.35,
-     "que mil billones"
-    ],
-    [
-     108.35,
-     109.522,
-     "de bombas del Zar."
     ]
    ],
-   "b": 110.02
+   "b": 51.32
   },
   {
-   "id": "tiempo",
-   "a": 110.02,
+   "id": "viaje",
+   "a": 51.32,
    "caps": [
     [
-     110.09,
-     111.081,
-     "¿Cuánto tardas?"
+     51.39,
+     52.83,
+     "Una semana de Sol,"
     ],
     [
-     111.21,
-     111.93,
-     "Marte,"
+     52.83,
+     54.227,
+     "en un solo segundo."
     ],
     [
-     111.93,
-     112.89,
-     "cuatro horas."
+     54.35,
+     55.47,
+     "El rayo cruza el"
     ],
     [
-     112.89,
-     113.764,
-     "La Tierra,"
+     55.47,
+     56.43,
+     "espacio durante"
     ],
     [
-     113.77,
-     114.653,
-     "una semana."
+     56.43,
+     57.39,
+     "ocho minutos,"
     ],
     [
-     114.89,
-     115.77,
-     "Júpiter,"
+     57.39,
+     58.845,
+     "y nadie lo ve venir,"
     ],
     [
-     115.77,
-     117.29,
-     "ciento setenta años."
+     58.91,
+     59.95,
+     "porque viaja a la"
     ],
     [
-     117.29,
-     118.25,
-     "Pero eso es con"
+     59.95,
+     60.99,
+     "velocidad de la"
     ],
     [
-     118.25,
-     119.61,
-     "un láser perfecto."
-    ],
-    [
-     119.61,
-     120.97,
-     "Los de Sol que tenemos"
-    ],
-    [
-     120.97,
-     122.33,
-     "hoy aprovechan menos"
-    ],
-    [
-     122.33,
-     123.69,
-     "del cinco por ciento."
-    ],
-    [
-     123.69,
-     124.73,
-     "Con uno así,"
-    ],
-    [
-     124.73,
-     126.01,
-     "la Tierra aguantaría"
-    ],
-    [
-     126.01,
-     127.51,
-     "casi cinco meses."
+     60.99,
+     61.357,
+     "luz."
     ]
    ],
-   "b": 127.68
+   "b": 61.42
+  },
+  {
+   "id": "impacto",
+   "a": 61.42,
+   "caps": [
+    [
+     61.49,
+     62.53,
+     "Cuando lo ves..."
+    ],
+    [
+     62.53,
+     63.606,
+     "¡ya te ha dado!"
+    ]
+   ],
+   "b": 67.5
   },
   {
    "id": "cierre",
-   "a": 127.68,
+   "a": 67.5,
    "caps": [
     [
-     127.75,
-     129.03,
-     "La energía ya está"
+     67.57,
+     69.229,
+     "¿Y por qué no existe?"
     ],
     [
-     129.03,
-     129.75,
-     "ahí arriba."
+     69.25,
+     70.45,
+     "Porque nadie sabe"
     ],
     [
-     129.75,
-     131.27,
-     "Solo falta la máquina."
+     70.45,
+     71.81,
+     "guardar tanta energía"
     ],
     [
-     131.27,
-     132.95,
-     "¿A qué planeta dispararías"
+     71.81,
+     72.77,
+     "sin que le explote"
     ],
     [
-     132.95,
-     133.434,
-     "primero?"
+     72.77,
+     73.315,
+     "en la cara."
+    ],
+    [
+     73.33,
+     74.93,
+     "Pero si lo tuvieras..."
+    ],
+    [
+     74.93,
+     75.97,
+     "¿a qué planeta le"
+    ],
+    [
+     75.97,
+     76.87,
+     "dispararías?"
     ]
    ],
-   "b": 135.16
+   "b": 78.483
   }
  ]
 }

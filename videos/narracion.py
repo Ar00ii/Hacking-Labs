@@ -71,7 +71,11 @@ def ping():
     u=np.arange(int(.7*SR))/SR; return np.sin(2*np.pi*1180*u)*np.exp(-u*8)
 S={x['id']:x for x in T}; at=lambda i,p:next(c[0] for c in S[i]['caps'] if p in c[2]) if isinstance(p,str) else S[i]['a']+p*(S[i]['b']-S[i]['a'])
 for x in T[1:]: add(x['a']-.3,whoosh(.6),.25)
-FX=dict(boom=boom,ping=ping,whoosh=lambda:whoosh(1.6))
+def carga(l=2.6):  # energia que se acumula: tono que sube
+    u=np.arange(int(l*SR))/SR; k=u/l; w=2*np.pi*np.cumsum(70+620*k**2.2)/SR; return (np.sin(w)*.5+np.sin(w*1.507)*.3+np.sin(w*2.01)*.2*k)*k**1.4*(.8+.2*np.sin(2*np.pi*(6+22*k)*u))*np.minimum(1,(l-u)/.03)
+def rayo(l=2.4):  # disparo: golpe grave + rugido
+    u=np.arange(int(l*SR))/SR; n=rng.normal(size=len(u)); return (lp(n,520)*2.4+np.sin(2*np.pi*(52*u+30*(1-np.exp(-u*6))))*.9+np.sin(2*np.pi*(880*np.exp(-u*3.2)+140)*u)*.25)*np.minimum(1,u/.015)*np.exp(-u*.9)*np.minimum(1,(l-u)/.5)
+FX=dict(boom=boom,ping=ping,whoosh=lambda:whoosh(1.6),carga=carga,rayo=rayo)
 for e in json.load(open(d+'/efectos.json')):  # [escena, proporcion|"golpe"|"texto de la frase", tipo, volumen, retardo]
     add((S[e[0]]['caps'][-1][1] if e[1]=='golpe' else at(e[0],e[1]))+(e[4] if len(e)>4 else 0),FX[e[2]](),e[3])
 u=np.arange(N)/SR; dr=sum(np.sin(2*np.pi*h*u+p)*(1+.4*np.sin(2*np.pi*.07*u+p)) for h,p in((55,0),(82.5,1),(110.3,2),(164.8,4)))/4

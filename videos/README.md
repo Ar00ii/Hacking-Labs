@@ -129,17 +129,11 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 - Miniatura: foto real de la Marina de EE. UU. (8-04-2017, Wikimedia Commons, "Bow view of USS Gerald R. Ford"), con cielo y mar prolongados.
 - Voz: ElevenLabs, Mark - Warm, Calm Narrator.
 
-## `estrella/` · Un arma con la energía del Sol (la Estrella de la Muerte con física real)
+## `estrella/` · Un cañón con la energía del Sol que destruye un planeta de un disparo
 
-- Cuentas propias: energía para dispersar un planeta = 3GM²/5R, dividida entre la luminosidad del Sol (3,828·10²⁶ W), con un 100 % de eficiencia. Marte: 3,5 h. Tierra: 6,8 días (7,5 con su densidad real). Júpiter: unos 171 años ("más de cien").
-- Fusión: unos 600 millones de toneladas de hidrógeno por segundo; L/c² = 4,26 millones de toneladas convertidas en energía (el 0,7 %).
-- Océanos: calentar y evaporar toda el agua cuesta unos 9,5 s de Sol entero. Fundir la corteza, unos 2 min. Supone el calor repartido por todo el planeta; el video lo avisa.
-- Tope de los espejos: con óptica pasiva nada se calienta por encima de la superficie del Sol (5.772 K). A esa temperatura la Tierra absorbe como mucho 3,2·10²² W: más de 220 años para dispersarla.
-- Puntería: 499 s de viaje de la luz × 29,8 km/s = 14.900 km, más que los 12.742 km de diámetro de la Tierra.
-- Energía de la Tierra: unas 1,07·10¹⁵ bombas del Zar (mil billones, 50 Mt cada una).
-- Láser bombeado por el Sol: récord publicado del 4,6 % (Ce:Nd:YAG, NOVA de Lisboa, 2022; antes 4,5 %, Energies 15, 5292). Con eso la Tierra aguantaría 4,8 meses.
-- Mercurio es un 70 % metal y un 30 % roca. Espejos: 3,92 kg/m² (0,5 mm) en su órbita suman la mitad de su masa.
-- Enjambre hecho con Mercurio: Armstrong y Sandberg, "Eternity in six hours", Acta Astronautica 89 (2013). Es un estudio teórico y discutido; el video lo avisa.
-- Velocidad de escape de la Tierra: 40.270 km/h.
-- Imagen real: NASA/SDO, NASA/JSC, NASA/JPL (laboratorio de DSOC), Blue Marble 2012; láser del USS Portland (DVIDS 753776 y 753777, 2020), lava del Kilauea (DVIDS 602063, 2018) y prueba nuclear Baker (1946), dominio público. Texturas: ver `lib/planetas/CREDITOS.md`.
-- El 3D está en `lib/espacio.js`: Sol, planetas que se parten en trozos, enjambre de espejos y láser.
+- Cuenta propia: energía para dispersar un planeta = 3GM²/5R, dividida entre la luminosidad del Sol (3,828·10²⁶ W). Tierra: 6,8 días de Sol entero (7,5 con su densidad real), de ahí "una semana". Supone un 100 % de eficiencia.
+- La idea: guardar esos siete días y soltarlos en un segundo. Nadie sabe almacenar tanta energía; el video lo dice al final.
+- La luz del Sol tarda 499 s (8 min 19 s) en llegar a la Tierra.
+- El cañón, los espejos y la explosión son una recreación. El tamaño del anillo es una licencia del diseño.
+- Imagen real: NASA/SDO (Sol y erupciones), NASA/JSC (Tierra), pruebas nucleares de Nevada y casa de la prueba Annie, 1953 (Gobierno de EE. UU., dominio público). Texturas: ver `lib/planetas/CREDITOS.md`.
+- El 3D está en `lib/espacio.js` (Sol con foto real, `torrente` = rayo, `fuego` = bola de fuego, planetas que se rompen) y en `estrella/escenas.js` (`canon`, `kame`, `cielo`). La ciudad de `estrella/ciudad.js` viene de `bomba-ciudad`.

@@ -1,47 +1,52 @@
 [
  {
   "id": "gancho",
-  "txt": "Con toda la energía del Sol, los océanos de la Tierra hervirían en diez segundos. En una semana no quedaría planeta. ¡Esta es la Estrella de la Muerte! Y así funcionaría de verdad.",
-  "pausa": 0.3
+  "txt": "¡Así se destruye un planeta de un solo disparo! Y la munición ya la tenemos: es el Sol.",
+  "pausa": 0.1
  },
  {
-  "id": "fusion",
-  "txt": "El Sol es un reactor de fusión. Cada segundo convierte seiscientos millones de toneladas de hidrógeno en helio. Y por el camino, cuatro millones de toneladas desaparecen: se vuelven energía pura.",
-  "pausa": 0.3
+  "id": "problema",
+  "txt": "Pero hay un problema. Si le disparas a la Tierra toda la luz del Sol, tarda una semana en reventar. ¡Demasiado lento!",
+  "pausa": 0.1
+ },
+ {
+  "id": "truco",
+  "txt": "¿El truco? Cargar el disparo. Juntas energía, juntas más... y la sueltas toda de golpe.",
+  "pausa": 0.9
  },
  {
   "id": "espejos",
-  "txt": "Para atraparla hay que rodear el Sol de espejos. El metal sale de Mercurio, que es casi todo hierro. Con medio planeta fabricas espejos de medio milímetro que lo tapan entero. Lo harían robots que se copian solos: uno hace dos, dos hacen cuatro... En unas décadas, terminado.",
-  "pausa": 0.3
+  "txt": "Primero, rodeas el Sol con millones de espejos, para que no se escape nada de luz.",
+  "pausa": 0.1
  },
  {
-  "id": "limite",
-  "txt": "¡Pero los espejos solos no sirven! Por muchos que pongas, nunca calientas algo más que la superficie del Sol: cinco mil quinientos grados. Así tardarías más de doscientos años.",
-  "pausa": 0.3
+  "id": "canon",
+  "txt": "Después montas el cañón: un anillo más grande que la Tierra, flotando delante del Sol. Los espejos le mandan toda la luz, y él la guarda dentro.",
+  "pausa": 0.2
  },
  {
-  "id": "laser",
-  "txt": "Por eso hace falta un láser. Funciona así: la luz del Sol carga de energía los átomos de un cristal. Cuando un rayo de luz toca un átomo cargado, el átomo suelta otro rayo idéntico. Uno son dos, dos son cuatro, y todos salen en la misma dirección. Estos láseres de Sol ya existen.",
-  "pausa": 0.3
- },
- {
-  "id": "apuntar",
-  "txt": "Ahora, apunta bien. La luz tarda ocho minutos en llegar, y mientras tanto la Tierra se mueve quince mil kilómetros: más que su propio tamaño. Hay que disparar adonde va a estar.",
+  "id": "carga",
+  "txt": "Y ahora, a cargar. Un día... Tres días... ¡Siete días! Ahí dentro ya hay energía para volar un planeta entero.",
   "pausa": 0.3
  },
  {
   "id": "fuego",
-  "txt": "¡Fuego! A los diez segundos, adiós océanos. A los dos minutos, la corteza entera es lava. Pero romperla no basta, porque la gravedad vuelve a juntar los trozos. Cada uno tiene que salir a más de cuarenta mil kilómetros por hora. Eso cuesta lo mismo que mil billones de bombas del Zar.",
-  "pausa": 0.3
+  "txt": "¡Fuego!",
+  "pausa": 1.7
  },
  {
-  "id": "tiempo",
-  "txt": "¿Cuánto tardas? Marte, cuatro horas. La Tierra, una semana. Júpiter, ciento setenta años. Pero eso es con un láser perfecto. Los de Sol que tenemos hoy aprovechan menos del cinco por ciento. Con uno así, la Tierra aguantaría casi cinco meses.",
-  "pausa": 0.3
+  "id": "viaje",
+  "txt": "Una semana de Sol, en un solo segundo. El rayo cruza el espacio durante ocho minutos, y nadie lo ve venir, porque viaja a la velocidad de la luz.",
+  "pausa": 0.1
+ },
+ {
+  "id": "impacto",
+  "txt": "Cuando lo ves... ¡ya te ha dado!",
+  "pausa": 4.0
  },
  {
   "id": "cierre",
-  "txt": "La energía ya está ahí arriba. Solo falta la máquina. ¿A qué planeta dispararías primero?",
+  "txt": "¿Y por qué no existe? Porque nadie sabe guardar tanta energía sin que le explote en la cara. Pero si lo tuvieras... ¿a qué planeta le dispararías?",
   "pausa": 0.3
  }
 ]
