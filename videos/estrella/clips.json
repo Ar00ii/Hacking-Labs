@@ -9,40 +9,40 @@
  },
  {
   "dir": "1",
-  "t0": 3.3,
-  "t1": 5.38,
-  "credito": "erupción solar, NASA/SDO",
+  "t0": 1.3,
+  "t1": 2.88,
+  "credito": "el Sol, NASA/SDO",
   "modo": "lleno",
-  "n": 66
+  "n": 51
  },
  {
   "dir": "2",
-  "t0": 5.38,
-  "t1": 6.5,
-  "credito": "el Sol, NASA/SDO",
+  "t0": 10.08,
+  "t1": 11.78,
+  "credito": "la Tierra desde la estación espacial",
   "modo": "lleno",
-  "n": 37
+  "n": 54
  },
  {
   "dir": "3",
-  "t0": 57.34,
-  "t1": 58.86,
+  "t0": 60.92,
+  "t1": 62.44,
   "credito": "la Tierra desde la estación espacial",
   "modo": "lleno",
   "n": 49
  },
  {
   "dir": "4",
-  "t0": 63.68,
-  "t1": 64.64,
+  "t0": 67.26,
+  "t1": 68.22,
   "credito": "prueba nuclear en Nevada",
   "modo": "lleno",
   "n": 33
  },
  {
   "dir": "5",
-  "t0": 71.76,
-  "t1": 73.28,
+  "t0": 75.26,
+  "t1": 76.78,
   "credito": "casa en una prueba nuclear, 1953",
   "modo": "lleno",
   "n": 48
