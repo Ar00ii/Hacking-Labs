@@ -132,8 +132,12 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 ## `estrella/` · Un cañón con la energía del Sol que destruye un planeta de un disparo
 
 - Cuenta propia: energía para dispersar un planeta = 3GM²/5R, dividida entre la luminosidad del Sol (3,828·10²⁶ W). Tierra: 6,8 días de Sol entero (7,5 con su densidad real), de ahí "una semana". Supone un 100 % de eficiencia.
-- La idea: guardar esos siete días y soltarlos en un segundo. Nadie sabe almacenar tanta energía; el video lo dice al final.
+- Un segundo de Sol (3,83·10²⁶ J) equivale a unos 600.000 años de consumo mundial (6,2·10²⁰ J al año). El video redondea a medio millón.
+- Espejos: a la distancia de Mercurio llegan 9.090 W/m². Si reflejan el 90 % y radian por las dos caras (emisividad sumada 1,05), quedan a unos 78 °C. Mercurio es un 70 % metal.
+- Escudo de la nave Parker: unos 1.400 °C por delante y 30 °C detrás, 11 cm de grosor (NASA, "Why won't Parker Solar Probe melt?", 2018). El soplete del video es una muestra del escudo, no llega a esa temperatura en toda la cara.
+- Antimateria: siete días de Sol son 2,2·10³² J, o sea 1,25·10¹⁵ kg de antimateria más otro tanto de materia. Bola de 7 a 30 km según la densidad. BASE (CERN) guardó antiprotones 405 días (New J. Phys. 19, 083023, 2017); suele tener entre 50 y 100.
+- El 1 % de esa energía evaporaría unas 4 lunas de hierro (7,6 MJ/kg). Fabricar tanta antimateria y dirigir el rayo no se sabe hacer.
 - La luz del Sol tarda 499 s (8 min 19 s) en llegar a la Tierra.
 - El cañón, los espejos y la explosión son una recreación. El tamaño del anillo es una licencia del diseño.
-- Imagen real: NASA/SDO (Sol y erupciones), NASA/JSC (Tierra), pruebas nucleares de Nevada y casa de la prueba Annie, 1953 (Gobierno de EE. UU., dominio público). Texturas: ver `lib/planetas/CREDITOS.md`.
-- El 3D está en `lib/espacio.js` (Sol con foto real, `torrente` = rayo, `fuego` = bola de fuego, planetas que se rompen) y en `estrella/escenas.js` (`canon`, `kame`, `cielo`). La ciudad de `estrella/ciudad.js` viene de `bomba-ciudad`.
+- Imagen real: NASA/SDO (Sol y erupciones), NASA/JSC (Tierra), NASA/GSFC (nave Parker, montaje y prueba del escudo) y prueba nuclear de Nevada (Gobierno de EE. UU., dominio público). Texturas: ver `lib/planetas/CREDITOS.md`.
+- El 3D está en `lib/espacio.js` (Sol con foto real, `torrente` = rayo, `fuego` = bola de fuego, planetas que se rompen) y en `estrella/escenas.js` (`canon`, `rebote`, `toque`, `trampa`, `kame`, `cielo`). La ciudad de `estrella/ciudad.js` viene de `bomba-ciudad`.
