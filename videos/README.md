@@ -132,8 +132,14 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 ## `estrella/` · Un arma con la energía del Sol (la Estrella de la Muerte con física real)
 
 - Cuentas propias: energía para dispersar un planeta = 3GM²/5R, dividida entre la luminosidad del Sol (3,828·10²⁶ W), con un 100 % de eficiencia. Marte: 3,5 h. Tierra: 6,8 días (7,5 con su densidad real). Júpiter: unos 171 años ("más de cien").
-- A la Tierra le llega 1 parte de cada 2.200 millones de la luz del Sol. Un segundo de Sol equivale a unos 600.000 años del consumo mundial actual.
+- Fusión: unos 600 millones de toneladas de hidrógeno por segundo; L/c² = 4,26 millones de toneladas convertidas en energía (el 0,7 %).
+- Océanos: calentar y evaporar toda el agua cuesta unos 9,5 s de Sol entero. Fundir la corteza, unos 2 min. Supone el calor repartido por todo el planeta; el video lo avisa.
+- Tope de los espejos: con óptica pasiva nada se calienta por encima de la superficie del Sol (5.772 K). A esa temperatura la Tierra absorbe como mucho 3,2·10²² W: más de 220 años para dispersarla.
+- Puntería: 499 s de viaje de la luz × 29,8 km/s = 14.900 km, más que los 12.742 km de diámetro de la Tierra.
+- Energía de la Tierra: unas 1,07·10¹⁵ bombas del Zar (mil billones, 50 Mt cada una).
+- Láser bombeado por el Sol: récord publicado del 4,6 % (Ce:Nd:YAG, NOVA de Lisboa, 2022; antes 4,5 %, Energies 15, 5292). Con eso la Tierra aguantaría 4,8 meses.
+- Mercurio es un 70 % metal y un 30 % roca. Espejos: 3,92 kg/m² (0,5 mm) en su órbita suman la mitad de su masa.
 - Enjambre hecho con Mercurio: Armstrong y Sandberg, "Eternity in six hours", Acta Astronautica 89 (2013). Es un estudio teórico y discutido; el video lo avisa.
 - Velocidad de escape de la Tierra: 40.270 km/h.
-- Imagen real: NASA/SDO, NASA/JSC y Blue Marble 2012 (NASA/NOAA/GSFC), dominio público. Texturas: ver `lib/planetas/CREDITOS.md`.
+- Imagen real: NASA/SDO, NASA/JSC, NASA/JPL (laboratorio de DSOC), Blue Marble 2012; láser del USS Portland (DVIDS 753776 y 753777, 2020), lava del Kilauea (DVIDS 602063, 2018) y prueba nuclear Baker (1946), dominio público. Texturas: ver `lib/planetas/CREDITOS.md`.
 - El 3D está en `lib/espacio.js`: Sol, planetas que se parten en trozos, enjambre de espejos y láser.
