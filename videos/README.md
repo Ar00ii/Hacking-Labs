@@ -114,3 +114,16 @@ Carpeta `marianas`. Datos:
 - Estimaciones propias, no medidas: burbuja de ~1,2 km de ancho (mitad de la energia / presion del agua) y golpe a los ~7 s (11 km a 1,5 km/s).
 - Tsunami: un terremoto grande mueve cientos de km de fondo; USGS: Cannikin (5 Mt, 1971) no provoco terremotos en la zona.
 - Video real (archive.org): `1946-underwater-nuclear-test-1080p` (prueba Baker, coloreada) y `0707AtomBombEffects`.
+
+## Portaaviones USS Gerald R. Ford (terminado, 1:35)
+
+Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Datos:
+- 326 dias desplegado, vuelta a Norfolk el 16-05-2026 (navy.mil, articulo 4494278; pbs.org). No decir "record absoluto": el Nimitz hizo 341 en 2020-21.
+- Buque de guerra mas grande: ~333-337 m y ~100.000 t (Wikipedia, CVN-78).
+- Catapulta electromagnetica EMALS: ~100 m de carrera, 2-3 s, ~265 km/h (Wikipedia, EMALS).
+- 2 reactores A1B; una sola recarga a mitad de sus 50 anos de vida, unos 25 anos (world-nuclear.org).
+- Aterrizaje: 3 cables, ~100 m (344 ft es la cifra del sistema Mk 7; la del AAG del Ford no esta publicada), motor a tope al tocar cubierta.
+- 11 ascensores de armas, ~4.500 personas, 400.000 galones de agua al dia (~1,5 millones de litros), ~13.000 millones de dolares.
+- Ilustrativo: la forma de los imanes, la planta nuclear, el interior y el numero y posicion de los escoltas.
+- Video real (DVIDS, dominio publico): 865184 (Ford con aliados de la OTAN, 2022) y 978417 (Neptune Strike, 2025).
+- Voz: ElevenLabs, Mark - Warm, Calm Narrator.

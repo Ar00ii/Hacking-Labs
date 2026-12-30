@@ -1,0 +1,34 @@
+[
+ {
+  "id": "gancho",
+  "txt": "Este barco pasó trescientos veintiséis días sin volver a casa. Es el Gerald Ford, ¡el buque de guerra más grande jamás construido! Vamos a abrirlo para ver cómo funciona."
+ },
+ {
+  "id": "catapulta",
+  "txt": "Encima lleva un aeropuerto entero. Pero la pista es cortísima. ¿Cómo despega un avión ahí? Con imanes. Una fila de imanes tira del avión, y en unos tres segundos, ¡va a más de doscientos cincuenta por hora!"
+ },
+ {
+  "id": "reactor",
+  "txt": "¿Y de dónde sale tanta energía? De dos reactores nucleares. Parten átomos de uranio, eso da calor, y el calor hace vapor. El vapor mueve las hélices, y también fabrica la electricidad. Así navega más de veinte años sin repostar."
+ },
+ {
+  "id": "aterriza",
+  "txt": "Lo más difícil es volver. El avión lleva un gancho en la cola, y tiene que atrapar uno de estos tres cables. Lo frena en unos cien metros. Y ahora lo más loco: al tocar el barco, el piloto no frena, ¡acelera a tope! Porque si el gancho falla, tiene que salir volando otra vez."
+ },
+ {
+  "id": "hangar",
+  "txt": "Debajo está el garaje. Unos ascensores gigantes suben los aviones a la pista, y otros once suben las bombas."
+ },
+ {
+  "id": "ciudad",
+  "txt": "Y dentro vive una ciudad: unas cuatro mil quinientas personas. Cada día fabrican más de un millón de litros de agua dulce, sacada del mar."
+ },
+ {
+  "id": "escolta",
+  "txt": "Costó trece mil millones de dólares. Por eso nunca va solo: lo rodean barcos con misiles que lo protegen."
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Aguantarías trescientos veintiséis días ahí dentro?"
+ }
+]

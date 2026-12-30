@@ -1,0 +1,51 @@
+[
+ {
+  "dir": "0",
+  "t0": 6.47,
+  "t1": 9.77,
+  "credito": "USS Gerald R. Ford",
+  "n": 102
+ },
+ {
+  "dir": "1",
+  "t0": 24.71,
+  "t1": 26.15,
+  "credito": "despegue en el Ford",
+  "n": 47
+ },
+ {
+  "dir": "2",
+  "t0": 26.15,
+  "t1": 27.6,
+  "credito": "despegue en el Ford",
+  "n": 47
+ },
+ {
+  "dir": "3",
+  "t0": 44.55,
+  "t1": 46.5,
+  "credito": "aterrizando en el Ford",
+  "n": 62
+ },
+ {
+  "dir": "4",
+  "t0": 55.99,
+  "t1": 57.3,
+  "credito": "aterrizando en el Ford",
+  "n": 43
+ },
+ {
+  "dir": "5",
+  "t0": 64.71,
+  "t1": 66.58,
+  "credito": "hangar del Ford",
+  "n": 61
+ },
+ {
+  "dir": "6",
+  "t0": 87.27,
+  "t1": 88.5,
+  "credito": "barcos aliados con el Ford",
+  "n": 41
+ }
+]
