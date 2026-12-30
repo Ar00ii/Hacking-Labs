@@ -105,7 +105,7 @@ Un video las usa con un `escenas.js` que define `R3(id, t, datos)`; ver `moab/` 
 `"pausa"` en `guion.json` añade segundos de silencio tras la escena, para un ritmo más lento.
 En `efectos.json` la posición puede ser un trozo de frase: el sonido sigue a esa palabra.
 
-## Bomba del Zar en la fosa de las Marianas (animado; falta la voz)
+## Bomba del Zar en la fosa de las Marianas (terminado, 1:33)
 
 Carpeta `marianas`. Datos:
 - Profundidad: 10.935 m (+-6 m, 2021, NOAA repository 33477). Everest 8.849 m: quedarian ~2,1 km de agua encima.
