@@ -125,5 +125,6 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 - Aterrizaje: 3 cables, ~100 m (344 ft es la cifra del sistema Mk 7; la del AAG del Ford no esta publicada), motor a tope al tocar cubierta.
 - 11 ascensores de armas, ~4.500 personas, 400.000 galones de agua al dia (~1,5 millones de litros), ~13.000 millones de dolares.
 - Ilustrativo: la forma de los imanes, la planta nuclear, el interior y el numero y posicion de los escoltas.
-- Video real (DVIDS, dominio publico): 865184 (Ford con aliados de la OTAN, 2022) y 978417 (Neptune Strike, 2025).
+- Video real (DVIDS, dominio publico): 1007230 (vuelta a Norfolk, mayo de 2026), 865184 (Ford con aliados de la OTAN, 2022), 876281 (operaciones de vuelo, 2023) y 978417 (Neptune Strike, 2025). En `montaje.json`, `modo` "lleno" recorta a pantalla completa y "mar" prolonga cielo y mar.
+- Miniatura: foto real de la Marina de EE. UU. (8-04-2017, Wikimedia Commons, "Bow view of USS Gerald R. Ford"), con cielo y mar prolongados.
 - Voz: ElevenLabs, Mark - Warm, Calm Narrator.

@@ -1,48 +1,129 @@
 [
  {
   "dir": "0",
-  "t0": 6.47,
-  "t1": 9.77,
+  "t0": 0.0,
+  "t1": 1.51,
   "credito": "USS Gerald R. Ford",
-  "n": 102
+  "modo": "mar",
+  "n": 48
  },
  {
   "dir": "1",
+  "t0": 1.51,
+  "t1": 2.95,
+  "credito": "despegue en el Ford",
+  "modo": "lleno",
+  "n": 47
+ },
+ {
+  "dir": "2",
+  "t0": 2.95,
+  "t1": 4.63,
+  "credito": "vuelta del Ford, mayo de 2026",
+  "modo": "lleno",
+  "n": 54
+ },
+ {
+  "dir": "3",
+  "t0": 4.63,
+  "t1": 6.47,
+  "credito": "USS Gerald R. Ford",
+  "modo": "lleno",
+  "n": 59
+ },
+ {
+  "dir": "4",
+  "t0": 6.47,
+  "t1": 8.87,
+  "credito": "USS Gerald R. Ford",
+  "modo": "mar",
+  "n": 75
+ },
+ {
+  "dir": "5",
+  "t0": 8.87,
+  "t1": 9.78,
+  "credito": "vuelta del Ford, mayo de 2026",
+  "modo": "mar",
+  "n": 31
+ },
+ {
+  "dir": "6",
+  "t0": 12.4,
+  "t1": 15.07,
+  "credito": "cubierta del Ford",
+  "modo": "lleno",
+  "n": 84
+ },
+ {
+  "dir": "7",
+  "t0": 74.71,
+  "t1": 77.37,
+  "credito": "vuelta del Ford, mayo de 2026",
+  "modo": "lleno",
+  "n": 84
+ },
+ {
+  "dir": "8",
+  "t0": 82.56,
+  "t1": 85.39,
+  "credito": "vuelta del Ford, mayo de 2026",
+  "modo": "mar",
+  "n": 89
+ },
+ {
+  "dir": "9",
+  "t0": 90.2,
+  "t1": 92.96,
+  "credito": "hangar del Ford",
+  "modo": "lleno",
+  "n": 87
+ },
+ {
+  "dir": "10",
+  "t0": 92.95,
+  "t1": 95.48,
+  "credito": "USS Gerald R. Ford",
+  "modo": "mar",
+  "n": 78
+ },
+ {
+  "dir": "11",
   "t0": 24.71,
   "t1": 26.15,
   "credito": "despegue en el Ford",
   "n": 47
  },
  {
-  "dir": "2",
+  "dir": "12",
   "t0": 26.15,
-  "t1": 27.6,
+  "t1": 27.69,
   "credito": "despegue en el Ford",
-  "n": 47
+  "n": 49
  },
  {
-  "dir": "3",
-  "t0": 44.55,
+  "dir": "13",
+  "t0": 44.47,
   "t1": 46.5,
   "credito": "aterrizando en el Ford",
-  "n": 62
+  "n": 65
  },
  {
-  "dir": "4",
+  "dir": "14",
   "t0": 55.99,
   "t1": 57.3,
   "credito": "aterrizando en el Ford",
   "n": 43
  },
  {
-  "dir": "5",
-  "t0": 64.71,
+  "dir": "15",
+  "t0": 64.63,
   "t1": 66.58,
   "credito": "hangar del Ford",
-  "n": 61
+  "n": 63
  },
  {
-  "dir": "6",
+  "dir": "16",
   "t0": 87.27,
   "t1": 88.5,
   "credito": "barcos aliados con el Ford",
