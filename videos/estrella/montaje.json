@@ -115,7 +115,8 @@
    "ss": 1792,
    "x": 1.0,
    "modo": "lleno",
-   "credito": "paneles solares de la estación espacial, NASA"
+   "credito": "paneles solares de la estación espacial, NASA",
+   "pre": "crop=iw:ih*.9:0:ih*.05,"
   }
  ]
 }
