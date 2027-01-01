@@ -142,14 +142,21 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 - Imagen real: NASA/SDO (Sol y erupciones), NASA/JSC (Tierra), NASA/GSFC (nave Parker, montaje y prueba del escudo) y prueba nuclear de Nevada (Gobierno de EE. UU., dominio público). Texturas: ver `lib/planetas/CREDITOS.md`.
 - El 3D está en `lib/espacio.js` (Sol con foto real, `torrente` = rayo, `fuego` = bola de fuego, planetas que se rompen) y en `estrella/escenas.js` (`canon`, `rebote`, `toque`, `trampa`, `kame`, `cielo`). La ciudad de `estrella/ciudad.js` viene de `bomba-ciudad`.
 
-## `hidrogeno/` · Cómo funciona una bomba de hidrógeno (2:23)
+## `hidrogeno/` · Cómo funciona una bomba de hidrógeno (2:58)
 
 - Misma fórmula que el Typhoon: máquina que se abre en 3D, una pregunta por parte y el dato de España prometido al principio y contado al final. Todo es esquema de enciclopedia, sin detalles de diseño.
-- Ivy Mike (1952): 10,4 megatones, 82 toneladas, borró la isla Elugelab y dejó un cráter de 1,9 km. 10,4 Mt entre 15 kt de Hiroshima son unas 693.
+- Ivy Mike (1952): 10,4 megatones, 82 toneladas, borró la isla Elugelab y dejó un cráter de 1,9 km. 
 - Castle Bravo (1954): se esperaban 6 Mt y salieron 15. La ceniza cayó sobre los 23 pescadores del Dragón Afortunado 5, a unos 130 km.
 - "Hoy una": la B83, 3,7 m y 1,2 Mt (unas 80 Hiroshimas).
 - Fusión a unos 100 millones de grados; el centro del Sol ronda los 15.
 - Palomares (17-1-1966): cuatro bombas, tres en tierra y una en el mar, recuperada tras unos 80 días. No hubo explosión nuclear, pero en dos estalló el explosivo convencional y repartieron plutonio.
 - La bola de fuego con la silueta de Nueva York es un montaje a escala de la propia película oficial de 1952. El avión que reposta es de esa misma película, no del accidente.
 - Imagen real: archive.org `OperationIVY1952`, `gov.doe.0800013` (Operation Castle) y `428-npc-36760` (Palomares, Archivos Nacionales de EE. UU.); NASA/SDO.
-- El 3D está en `hidrogeno/escenas.js`: `bomba` (se abre), `primaria` (`un:1` = solo estalla un lado), `fusion`, `tamano`, `cuenta`, `atolon`, `pesca`, `paraca`, `costa`.
+- El 3D está en `hidrogeno/escenas.js`: `bomba` (se abre), `primaria` (`un:1` = solo estalla un lado), `fusion`, `tamano`, `cuenta`, `pesca`, `paraca`, `adn`, `palmera` y los mapas de satélite con `mapa()` y `mancha()`: `crater`, `bravo`, `isla`, `manh`, `ny`, `costa`.
+- Efectos en los pescadores: quemaduras, náuseas y encías sangrantes (Wikipedia, Daigo Fukuryū Maru); el radiotelegrafista Kuboyama murió en septiembre de 1954.
+- Bikini: algunos vecinos volvieron hacia 1970 y los evacuaron otra vez en 1978 porque el cesio-137 pasaba de la tierra a los cocos (WHOI, "Back to Bikini"). Hoy solo quedan unos pocos cuidadores.
+- Nueva York, cálculo propio: B83 (1.200 kt) a ras de suelo, 50 % de fisión, viento de 24 km/h. Contornos de la tabla 9.93 de Glasstone y Dolan (1977), con radios de 1,61 km por milla y elipse de área π/4·largo·ancho.
+  - "Unos 4.000 km²": contorno de 250 rad/h a la hora sin corregir, 196 × 25 km. Con fisión y terreno queda en torno al nivel que un año después aún deja unos 20 mSv al año.
+  - "Unos 400 km²": contorno donde el cesio-137 supera 555 kBq/m² (control estricto en Chernóbil), 58 × 9,7 km. Manhattan tiene 59 km².
+  - Son órdenes de magnitud: cambian mucho con el viento, la lluvia y la altura. En el aire, la contaminación local sería mucho menor.
+- Mapas: Copernicus Sentinel-2 (2021-2023, datos modificados, `sentinel-cogs` en AWS) montados con `herramientas/mosaico.py`; relieve de Terrain Tiles (AWS). La posición de las bombas de Palomares y la mancha de Bikini son orientativas.

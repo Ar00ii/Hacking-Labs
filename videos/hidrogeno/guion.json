@@ -41,7 +41,7 @@
  },
  {
   "id": "isla",
-  "txt": "¿Y qué hizo la primera? Estalló en esta isla del Pacífico, en mil novecientos cincuenta y dos. Fue como casi setecientas bombas de Hiroshima. La isla desapareció, ¡y dejó un agujero de casi dos kilómetros!",
+  "txt": "¿Y qué hizo la primera? Estalló en esta isla del Pacífico, en mil novecientos cincuenta y dos. La isla desapareció, ¡y dejó un agujero de casi dos kilómetros!",
   "pausa": 0.05
  },
  {
@@ -50,8 +50,18 @@
   "pausa": 0.05
  },
  {
-  "id": "avion",
-  "txt": "¿Y cómo se salva el avión que la suelta? La bomba baja en paracaídas, y así le da tiempo a escapar.",
+  "id": "radiacion",
+  "txt": "¿Y qué te hace esa ceniza? La radiación atraviesa la piel, y rompe tu ADN por dentro. A los pescadores les salieron quemaduras, les sangraban las encías, y uno murió meses después.",
+  "pausa": 0.05
+ },
+ {
+  "id": "cocos",
+  "txt": "El veneno se quedó en la tierra. Dejaron volver a los vecinos, y hubo que sacarlos otra vez: ¡la radiación estaba en los cocos! Setenta años después, allí sigue sin vivir casi nadie.",
+  "pausa": 0.05
+ },
+ {
+  "id": "ny",
+  "txt": "¿Y si cayera hoy en Nueva York? Cogemos una bomba actual, la B ochenta y tres. Si estalla en el suelo, el viento arrastra la ceniza casi doscientos kilómetros. ¡Taparía Long Island entera! Habría que vaciar unos cuatro mil kilómetros cuadrados, más de un año. Y unos cuatrocientos, como siete veces Manhattan, seguirían inhabitables ¡durante décadas!",
   "pausa": 0.05
  },
  {
