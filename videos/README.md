@@ -141,3 +141,15 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 - El cañón, los espejos y la explosión son una recreación. El tamaño del anillo es una licencia del diseño.
 - Imagen real: NASA/SDO (Sol y erupciones), NASA/JSC (Tierra), NASA/GSFC (nave Parker, montaje y prueba del escudo) y prueba nuclear de Nevada (Gobierno de EE. UU., dominio público). Texturas: ver `lib/planetas/CREDITOS.md`.
 - El 3D está en `lib/espacio.js` (Sol con foto real, `torrente` = rayo, `fuego` = bola de fuego, planetas que se rompen) y en `estrella/escenas.js` (`canon`, `rebote`, `toque`, `trampa`, `kame`, `cielo`). La ciudad de `estrella/ciudad.js` viene de `bomba-ciudad`.
+
+## `hidrogeno/` · Cómo funciona una bomba de hidrógeno (2:23)
+
+- Misma fórmula que el Typhoon: máquina que se abre en 3D, una pregunta por parte y el dato de España prometido al principio y contado al final. Todo es esquema de enciclopedia, sin detalles de diseño.
+- Ivy Mike (1952): 10,4 megatones, 82 toneladas, borró la isla Elugelab y dejó un cráter de 1,9 km. 10,4 Mt entre 15 kt de Hiroshima son unas 693.
+- Castle Bravo (1954): se esperaban 6 Mt y salieron 15. La ceniza cayó sobre los 23 pescadores del Dragón Afortunado 5, a unos 130 km.
+- "Hoy una": la B83, 3,7 m y 1,2 Mt (unas 80 Hiroshimas).
+- Fusión a unos 100 millones de grados; el centro del Sol ronda los 15.
+- Palomares (17-1-1966): cuatro bombas, tres en tierra y una en el mar, recuperada tras unos 80 días. No hubo explosión nuclear, pero en dos estalló el explosivo convencional y repartieron plutonio.
+- La bola de fuego con la silueta de Nueva York es un montaje a escala de la propia película oficial de 1952. El avión que reposta es de esa misma película, no del accidente.
+- Imagen real: archive.org `OperationIVY1952`, `gov.doe.0800013` (Operation Castle) y `428-npc-36760` (Palomares, Archivos Nacionales de EE. UU.); NASA/SDO.
+- El 3D está en `hidrogeno/escenas.js`: `bomba` (se abre), `primaria` (`un:1` = solo estalla un lado), `fusion`, `tamano`, `cuenta`, `atolon`, `pesca`, `paraca`, `costa`.

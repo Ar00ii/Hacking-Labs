@@ -1,0 +1,170 @@
+[
+ {
+  "dir": "0",
+  "t0": 0.0,
+  "t1": 1.38,
+  "credito": "primera bomba de hidrógeno, 1952",
+  "modo": "lleno",
+  "n": 45
+ },
+ {
+  "dir": "1",
+  "t0": 1.38,
+  "t1": 2.82,
+  "credito": "la isla, antes, 1952",
+  "modo": "lleno",
+  "n": 48
+ },
+ {
+  "dir": "2",
+  "t0": 4.5,
+  "t1": 6.66,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 87
+ },
+ {
+  "dir": "3",
+  "t0": 8.9,
+  "t1": 10.18,
+  "credito": "Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 42
+ },
+ {
+  "dir": "4",
+  "t0": 10.18,
+  "t1": 12.21,
+  "credito": "buscando la bomba. Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 64
+ },
+ {
+  "dir": "5",
+  "t0": 34.25,
+  "t1": 36.17,
+  "credito": "el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 61
+ },
+ {
+  "dir": "6",
+  "t0": 78.21,
+  "t1": 79.33,
+  "credito": "el edificio de la bomba, 1952",
+  "modo": "lleno",
+  "n": 38
+ },
+ {
+  "dir": "7",
+  "t0": 81.33,
+  "t1": 82.48,
+  "credito": "el edificio de la bomba, 1952",
+  "modo": "lleno",
+  "n": 38
+ },
+ {
+  "dir": "8",
+  "t0": 87.1,
+  "t1": 88.66,
+  "credito": "sala de control, 1952",
+  "modo": "lleno",
+  "n": 50
+ },
+ {
+  "dir": "9",
+  "t0": 88.66,
+  "t1": 90.74,
+  "credito": "la isla, antes, 1952",
+  "modo": "lleno",
+  "n": 67
+ },
+ {
+  "dir": "10",
+  "t0": 90.74,
+  "t1": 92.82,
+  "credito": "primera bomba de hidrógeno, 1952",
+  "modo": "lleno",
+  "n": 64
+ },
+ {
+  "dir": "11",
+  "t0": 94.34,
+  "t1": 95.78,
+  "credito": "montaje original del gobierno de EE. UU.",
+  "modo": "lleno",
+  "n": 45
+ },
+ {
+  "dir": "12",
+  "t0": 99.99,
+  "t1": 101.27,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 63
+ },
+ {
+  "dir": "13",
+  "t0": 101.27,
+  "t1": 102.55,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 60
+ },
+ {
+  "dir": "14",
+  "t0": 102.55,
+  "t1": 105.67,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 105
+ },
+ {
+  "dir": "15",
+  "t0": 111.24,
+  "t1": 113.64,
+  "credito": "bombardero B-36, 1952",
+  "modo": "mar",
+  "n": 75
+ },
+ {
+  "dir": "16",
+  "t0": 115.32,
+  "t1": 117.31,
+  "credito": "bombardero B-36, 1952",
+  "modo": "mar",
+  "n": 62
+ },
+ {
+  "dir": "17",
+  "t0": 120.57,
+  "t1": 121.77,
+  "credito": "avión repostando en vuelo, 1952",
+  "modo": "mar",
+  "n": 38
+ },
+ {
+  "dir": "18",
+  "t0": 136.81,
+  "t1": 138.17,
+  "credito": "Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 44
+ },
+ {
+  "dir": "19",
+  "t0": 138.17,
+  "t1": 140.57,
+  "credito": "minisubmarino. Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 76
+ },
+ {
+  "dir": "20",
+  "t0": 140.57,
+  "t1": 143.18,
+  "credito": "Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 82
+ }
+]
