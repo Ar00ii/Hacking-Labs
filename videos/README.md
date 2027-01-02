@@ -51,7 +51,7 @@ Cifras: CRS R41129 (clase Columbia, 126.400 millones $ por 12, presupuesto FY202
 
 Imagen real, dominio público: *C-130 Hercules Progress Report*, 1955 (National Archives 342-USAF-23442, gov.archives.arc.66768; `ra.mp4` empieza hacia el segundo 732) y Operation Dugout, 1960 (CEP00094 y CEP00095). Ningún plano es de la MOAB y así se rotula.
 
-Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). Uso único comprobado con noticias hasta octubre de 2026: volver a comprobar antes de publicar.
+Datos: Fuerza Aérea de EE. UU. (170.000 $ por unidad, cifra histórica; desmiente los 314 millones), GlobalSecurity (9.800 kg, 9,1 m, 11 t de TNT, único uso el 13-4-2017 en Achin), CBS (enviada a Irak en 2003, no usada), Pentágono (14 GBU-57 MOP en Irán, junio de 2025), wiki de Call of Duty (MW3: 25 bajas sin morir). OJO: desde el 1-1-2027 ya no es su único uso (ver `moab-iran/`).
 
 ## Typhoon
 
@@ -160,3 +160,15 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
   - "Unos 400 km²": contorno donde el cesio-137 supera 555 kBq/m² (control estricto en Chernóbil), 58 × 9,7 km. Manhattan tiene 59 km².
   - Son órdenes de magnitud: cambian mucho con el viento, la lluvia y la altura. En el aire, la contaminación local sería mucho menor.
 - Mapas: Copernicus Sentinel-2 (2021-2023, datos modificados, `sentinel-cogs` en AWS) montados con `herramientas/mosaico.py`; relieve de Terrain Tiles (AWS). La posición de las bombas de Palomares y la mancha de Bikini son orientativas.
+
+## `moab-iran/`: por qué usaron la MOAB en Irán (1:57)
+
+Voz «Mark - Warm, Calm Narrator» (eleven_v4). Datos consultados el 2-1-2027; las páginas de prensa no se pudieron abrir enteras, se contrastaron por los resúmenes del buscador. Revisar si cambian.
+
+- Hecho: CENTCOM soltó una GBU-43 en la primera hora de la reanudación de la operación Epic Fury, sobre una isla usada por la Guardia Revolucionaria (texto de DVIDS 1034786). CENTCOM no nombra la isla; un cargo de EE. UU. citado por Fox News y el WSJ dicen Farsi, y TWZ y Reuters la sitúan por imágenes.
+- Isla: 0,25 km2, base de la Guardia Revolucionaria, 10 marineros de EE. UU. retenidos en enero de 2016 (Wikipedia, USNI). 0,25 km2 / 7.140 m2 = 35 campos de 105 x 68 m.
+- Motivo: no hay explicación oficial. Encaje con un objetivo plano y pequeño, pocas defensas y efecto de mensaje: lectura de analistas (Kelly Grieco en Axios, The Aviationist, TWZ, Fortune).
+- Resultado: sin balance oficial de daños ni de víctimas; en el video siguen en pie estructuras y una torre. Segundo uso en combate (el primero, Achin, 13-4-2017).
+- Video real, DVIDS, dominio público: 1034786 (ataque), 519122 (prueba de 2003), 519242 (Afganistán), 847800 (lanchas iraníes, 2022), 442419 (lancha de EE. UU., 2015).
+- Mapa: Copernicus Sentinel-2 (datos modificados, `sentinel-cogs` en AWS), bandas 4-3-2 sin procesar. Edificios, punto de impacto y daños del 3D son recreación.
+

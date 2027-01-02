@@ -1,0 +1,42 @@
+[
+{
+"id": "gancho",
+"txt": "¡Estados Unidos acaba de lanzar la MOAB! La madre de todas las bombas: casi diez toneladas, sobre una isla de Irán. Pero hay algo raro: ¡esa isla es diminuta! ¿Para qué usar algo tan grande?",
+"pausa": 0.1
+},
+{
+"id": "isla",
+"txt": "Según la prensa, es la isla de Farsi, en medio del golfo Pérsico. Es como treinta y cinco campos de fútbol. Ahí tiene una base la Guardia Revolucionaria de Irán, y Estados Unidos dice que la usa para amenazar a los barcos mercantes. Y no es una isla cualquiera: en dos mil dieciséis, ¡Irán retuvo ahí a diez marineros estadounidenses!",
+"pausa": 0.1
+},
+{
+"id": "avion",
+"txt": "Mira cómo la lanzaron. Mide nueve metros, así que no cabe en un caza. Va tumbada dentro de un avión de carga. De noche abren la puerta de atrás, un paracaídas tira de ella, ¡y sale deslizándose! Luego suelta el paracaídas, abre unas aletas, y el GPS la guía.",
+"pausa": 0.1
+},
+{
+"id": "estalla",
+"txt": "Y no espera a chocar: ¡estalla justo encima del suelo! Son como once toneladas de TNT. ¿Por qué en el aire? Porque si se entierra, la tierra se traga el golpe. Así, la onda expansiva corre a ras de suelo y lo barre todo a la vez.",
+"pausa": 0.1
+},
+{
+"id": "porque",
+"txt": "Por eso encaja con esa isla: es plana, pequeña y con los edificios juntos. Además, ese avión es grande y lento, un blanco fácil. Solo puede acercarse donde hay pocas defensas, y esa isla está sola en medio del mar.",
+"pausa": 0.1
+},
+{
+"id": "mensaje",
+"txt": "Pero varios expertos creen que hay otra razón: el mensaje. Había bombas más pequeñas, ¡pero esta la ve todo el mundo!",
+"pausa": 0.1
+},
+{
+"id": "resultado",
+"txt": "¿Y funcionó? Aún no está claro. En el video siguen en pie varios edificios y una torre, y no hay cifras oficiales de víctimas. Es solo la segunda vez que se usa en una guerra. La primera fue en Afganistán, en dos mil diecisiete, contra unos túneles.",
+"pausa": 0.1
+},
+{
+"id": "final",
+"txt": "Entonces, ¿hacía falta, o fue un aviso?",
+"pausa": 0.1
+}
+]

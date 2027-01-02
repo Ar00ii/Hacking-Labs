@@ -1,0 +1,162 @@
+[
+ {
+  "dir": "0",
+  "t0": 0.0,
+  "t1": 2.1,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 97
+ },
+ {
+  "dir": "1",
+  "t0": 2.1,
+  "t1": 5.22,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 143
+ },
+ {
+  "dir": "2",
+  "t0": 6.9,
+  "t1": 8.58,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 94
+ },
+ {
+  "dir": "3",
+  "t0": 24.92,
+  "t1": 27.0,
+  "credito": "lanchas de la Guardia Revolucionaria, 2022",
+  "modo": "mar",
+  "n": 121
+ },
+ {
+  "dir": "4",
+  "t0": 27.0,
+  "t1": 29.32,
+  "credito": "lanchas de la Guardia Revolucionaria, 2022",
+  "modo": "mar",
+  "n": 142
+ },
+ {
+  "dir": "5",
+  "t0": 31.08,
+  "t1": 32.76,
+  "credito": "lancha de la Marina de EE. UU., 2015",
+  "modo": "lleno",
+  "n": 89
+ },
+ {
+  "dir": "6",
+  "t0": 32.76,
+  "t1": 36.44,
+  "credito": "lancha de la Marina de EE. UU., 2015",
+  "modo": "lleno",
+  "n": 149
+ },
+ {
+  "dir": "7",
+  "t0": 36.46,
+  "t1": 37.98,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 83
+ },
+ {
+  "dir": "8",
+  "t0": 41.58,
+  "t1": 43.9,
+  "credito": "prueba de la MOAB, Florida, 2003",
+  "modo": "mar",
+  "n": 102
+ },
+ {
+  "dir": "9",
+  "t0": 48.14,
+  "t1": 49.74,
+  "credito": "prueba de la MOAB, Florida, 2003",
+  "modo": "mar",
+  "n": 91
+ },
+ {
+  "dir": "10",
+  "t0": 49.74,
+  "t1": 51.74,
+  "credito": "prueba de la MOAB, Florida, 2003",
+  "modo": "mar",
+  "n": 91
+ },
+ {
+  "dir": "11",
+  "t0": 56.64,
+  "t1": 61.573,
+  "credito": "prueba de la MOAB, Florida, 2003",
+  "modo": "mar",
+  "n": 181
+ },
+ {
+  "dir": "12",
+  "t0": 81.06,
+  "t1": 84.02,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 132
+ },
+ {
+  "dir": "13",
+  "t0": 87.0,
+  "t1": 90.28,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 154
+ },
+ {
+  "dir": "14",
+  "t0": 90.28,
+  "t1": 91.08,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 53
+ },
+ {
+  "dir": "15",
+  "t0": 93.24,
+  "t1": 95.64,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 114
+ },
+ {
+  "dir": "16",
+  "t0": 98.22,
+  "t1": 101.9,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 116
+ },
+ {
+  "dir": "17",
+  "t0": 107.26,
+  "t1": 112.14,
+  "credito": "primer uso, Afganistán, 13-4-2017",
+  "modo": "lleno",
+  "n": 177
+ },
+ {
+  "dir": "18",
+  "t0": 112.16,
+  "t1": 114.24,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 98
+ },
+ {
+  "dir": "19",
+  "t0": 114.24,
+  "t1": 117.38,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 145
+ }
+]
