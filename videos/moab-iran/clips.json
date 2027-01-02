@@ -67,17 +67,17 @@
   "dir": "8",
   "t0": 41.58,
   "t1": 43.9,
-  "credito": "prueba de la MOAB, Florida, 2003",
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
   "modo": "mar",
-  "n": 102
+  "n": 107
  },
  {
   "dir": "9",
   "t0": 48.14,
   "t1": 49.74,
-  "credito": "prueba de la MOAB, Florida, 2003",
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
   "modo": "mar",
-  "n": 91
+  "n": 83
  },
  {
   "dir": "10",
@@ -107,9 +107,9 @@
   "dir": "13",
   "t0": 87.0,
   "t1": 90.28,
-  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "credito": "prueba de la MOAB, Florida, 2003",
   "modo": "mar",
-  "n": 154
+  "n": 131
  },
  {
   "dir": "14",
