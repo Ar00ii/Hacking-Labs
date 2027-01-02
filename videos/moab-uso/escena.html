@@ -1,0 +1,110 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:B;font-weight:500;src:url(../fonts/barlow-condensed-latin-500-normal.woff2)}
+@font-face{font-family:B;font-weight:700;src:url(../fonts/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:B;font-weight:800;src:url(../fonts/barlow-condensed-latin-800-normal.woff2)}
+body{margin:0;background:#000}</style><canvas id=c width=1080 height=1920></canvas><script>window.R3W=1080</script><script type=module src=escenas.js></script><script>
+const c=document.getElementById('c'),g=c.getContext('2d'),TAU=Math.PI*2
+const INK='#0a1a21',SKY='#12303a',HOR='#c98a5b',CREAM='#f5ecd9',RED='#ff5b35',DEF='#8fe6cf',DARK='#081419',STEEL='#b9c4bf',SAND='#24403f'
+let T,CL=[],IMG={}
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ez=x=>{x=cl(x);return x*x*(3-2*x)},out=x=>1-Math.pow(1-cl(x),3),L=(a,b,p)=>a+(b-a)*p,seg=(p,a,b)=>cl((p-a)/(b-a))
+const rnd=i=>{let s=Math.sin(i*127.1+11.7)*43758.5;return s-Math.floor(s)}
+function txt(s,x,y,z,col=CREAM,al='center',w=800){g.font=`${w} ${z}px B`;g.textAlign=al;g.textBaseline='middle';g.fillStyle=col;g.fillText(s,x,y)}
+function box(x,y,w,h,r,f){g.beginPath();g.roundRect(x,y,w,h,r);g.fillStyle=f;g.fill()}
+function line(pts,col,w,dash){g.beginPath();pts.forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));g.strokeStyle=col;g.lineWidth=w;g.setLineDash(dash||[]);g.lineCap='round';g.lineJoin='round';g.stroke();g.setLineDash([])}
+function circ(x,y,r,f,s,w=3){g.beginPath();g.arc(x,y,Math.max(0,r),0,TAU);if(f){g.fillStyle=f;g.fill()}if(s){g.strokeStyle=s;g.lineWidth=w;g.stroke()}}
+function A(a,f){g.save();g.globalAlpha*=cl(a);f();g.restore()}
+function at(x,y,r,s,f){g.save();g.translate(x,y);g.rotate(r);g.scale(s,s);f();g.restore()}
+function flame(t,n){for(let i=0;i<3;i++){const l=(90-i*25)*(1+.18*Math.sin(t*50+i*2+n));g.beginPath();g.moveTo(-150,-11+i*3);g.quadraticCurveTo(-150-l*.5,-15+i*4,-150-l,0);g.quadraticCurveTo(-150-l*.5,15-i*4,-150,11-i*3);g.fillStyle=['#ff7a3c','#ffc46b','#fff3d0'][i];g.fill()}}
+function fajo(x,y,k,p){if(p<=0)return;A(p*3,()=>at(x,y-260*Math.pow(1-cl(p),2),0,k,()=>{box(-56,-6,112,24,3,'#2f6b4f');box(-56,-22,112,24,3,'#6fbf8f');g.strokeStyle='#2f6b4f';g.lineWidth=2;g.strokeRect(-50,-18,100,16);circ(-34,-10,5,'#2f6b4f');circ(34,-10,5,'#2f6b4f');g.fillStyle=CREAM;g.fillRect(-13,-22,26,40);txt('$',0,-1,28,'#2f6b4f')}))}
+function papel(){g.fillStyle=SKY;g.fillRect(0,0,1080,1920);g.strokeStyle='rgba(143,230,207,.08)';g.lineWidth=2;g.beginPath();for(let i=0;i<=1080;i+=90){g.moveTo(i,0);g.lineTo(i,1920)}for(let i=30;i<1920;i+=90){g.moveTo(0,i);g.lineTo(1080,i)}g.stroke()}
+function tag(s,x,y,p,col=DEF,z=50){A(p*3,()=>{g.font=`800 ${z}px B`;const w=g.measureText(s).width+44;const k=.85+.15*out(p*3);at(x,y,0,k,()=>{box(-w/2,-z*.68,w,z*1.36,8,col);txt(s,0,3,z,INK)})})}
+function boom(x,y,p,s,seed=0){if(p<=0||p>=1)return;A(1-p*p,()=>{circ(x,y,s*out(p*1.4)*.75,'rgba(255,140,70,.55)');circ(x,y,s*out(p*2)*.45,'#ffe9b8');circ(x,y,s*out(p)*1.5,null,CREAM,5*(1-p))});for(let i=0;i<26;i++){const a=rnd(i+seed)*TAU,r=s*(1+rnd(i+60+seed)*1.6)*out(p);A(1-p,()=>line([[x+Math.cos(a)*r*.82,y+Math.sin(a)*r*.82],[x+Math.cos(a)*r,y+Math.sin(a)*r]],i%3?'#ffc46b':CREAM,5))}}
+let SC;const W=(w,d=.3)=>{const k=SC.caps.find(c=>c[2].includes(w));if(!k)throw Error('sin ancla: '+w);return[k[0],d]},w=(t,k,d=.3)=>{const[a]=W(k);return cl((t-a)/d)}
+const AGUA='#0f5561',HOND='#07222c',CASCO='#3d6068',LUZ='#8fd8d2'
+const mil=n=>{n=Math.round(n);return n>=1000?Math.floor(n/1000)+'.'+String(n%1000).padStart(3,'0'):String(n)}
+
+// 3D a pantalla completa + acabado de cine (vineta y grano)
+const GR=[0,1,2].map(k=>{const c=document.createElement('canvas');c.width=c.height=360;const x=c.getContext('2d'),d=x.createImageData(360,360);for(let i=0;i<360*360;i++){const v=rnd(i+k*7777)*255;d.data[i*4]=d.data[i*4+1]=d.data[i*4+2]=v;d.data[i*4+3]=16}x.putImageData(d,0,0);return c})
+function cine(t,o=.55){const q=g.createRadialGradient(540,860,480,540,900,1250);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,`rgba(0,0,0,${o})`);g.fillStyle=q;g.fillRect(0,0,1080,1920);const b=g.createLinearGradient(0,1280,0,1920);b.addColorStop(0,'rgba(4,8,10,0)');b.addColorStop(.5,'rgba(4,8,10,.42)');b.addColorStop(1,'rgba(4,8,10,.6)');g.fillStyle=b;g.fillRect(0,1280,1080,640);const n=GR[Math.floor(t*24)%3];for(let x=0;x<1080;x+=720)for(let y=0;y<1920;y+=720)g.drawImage(n,x,y,720,720)}
+const _b=document.createElement('canvas');_b.width=216;_b.height=384;const _g=_b.getContext('2d');
+// render 3D con resplandor de las zonas claras
+function lum(im,o=.42){_g.filter='brightness(.62) contrast(2.6) blur(5px)';_g.drawImage(im,0,0,216,384);_g.filter='none';g.save();g.globalCompositeOperation='screen';g.globalAlpha=o;g.imageSmoothingQuality='high';g.drawImage(_b,0,0,1080,1920);g.restore()}
+function r3(id,t,a,f){const im=R3(id,t,a);if(id=='urbe'&&!f)f='saturate(1.25) contrast(1.06) brightness(1.32)';if(f)g.filter=f;g.drawImage(im,0,0,1080,1920);g.filter='none';lum(im)}
+function arriba(h=620,o=.62){const b=g.createLinearGradient(0,0,0,h);b.addColorStop(0,`rgba(4,8,10,${o})`);b.addColorStop(1,'rgba(4,8,10,0)');g.fillStyle=b;g.fillRect(0,0,1080,h)}
+function T1(v,y,z,col=CREAM,x=540,al='center'){g.save();g.shadowColor='rgba(0,0,0,.75)';g.shadowBlur=26;g.shadowOffsetY=5;txt(v,x,y,z,col,al);g.restore()}
+function T2(v,y,z,col='#e9dfc8',x=540,al='center'){g.save();g.shadowColor='rgba(0,0,0,.85)';g.shadowBlur=14;txt(v,x,y,z,col,al,700);g.restore()}
+function ap(k,f){if(k>0)A(k,()=>{g.translate(0,18*(1-out(k)));f()})}
+const fte=v=>{g.save();g.shadowColor='rgba(0,0,0,.9)';g.shadowBlur=10;txt(v,540,1392,36,'#d9d2c2','center',500);g.restore()},ORO='#e8c25a'
+// etiqueta con linea que apunta a un punto del 3D
+const VER='#8fe6cf',FUE='#ff9a52',AZU='#6fc9f5'
+function pin(P,v,x,y,k,col=CREAM,z=66){if(k<=0)return;const q=R3p(...P);A(k*2,()=>{g.save();g.shadowColor='rgba(0,0,0,.8)';g.shadowBlur=12;g.font=`800 ${z}px B`;const w=g.measureText(v).width,o=out(k),up=y<q[1]?1:-1,y1=y+up*z*.62;line([q,[L(q[0],x,o),L(q[1],y1,o)]],col,5);circ(q[0],q[1],13,col);circ(q[0],q[1],24+5*Math.sin(k*9),null,col,4);g.restore();A(k*2-.8,()=>{box(x-w/2-22,y-z*.62,w+44,z*1.24,10,'rgba(6,16,20,.78)');g.fillStyle=col;g.fillRect(x-w/2-22,up>0?y+z*.62-5:y-z*.62,w+44,5);txt(v,x,y+3,z,col)})})}
+const en=(t,a,d=.45)=>cl((t-a)/d),mz=(a,b,k)=>a.map((v,i)=>L(v,b[i],k))
+const tit=(v,y=215,z=120,col=CREAM)=>T1(v,y,z,col)
+function gordos(v,y,z,c){g.save();g.lineJoin='round';g.textAlign='center';g.textBaseline='middle';g.font=`800 ${z}px B`;g.shadowColor='rgba(0,0,0,.8)';g.shadowBlur=30;g.lineWidth=z*.13;g.strokeStyle='#0a0d0f';g.strokeText(v,540,y);g.shadowBlur=0;g.fillStyle=c;g.fillText(v,540,y);g.restore()}
+const RE='Recreación, no está a escala'
+const golpe=(v,y,z,c,k)=>at(540,y,0,1+.45*(1-out(k/.2)),()=>T1(v,0,z,c,0)),destello=h=>{if(h>=0&&h<.45){const a=Math.pow(1-h/.45,1.3),q=g.createRadialGradient(540,800,0,540,800,1250);q.addColorStop(0,`rgba(255,252,240,${a})`);q.addColorStop(.35,`rgba(255,214,140,${a*.75})`);q.addColorStop(1,`rgba(255,110,30,${a*.25})`);g.save();g.globalCompositeOperation='screen';g.fillStyle=q;g.fillRect(0,0,1080,1920);g.restore()}}
+
+const KM=t=>265*cl((t-W('y en unos')[0])/3),vel=(t,y=300)=>{T1(String(Math.round(KM(t))),y,320,KM(t)>=265?ORO:'#fff');T2('km/h',y+175,96,VER)}
+// posicion del avion que se engancha: 0..1 en 2,6 s, 100 m
+const ex=h=>h<=0?0:1.25*Math.pow(h,.82),est=(h,o={})=>({e:ex(h),g:1,f:h<0?0:Math.exp(-h*4.5)*1.1,an:h/1.7,c:Math.exp(-Math.max(0,h)*.16),te:h<0?0:.10*Math.exp(-h*2.2),...o})
+const TE='Idea teórica: física real, máquina imposible hoy',barra=(k,col)=>{box(190,520,700,26,13,'rgba(255,255,255,.16)');if(k>0)box(190,520,Math.max(26,700*cl(k)),26,13,col)}
+
+
+const TI=k=>W(k)[0]-.05,sub=(v,y,z=84,col='#fff')=>T2(v,y,z,col),BL=(a)=>{if(a>0){g.fillStyle=`rgba(255,255,250,${cl(a)})`;g.fillRect(0,0,1080,1920)}}
+const MIN='Recreación en 3D, simplificada'
+const fin=(t,o=620)=>{cine(t,.35);arriba(o,.62)}
+const D9=(d,l)=>R3p(...R3eje(d,l)),pinS=(q,v,x,y,k)=>{if(k<=0)return;A(k*2,()=>{line([q,[L(q[0],x,out(k)),L(q[1],y-36,out(k))]],'#fff',5);circ(q[0],q[1],13,'#fff');g.font='800 58px B';const w=g.measureText(v).width;box(x-w/2-20,y-36,w+40,72,10,'rgba(6,16,20,.78)');txt(v,x,y+3,58,'#fff')})}
+const SAT='Isla real vista por satélite, edificios recreados',u01=(t,a,b)=>cl((t-a)/(b-a)),REC='Recreación en 3D: el búnker real no se ha mostrado',SM='Foto real de satélite de Mashhad. Lugar exacto no publicado'
+const mira=(x,y,r,k,t)=>{if(k<=0)return;A(k,()=>{const R=r*(1.6-.6*out(k));circ(x,y,R,null,RED,7);for(let i=0;i<4;i++){const a=i*TAU/4+t*.25;line([[x+Math.cos(a)*R*.78,y+Math.sin(a)*R*.78],[x+Math.cos(a)*R*1.25,y+Math.sin(a)*R*1.25]],RED,8)}})}
+const caer=(t,b,z)=>{const P=[3.2-b*6,.9+b*46,-1.5+b*3];r3('isla',t,{b,bz:z,ca:[P[0]-8,P[1]+20,P[2]+27],mi:[P[0]+.5,P[1]-5,P[2]]})}
+const hon=(t,q,a1,b1,o={})=>{const sb=v=>v.map((y,i)=>(i==1||i==4)&&y<-8?y+2:y),A=sb(a1),B2=sb(b1);return r3('hondo',t,{...o,ca:[0,1,2].map(i=>L(A[i],B2[i],q)),mi:[0,1,2].map(i=>L(A[i+3],B2[i+3],q))})}
+const ruta=(k,t)=>{if(k<=0)return;const a=R3g('m'),b=R3g('f'),n=40,P=[];for(let i=0;i<=n*out(k);i++){const u=i/n;P.push([L(a[0],b[0],u)+110*Math.sin(u*Math.PI),L(a[1],b[1],u)])}line(P,ORO,9)}
+const pun=(k,n,x,y,c,t)=>{const P=R3g(k);circ(P[0],P[1],20+7*Math.sin(t*7),null,c,8);T1(n,P[1]+y,80,'#fff',P[0]+x)}
+const S={
+gancho(t){const a=TI('a por el'),b=TI('dentro'),c=TI('Y esa'),d=TI('¿La usaron'),e=TI('¿Y qué');
+ if(t<b){const q=ez(u01(t,a,b+.4));r3('mash',t,{ca:[L(6,0,q),L(66,17,q),L(58,15,q)],mi:[0,0,L(4,0,q)]});fin(t);tit('A POR EL LÍDER',205,175);T1('DE IRÁN',385,220,RED);const P=R3p(0,0,0);mira(P[0],P[1],150,en(t,a+.35),t);fte(SM)}
+ else if(t<c){const q=ez(u01(t,b,c-.2));hon(t,q,[0,4,40,0,1,0],[0,-10.8,15,0,-12,0]);fin(t);tit('DENTRO DE',205,185);T1('SU BÚNKER',390,205,RED);fte(REC)}
+ else if(t<e){const q=u01(t,d,e);hon(t,q,[3.5,-11.2,13,0,-12,0],[-2,-11.6,9.5,0,-11.9,0]);fin(t);tit('¿LA USARON',205,190);T1('CONTRA ÉL?',390,210,RED);fte(REC)}
+ else{const q=u01(t,e,SC.b);r3('mide',t,{ry:L(.8,.3,q),ca:[0,L(3,1.6,q),L(26,22.5,q)],mi:[0,0,0]});fin(t);if(t<TI('una bomba'))tit('¿QUÉ DESTRUYE?',215,175);else{T1('10.000 KILOS',225,205,ORO);sub('y una persona al lado',395,84)}fte('Modelo recreado, persona de 1,80 m')}},
+lider(t){const a=TI('Según'),b=TI('Israel'),c=TI('Irán dice'),d=TI('¡Y nadie');
+ if(t<a){const q=u01(t,SC.a,a);hon(t,q,[-3,-11.2,12,0,-12,0],[1,-11.8,8.6,0,-12.2,0]);fin(t);if(t<TI('Mojtaba'))tit('EL LÍDER DE IRÁN',215,160);else{tit('MOJTABA',205,210,ORO);T1('JAMENEI',400,210,ORO)}fte(REC)}
+ else if(t<b){const q=u01(t,a,b),z=TI('en Mash');r3('mash',t,{ca:[L(-26,10,q),L(44,24,q),L(52,24,q)],mi:[L(-6,2,q),0,L(4,-3,q)]});fin(t);if(t<z){tit('SEGÚN LA PRENSA',205,160);T1('AVIONES ISRAELÍES',375,140,ORO)}else{tit('MASHHAD',215,250,ORO)}fte(SM)}
+ else{const q=u01(t,b,SC.b);hon(t,q,[6,-9,19,0,-10.5,0],[-5,-9.5,17,0,-10.5,0]);fin(t);if(t<c){tit('ISRAEL CREE',205,185);T1('QUE HA MUERTO',385,165,RED)}else if(t<d){tit('IRÁN DICE',205,210);T1('QUE SIGUE VIVO',395,160,VER)}else golpe('SIN CONFIRMAR',230,170,ORO,t-d);fte(REC)}},
+isla(t){const a=TI('Cayó a'),b=TI('en una');
+ if(t<b){const q=u01(t,SC.a,a);r3('globo',t,{p:1,d:15.6,la:32.2,lo:55});fin(t);ruta(u01(t,a-.1,a+1.4),t);if(t<a){tit('LA MOAB NO',205,200);T1('CAYÓ AHÍ',395,220,RED)}else{T1('1.300 KM',240,270,ORO);sub('de distancia',440,96)}pun('m','Mashhad',-60,-70,RED,t);if(t>a+.5)pun('f','La isla',-10,100,ORO,t);fte('Distancia aproximada en línea recta')}
+ else{const q=u01(t,b,TI('¡Y este'));r3('isla',t,{ca:[L(-50,-20,ez(q)),L(95,18,ez(q)),L(130,42,ez(q))],mi:[0,0,0]});fin(t);tit('UNA ISLA CON',205,175);T1('BASE MILITAR',380,185,ORO);fte(SAT)}},
+truco(t){const a=TI('Lleva'),b=TI('Estalla'),c=TI('¡y suelta');
+ if(t<a){const q=u01(t,SC.a,a);r3('mide',t,{ry:L(-.8,-.45,q),ca:[0,L(2.6,1.6,q),L(22,20,q)],mi:[0,0,0]});fin(t);tit('¿QUÉ HACE?',215,220)}
+ else{const q=u01(t,b,c);r3('isla',t,{b:L(.42,.05,Math.pow(q,1.3)),bz:.8,ca:[L(-14,-11,q),L(9,6,q),L(30,24,q)],mi:[2,L(9,4,q),-1.5]});fin(t);tit('ESTALLA JUSTO',205,165);T1('ENCIMA DEL SUELO',370,135,FUE);fte('Bomba ampliada para que se vea')}},
+bunker(t){const a=TI('A los que'),b=TI('¿Y si'),c=TI('La presión'),d=TI('¡y corre'),x=TI('los revienta')+.05;
+ if(t<b){const q=u01(t,SC.a,b),u=t-x;r3('bunk',t,{h:u,b:cl(-u/1.5),ca:[L(-11,-5,q),L(5,5.6,q),L(27,30,q)],mi:[0,L(1.8,3.2,q),0]});BL(u>0?.55-u/.25:0);fin(t);if(t<a){T1('OBJETIVO 1',205,190,ORO);tit('BÚNKERES Y TÚNELES',370,128)}else if(u<0){tit('EN LA SUPERFICIE',210,155)}else{golpe('¡REVENTADO!',225,200,RED,u)}fte(MIN)}
+ else{const q=u01(t,b,SC.b),u=t-c-.1,k=ez(u01(t,c,TI('agua')));r3('tunel',t,{h:u,v:3.3,ca:[L(-9.5,3.2,k),L(3,2.2,k),L(20,27,k)],mi:[L(-7,1.8,k),L(1.9,1.6,k),0]});BL(u>0?.4-u/.25:0);fin(t);if(t<c){tit('¿Y EN UNA CUEVA?',210,140)}else if(t<d){tit('ENTRA',205,210,FUE);sub('por la boca',375,100)}else{tit('CORRE POR',205,190);T1('LOS PASILLOS',385,190,FUE)}fte(MIN)}},
+zona(t){const a=TI('como la'),b=TI('Edificios'),c=TI('Con bombas'),d=TI('Con esta'),x=TI('¡el golpe');
+ if(t<b){const q=u01(t,SC.a,b);r3('isla',t,{ca:[L(44,20,q),L(40,26,q),L(66,50,q)],mi:[0,0,0]});fin(t);T1('OBJETIVO 2',205,190,ORO);tit('BASES ENTERAS',375,170);fte(SAT)}
+ else if(t<c){const q=u01(t,b,c);r3('isla',t,{ca:[L(-30,-20,q),L(7,8,q),L(20,26,q)],mi:[L(-12,2,q),1.4,0]});fin(t);tit('TODO REPARTIDO',215,165);fte(SAT)}
+ else if(t<d){const q=u01(t,c,d),n=Math.floor((t-c)/.42),P=[[-9,0,6],[6,0,8],[-3,0,-8],[11,0,0],[-13,0,-5],[2,0,2],[8,0,-9],[-6,0,-2],[4,0,13]];r3('isla',t,{ca:[L(-12,-6,q),L(42,40,q),L(50,46,q)],mi:[0,0,1]});for(let i=0;i<=n&&i<9;i++){const p=R3p(...P[i]),k=i==n?cl((t-c-n*.42)/.2):1;if(i==n)mira(p[0],p[1],62,k,t);else circ(p[0],p[1],34,null,RED,6)}fin(t);tit('BOMBA NORMAL',205,175);T1('UNO POR UNO',380,190,RED);fte(SAT)}
+ else{const u=t-x-.1,q=u01(t,d,SC.b);r3('isla',t,{h:u,te:.5,b:cl(-u/1.2)*.5+.02,bz:1.2,ca:[L(-44,-34,q),L(24,31,q),L(42,70,ez(q))],mi:[1,L(1,9,ez(q)),-1]});BL(u>0?.7-u/.3:0);fin(t);if(u<0)tit('CON ESTA…',215,230,ORO);else golpe('TODO A LA VEZ',225,175,RED,u);fte('Simulación sobre foto real de satélite')}},
+minas(t){const a=TI('En la'),b=TI('para que'),c=TI('las minas');
+ if(t<a){const q=u01(t,SC.a,a);r3('minas',t,{ca:[L(-3,1,q),L(2.2,4,q),L(18,19,q)],mi:[0,L(.2,.6,q),0]});fin(t);T1('OBJETIVO 3',205,190,ORO);tit('CAMPOS DE MINAS',375,150);fte('Minas ampliadas para que se vean')}
+ else{const u=t-b-.35,q=u01(t,b,SC.b);r3('minas',t,{h:u,b:cl(-u/.5)*.5,w:t>c+.1?(t-c-.1)*.42:-1,ca:[L(-4,2,q),L(7.5,6.4,q),L(27,27.5,q)],mi:[0,L(3.4,2.2,q),-4]});BL(u>0?.5-u/.25:0);fin(t);if(t<c){tit('LA ONDA LAS',205,190);T1('HACE ESTALLAR',385,175,FUE)}else{tit('¡Y PASAN',205,210);T1('LOS SOLDADOS!',395,185,VER)}fte('Simulación. En la realidad no está claro cuántas limpiaba')}},
+porque(t){const a=TI('No lo'),b=TI('Estalla'),c=TI('Y la lanza'),d=TI('Meterlo'),x=TI('si el b')-.5;
+ if(t<a){const q=u01(t,SC.a,a);hon(t,q,[7,-2,48,0,-5.5,0],[-3,-3,46,0,-5.5,0]);fin(t);tit('¿POR QUÉ NO AL',205,160);T1('BÚNKER DEL LÍDER?',370,145,RED);fte(REC)}
+ else if(t<b){const q=u01(t,a,b);r3('mash',t,{ca:[L(22,6,q),L(30,42,q),L(30,42,q)],mi:[L(6,0,q),0,0]});fin(t);if(t<TI('pero'))tit('SIN EXPLICACIÓN',215,160,ORO);else{T1('2 PISTAS',240,270,ORO)}fte(SM)}
+ else if(t<c){const u=t-x,q=u01(t,b,c);hon(t,q,[-4,-1,42,0,-3.6,0],[3,-3,46,0,-5.6,0],{h:u,b:cl(-u/1)});BL(u>0?.5-u/.25:0);fin(t);if(u<.4){T1('PISTA 1',205,190,ORO);tit('ESTALLA ARRIBA',375,155)}else{tit('SI ESTÁ HONDO',205,165);T1('NO LLEGA',390,230,RED)}fte('Recreación. La profundidad real no se conoce')}
+ else if(t<d){const q=u01(t,c,d);r3('avion',t,{ca:[L(60,34,q),L(8,-3,q),L(74,90,q)],mi:[0,0,0]});fin(t);T1('PISTA 2',205,190,ORO);tit('GRANDE Y LENTO',375,155);const P=R3p(1,0,0);mira(P[0],P[1],300,en(t,d-1.3),t);fte(MIN)}
+ else{const q=ez(u01(t,d,d+2.4));r3('globo',t,{p:1,d:15.6,la:32.2,lo:55});fin(t);ruta(1,t);const a1=R3g('m'),b1=R3g('f'),u=1-q*.8,X=L(a1[0],b1[0],u)+110*Math.sin(u*Math.PI),Y=L(a1[1],b1[1],u);pun('m','Mashhad',-60,-70,RED,t);pun('f','El golfo',-10,100,'#fff',t);mira(X,Y,46,1,t);const l=TI('¡es');if(t<l){tit('MUY DENTRO',205,200);T1('DE IRÁN',395,220,RED)}else {tit('PUEDEN',205,200);T1('DERRIBARLO',395,210,RED)};fte('Recorrido de ejemplo')}},
+final(t){const a=TI('¿El'),q=u01(t,a,SC.b);if(t<a){r3('mash',t,{ca:[0,L(50,40,u01(t,SC.a,a)),44],mi:[0,0,0]});fin(t);tit('¿TÚ QUÉ CREES?',215,175)}else{hon(t,q,[2,-11,12,0,-12,0],[-1,-11.9,8,0,-12.2,0]);fin(t);tit('¿SIGUE',205,210);T1('VIVO?',410,260,RED);fte(REC)}}
+}
+const SOBRE={
+gancho:t=>{const b=TI('Y esa'),c=TI('cayó la'),d=TI('la MOAB');if(t<b)at(540,250,0,1+.3*(1-out(cl(t/.2))),()=>{T1('EE. UU. E ISRAEL',0,165,'#fff',0);T1('ATACAN IRÁN',180,200,RED,0)});else if(t<c)tit('ESA MISMA NOCHE',215,160);else if(t<d){tit('LA MADRE DE',205,175);T1('TODAS LAS BOMBAS',375,145,ORO)}else golpe('LA MOAB',240,300,ORO,t-d)},
+isla:t=>{tit('EL VIDEO REAL',215,185,ORO)},
+truco:t=>{const c=TI('¡y suelta'),d=TI('que apl');if(t<c){T1('8.500 KILOS',225,215,ORO);sub('de explosivo',400,110)}else if(t<d){tit('UNA OLA DE',205,190);T1('AIRE A PRESIÓN',385,165,AZU)}else golpe('LO APLASTA TODO',225,155,RED,t-d)},
+bunker:t=>{tit('AFGANISTÁN',205,190);T1('2017',395,220,ORO)},
+minas:t=>{if(t<TI('su ante')){tit('GUERRA DEL',205,185);T1('GOLFO, 1991',385,190,ORO)}else{tit('LA BOMBA',205,200);T1('ANTERIOR',395,210,ORO)}}}
+function gordo2(v,y,z){g.lineWidth=22;g.strokeStyle='rgba(8,20,25,.55)';g.lineJoin='round';g.font=`800 ${z}px B`;g.textAlign='center';g.textBaseline='middle';g.strokeText(v,540,y);txt(v,540,y,z)}
+function clip(t,k){const n=Math.floor((t-k.t0)*30)%k.n+1,im=IMG[k.dir+n];if(!im)return;g.drawImage(im,0,0);if(k.modo){cine(t,.12);arriba(700,.42);circ(66,1846,9,RED);txt(k.credito[0]=='*'?'ANIMACIÓN · '+k.credito.slice(1):'VIDEO REAL · '+k.credito,88,1848,32,CREAM,'left',700);return}g.fillStyle='rgba(8,20,25,.6)';g.fillRect(0,205,1080,111);g.fillStyle=DEF;g.fillRect(0,316,1080,6);g.fillRect(0,1324,1080,6);circ(76,252,13,RED);txt('VIDEO REAL · '+k.credito,106,254,46,CREAM,'left',700)}
+async function draw(t){let i=T.scenes.findIndex(s=>t<s.b);if(i<0)i=T.scenes.length-1;const s=T.scenes[i];g.globalAlpha=1;g.setLineDash([]);const k=CL.find(k=>t>=k.t0&&t<k.t1);if(k){const n=Math.floor((t-k.t0)*30)%k.n+1;IMG={};const im=new Image();im.src='clips/'+k.dir+'/'+String(n).padStart(4,'0')+'.jpg';await im.decode();IMG[k.dir+n]=im;clip(t,k);SC=s;SOBRE[s.id]&&SOBRE[s.id](t)}else{SC=s;S[s.id](t,cl((t-s.a)/(s.b-s.a)),Math.max(0,t-s.a))}
+ for(const x of T.scenes)for(const[a,b,w]of x.caps)if(t>=a&&t<b){let z=92;g.font=`800 ${z}px B`;const m=g.measureText(w).width;if(m>960)z*=960/m;g.font=`800 ${z}px B`;g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=20;g.strokeStyle=DARK;g.strokeText(w,540,1490);g.fillStyle='#fff';g.fillText(w,540,1490)}}
+async function init(d,k){T=d;CL=k;await Promise.all([500,700,800].map(w=>document.fonts.load(w+' 40px B')));while(!window.R3ok)await new Promise(r=>setTimeout(r,30))}
+async function frame(t){await draw(t);return c.toDataURL('image/jpeg',.93).slice(23)}
+</script>

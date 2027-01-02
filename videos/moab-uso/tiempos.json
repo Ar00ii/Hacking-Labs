@@ -1,0 +1,583 @@
+{
+ "total": 118.28,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.27,
+     "¡Estados Unidos"
+    ],
+    [
+     1.27,
+     2.39,
+     "e Israel fueron"
+    ],
+    [
+     2.39,
+     3.43,
+     "a por el líder de"
+    ],
+    [
+     3.43,
+     3.99,
+     "Irán,"
+    ],
+    [
+     3.99,
+     5.411,
+     "dentro de su búnker!"
+    ],
+    [
+     5.51,
+     6.87,
+     "Y esa misma noche"
+    ],
+    [
+     6.87,
+     8.194,
+     "cayó la madre de"
+    ],
+    [
+     8.23,
+     9.5,
+     "todas las bombas:"
+    ],
+    [
+     9.59,
+     10.55,
+     "la MOAB."
+    ],
+    [
+     10.55,
+     11.83,
+     "¿La usaron contra"
+    ],
+    [
+     11.83,
+     12.07,
+     "él?"
+    ],
+    [
+     12.07,
+     13.43,
+     "¿Y qué destruye"
+    ],
+    [
+     13.43,
+     14.39,
+     "una bomba de casi"
+    ],
+    [
+     14.39,
+     15.764,
+     "diez toneladas?"
+    ]
+   ],
+   "b": 15.94
+  },
+  {
+   "id": "lider",
+   "a": 15.94,
+   "caps": [
+    [
+     16.01,
+     17.29,
+     "El líder se llama"
+    ],
+    [
+     17.29,
+     18.701,
+     "Mojtaba Jamenei."
+    ],
+    [
+     18.89,
+     19.93,
+     "Según la prensa,"
+    ],
+    [
+     19.93,
+     21.37,
+     "aviones israelíes"
+    ],
+    [
+     21.37,
+     22.65,
+     "atacaron su búnker"
+    ],
+    [
+     22.65,
+     23.345,
+     "en Mashhad,"
+    ],
+    [
+     23.53,
+     24.752,
+     "una ciudad de Irán."
+    ],
+    [
+     24.97,
+     26.09,
+     "Israel cree que"
+    ],
+    [
+     26.09,
+     26.741,
+     "ha muerto."
+    ],
+    [
+     26.89,
+     28.25,
+     "Irán dice que sigue"
+    ],
+    [
+     28.25,
+     28.629,
+     "vivo."
+    ],
+    [
+     28.73,
+     30.573,
+     "¡Y nadie lo ha demostrado!"
+    ]
+   ],
+   "b": 30.6
+  },
+  {
+   "id": "isla",
+   "a": 30.6,
+   "caps": [
+    [
+     30.67,
+     32.03,
+     "Pero la MOAB no"
+    ],
+    [
+     32.03,
+     32.88,
+     "cayó ahí."
+    ],
+    [
+     32.99,
+     34.83,
+     "Cayó a mil trescientos"
+    ],
+    [
+     34.83,
+     35.688,
+     "kilómetros,"
+    ],
+    [
+     35.71,
+     36.75,
+     "en una isla con"
+    ],
+    [
+     36.75,
+     37.79,
+     "una base militar"
+    ],
+    [
+     37.79,
+     38.502,
+     "iraní."
+    ],
+    [
+     38.67,
+     40.325,
+     "¡Y este es el video!"
+    ]
+   ],
+   "b": 40.62
+  },
+  {
+   "id": "truco",
+   "a": 40.62,
+   "caps": [
+    [
+     40.69,
+     42.37,
+     "¿Qué hace esta bomba?"
+    ],
+    [
+     42.37,
+     43.73,
+     "Lleva ocho toneladas"
+    ],
+    [
+     43.73,
+     45.218,
+     "y media de explosivo."
+    ],
+    [
+     45.33,
+     46.85,
+     "Estalla justo encima"
+    ],
+    [
+     46.85,
+     47.49,
+     "del suelo,"
+    ],
+    [
+     47.49,
+     48.69,
+     "¡y suelta una ola"
+    ],
+    [
+     48.69,
+     49.81,
+     "de aire a presión"
+    ],
+    [
+     49.81,
+     50.93,
+     "que aplasta todo"
+    ],
+    [
+     50.93,
+     51.809,
+     "lo que pilla!"
+    ]
+   ],
+   "b": 51.92
+  },
+  {
+   "id": "bunker",
+   "a": 51.92,
+   "caps": [
+    [
+     51.99,
+     53.27,
+     "Objetivo número"
+    ],
+    [
+     53.27,
+     53.83,
+     "uno:"
+    ],
+    [
+     53.83,
+     55.43,
+     "búnkeres y túneles."
+    ],
+    [
+     55.43,
+     56.23,
+     "A los que están"
+    ],
+    [
+     56.23,
+     57.35,
+     "en la superficie,"
+    ],
+    [
+     57.35,
+     58.39,
+     "los revienta de"
+    ],
+    [
+     58.39,
+     58.87,
+     "frente."
+    ],
+    [
+     58.87,
+     59.99,
+     "¿Y si te metes en"
+    ],
+    [
+     59.99,
+     60.615,
+     "una cueva?"
+    ],
+    [
+     60.79,
+     61.91,
+     "La presión entra"
+    ],
+    [
+     61.91,
+     62.71,
+     "por la boca,"
+    ],
+    [
+     62.71,
+     63.67,
+     "¡y corre por los"
+    ],
+    [
+     63.67,
+     64.63,
+     "pasillos como el"
+    ],
+    [
+     64.63,
+     66.167,
+     "agua por una tubería!"
+    ],
+    [
+     66.23,
+     67.51,
+     "Para eso se estrenó"
+    ],
+    [
+     67.51,
+     68.55,
+     "en Afganistán,"
+    ],
+    [
+     68.55,
+     69.88,
+     "en dos mil diecisiete."
+    ]
+   ],
+   "b": 70.1
+  },
+  {
+   "id": "zona",
+   "a": 70.1,
+   "caps": [
+    [
+     70.17,
+     71.61,
+     "Objetivo número"
+    ],
+    [
+     71.61,
+     72.09,
+     "dos:"
+    ],
+    [
+     72.09,
+     73.29,
+     "bases enteras,"
+    ],
+    [
+     73.29,
+     74.562,
+     "como la de esa isla."
+    ],
+    [
+     74.73,
+     75.69,
+     "Edificios,"
+    ],
+    [
+     75.69,
+     77.341,
+     "camiones y antenas,"
+    ],
+    [
+     77.37,
+     78.49,
+     "todo repartido."
+    ],
+    [
+     78.49,
+     79.85,
+     "Con bombas normales"
+    ],
+    [
+     79.85,
+     80.89,
+     "tendrías que ir"
+    ],
+    [
+     80.89,
+     81.756,
+     "uno por uno."
+    ],
+    [
+     81.85,
+     82.65,
+     "Con esta,"
+    ],
+    [
+     82.65,
+     83.85,
+     "¡el golpe llega"
+    ],
+    [
+     83.85,
+     85.176,
+     "a todos a la vez!"
+    ]
+   ],
+   "b": 85.24
+  },
+  {
+   "id": "minas",
+   "a": 85.24,
+   "caps": [
+    [
+     85.31,
+     86.615,
+     "Y número tres:"
+    ],
+    [
+     86.67,
+     87.87,
+     "campos de minas."
+    ],
+    [
+     87.87,
+     88.83,
+     "En la guerra del"
+    ],
+    [
+     88.83,
+     89.95,
+     "Golfo soltaron a"
+    ],
+    [
+     89.95,
+     91.15,
+     "su antecesora sobre"
+    ],
+    [
+     91.15,
+     91.499,
+     "uno,"
+    ],
+    [
+     91.55,
+     92.51,
+     "para que la onda"
+    ],
+    [
+     92.51,
+     93.55,
+     "hiciera estallar"
+    ],
+    [
+     93.55,
+     94.83,
+     "las minas y pasaran"
+    ],
+    [
+     94.83,
+     95.604,
+     "los soldados."
+    ]
+   ],
+   "b": 95.58
+  },
+  {
+   "id": "porque",
+   "a": 95.58,
+   "caps": [
+    [
+     95.65,
+     96.53,
+     "Entonces,"
+    ],
+    [
+     96.53,
+     97.57,
+     "¿por qué no tirarla"
+    ],
+    [
+     97.57,
+     98.53,
+     "sobre el búnker"
+    ],
+    [
+     98.53,
+     99.109,
+     "del líder?"
+    ],
+    [
+     99.25,
+     100.53,
+     "No lo han explicado,"
+    ],
+    [
+     100.53,
+     102.037,
+     "pero hay dos pistas."
+    ],
+    [
+     102.13,
+     103.41,
+     "Estalla arriba:"
+    ],
+    [
+     103.41,
+     104.61,
+     "si el búnker está"
+    ],
+    [
+     104.61,
+     105.41,
+     "muy hondo,"
+    ],
+    [
+     105.41,
+     106.05,
+     "no llega."
+    ],
+    [
+     106.05,
+     107.49,
+     "Y la lanza un avión"
+    ],
+    [
+     107.49,
+     108.21,
+     "de carga,"
+    ],
+    [
+     108.21,
+     109.544,
+     "grande y lento."
+    ],
+    [
+     109.57,
+     111.01,
+     "Meterlo tan dentro"
+    ],
+    [
+     111.01,
+     111.65,
+     "de Irán,"
+    ],
+    [
+     111.65,
+     112.61,
+     "¡es jugarse que"
+    ],
+    [
+     112.61,
+     113.497,
+     "lo derriben!"
+    ]
+   ],
+   "b": 113.44
+  },
+  {
+   "id": "final",
+   "a": 113.44,
+   "caps": [
+    [
+     113.51,
+     114.63,
+     "¿Tú qué crees?"
+    ],
+    [
+     114.63,
+     115.83,
+     "¿El líder de Irán"
+    ],
+    [
+     115.83,
+     116.667,
+     "sigue vivo?"
+    ]
+   ],
+   "b": 118.28
+  }
+ ]
+}

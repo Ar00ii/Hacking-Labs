@@ -1,0 +1,82 @@
+[
+ {
+  "dir": "0",
+  "t0": 0.0,
+  "t1": 2.34,
+  "credito": "avión de EE. UU. esa noche, CENTCOM",
+  "modo": "mar",
+  "n": 108
+ },
+ {
+  "dir": "1",
+  "t0": 5.46,
+  "t1": 6.82,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 75
+ },
+ {
+  "dir": "2",
+  "t0": 6.82,
+  "t1": 9.54,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "mar",
+  "n": 135
+ },
+ {
+  "dir": "3",
+  "t0": 9.54,
+  "t1": 10.5,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 62
+ },
+ {
+  "dir": "4",
+  "t0": 38.62,
+  "t1": 40.62,
+  "credito": "ataque a la isla, CENTCOM, 1-1-2027",
+  "modo": "lleno",
+  "n": 92
+ },
+ {
+  "dir": "5",
+  "t0": 42.32,
+  "t1": 45.28,
+  "credito": "prueba de la MOAB, Florida, 2003",
+  "modo": "mar",
+  "n": 121
+ },
+ {
+  "dir": "6",
+  "t0": 47.44,
+  "t1": 51.92,
+  "credito": "prueba de la MOAB, Florida, 2003",
+  "modo": "mar",
+  "n": 167
+ },
+ {
+  "dir": "7",
+  "t0": 66.18,
+  "t1": 70.1,
+  "credito": "primer uso, Afganistán, 13-4-2017",
+  "modo": "lleno",
+  "n": 148
+ },
+ {
+  "dir": "8",
+  "t0": 87.82,
+  "t1": 89.9,
+  "credito": "lanzamiento de la BLU-82, la bomba anterior",
+  "modo": "mar",
+  "n": 97
+ },
+ {
+  "dir": "9",
+  "t0": 89.9,
+  "t1": 91.5,
+  "credito": "prueba de la BLU-82, 1999",
+  "modo": "mar",
+  "n": 77
+ }
+]
