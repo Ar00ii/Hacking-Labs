@@ -179,7 +179,7 @@ Voz «Mark - Warm, Calm Narrator» (eleven_v4). Noticias consultadas el 2-1-2027
 
 - Líder: ataque a un búnker en Mashhad atribuido a aviones israelíes (Fox News, Axios, NYT). Israel cree que Mojtaba Jamenei murió (Times of Israel, Haaretz); Irán dice que vive (The Guardian). Sin confirmar. No se ha dicho qué bombas se usaron.
 - Ninguna fuente une la MOAB con ese ataque: cayó en la isla (CENTCOM; la prensa dice Farsi), a unos 1.300 km en línea recta (36,3 N 59,6 E y 28,0 N 50,2 E).
-- Usos: zonas amplias, túneles y cuevas (Air & Space Forces, GlobalSecurity); Achin, 13-4-2017. Campo de minas y BLU-82, 6-2-1991: texto de DVIDS 584006. Su eficacia contra minas no está demostrada (Wikipedia, BLU-82) y así se rotula.
+- Usos: zonas amplias, túneles y cuevas (Air & Space Forces); Achin, 13-4-2017. Campo de minas y BLU-82, 6-2-1991: texto de DVIDS 584006. Su eficacia contra minas no está demostrada (Wikipedia, BLU-82) y así se rotula.
 - «Por qué no sobre el búnker»: deducción propia a partir de cómo funciona la bomba, sin explicación oficial. La profundidad del búnker no se conoce.
 - Video real, DVIDS, dominio público: 1034786, 519122, 519242, 584006 y 758450 (BLU-82, 1999).
 - Mapas: Copernicus Sentinel-2 (datos modificados), Farsi y Mashhad (40SGE/40SGF, 12-7-2023). El punto marcado en Mashhad no es el lugar del ataque, que no se ha publicado. Búnkeres, túneles y minas son recreación.
