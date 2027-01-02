@@ -1,0 +1,42 @@
+[
+ {
+  "id": "gancho",
+  "txt": "¡Esta bomba revienta búnkeres, túneles y bases enteras de un solo golpe! Pesa casi diez toneladas, y la llaman la madre de todas las bombas. ¿Qué destruye la MOAB, y cómo lo hace?",
+  "pausa": 0.1
+ },
+ {
+  "id": "truco",
+  "txt": "Lleva ocho toneladas y media de explosivo. Estalla justo encima del suelo, ¡y suelta una ola de aire a presión que aplasta todo lo que pilla! Es como once toneladas de TNT.",
+  "pausa": 0.1
+ },
+ {
+  "id": "bunker",
+  "txt": "Objetivo número uno: búnkeres y túneles. A los que están en la superficie, los revienta de frente. ¿Y si te metes en una cueva? La presión entra por la boca, ¡y corre por los pasillos como el agua por una tubería! Para eso se estrenó, en Afganistán: contra una red de túneles.",
+  "pausa": 0.1
+ },
+ {
+  "id": "zona",
+  "txt": "Objetivo número dos: bases enteras. Soldados, camiones, almacenes y antenas, todo repartido. Con bombas normales tendrías que ir uno por uno. Con esta, ¡cae todo a la vez!",
+  "pausa": 0.1
+ },
+ {
+  "id": "camino",
+  "txt": "Número tres: campos de minas. En la guerra del Golfo lanzaron a su antecesora sobre uno, para que la onda hiciera estallar las minas y pasaran los soldados. Y en Vietnam tumbaba la selva, ¡y dejaba sitio para que aterrizaran helicópteros!",
+  "pausa": 0.1
+ },
+ {
+  "id": "miedo",
+  "txt": "Y además, asusta. En el Golfo avisaban con papeles desde el aire: vamos con la bomba más potente que tenemos, sin contar las nucleares. ¡Y luego la soltaban! La idea era que se rindieran sin pelear.",
+  "pausa": 0.1
+ },
+ {
+  "id": "limites",
+  "txt": "¿Su punto débil? Si el búnker está muy hondo, bajo la roca, no llega. Y la lanza un avión de carga, grande y lento: si el enemigo tiene buenas defensas, ¡pueden derribarlo antes! Por eso, en más de veinte años, solo se ha usado dos veces en combate. La última, este uno de enero.",
+  "pausa": 0.1
+ },
+ {
+  "id": "final",
+  "txt": "¿Tú te meterías en un búnker con esto cayendo encima?",
+  "pausa": 0.1
+ }
+]

@@ -1,0 +1,3 @@
+- `sol.jpg`: fotograma del Observatorio de Dinámica Solar, NASA/SDO (dominio público).
+- `sol-sdo.jpg`: disco completo del Sol en 4K, mezcla de dos longitudes de onda, NASA/SDO (dominio público).
+- `mercurio.jpg`, `marte.jpg`, `jupiter.jpg`, `estrellas.jpg`: Solar System Scope (https://www.solarsystemscope.com/textures/), CC BY 4.0, hechas con datos de la NASA.

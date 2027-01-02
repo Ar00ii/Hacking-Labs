@@ -1,0 +1,67 @@
+[
+ {
+  "id": "gancho",
+  "txt": "¿Cuántas bombas nucleares harían falta para acabar con la ciudad más grande del mundo? ¿Diez? ¿Cien? La respuesta real da miedo. Vamos a verlo, segundo a segundo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "yakarta",
+  "txt": "No es Tokio, ni Nueva York. Es Yakarta, la capital de Indonesia. Allí viven cuarenta y dos millones de personas. ¡Casi como en toda España! Y mide unos tres mil quinientos kilómetros cuadrados.",
+  "pausa": 0.3
+ },
+ {
+  "id": "atomo",
+  "txt": "Primero, ¿de dónde sale tanta fuerza? Una bomba normal solo rompe moléculas. Una nuclear parte el corazón de los átomos. Un átomo se rompe y golpea a otros. Esos rompen a más, y a más. ¡Todo en una millonésima de segundo!",
+  "pausa": 0.3
+ },
+ {
+  "id": "kilo",
+  "txt": "En la bomba de Hiroshima había sesenta y cuatro kilos de uranio. ¡Y se partió menos de uno! Con eso igualó a quince mil toneladas de explosivo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "camiones",
+  "txt": "Una bomba de hoy puede ser casi siete veces más fuerte. Para igualarla harían falta cuatro mil camiones, llenos de explosivo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "luz",
+  "txt": "Segundo cero: la luz. Nace una bola de fuego, más caliente que la superficie del sol. Su luz llega al instante, y quema la piel a unos cuatro kilómetros.",
+  "pausa": 0.3
+ },
+ {
+  "id": "golpe",
+  "txt": "Después llega el golpe. El aire sale empujado como una pared, y tira los edificios. Esto es real: una prueba de mil novecientos cincuenta y tres. Pero el golpe va más lento que la luz. A cinco kilómetros, tarda más de diez segundos.",
+  "pausa": 0.3
+ },
+ {
+  "id": "hongo",
+  "txt": "Ahora el aire vuelve hacia dentro. La bola caliente sube como un globo, y arrastra polvo. Así nace el hongo. ¡Llega más alto que los aviones de pasajeros!",
+  "pausa": 0.3
+ },
+ {
+  "id": "polvo",
+  "txt": "Si explota cerca del suelo, ese polvo se vuelve radiactivo, y cae con el viento. Pero pierde fuerza rápido: en siete horas, queda una décima parte. Por eso lo mejor es quedarse dentro, en el centro del edificio.",
+  "pausa": 0.3
+ },
+ {
+  "id": "cuenta",
+  "txt": "Vamos a la cuenta. Una sola bomba tiraría casi todas las casas en treinta kilómetros cuadrados. Son más de cuatro mil campos de fútbol. Pero Yakarta mide tres mil quinientos. Es decir: harían falta casi ciento veinte bombas.",
+  "pausa": 0.3
+ },
+ {
+  "id": "una",
+  "txt": "Eso, para borrarla del mapa. Pero hay trampa. En Hiroshima, nueve de cada diez médicos murieron o quedaron heridos. Sin hospitales, sin luz y sin agua, una ciudad se para. Y para eso, podría bastar con... ¡una!",
+  "pausa": 0.3
+ },
+ {
+  "id": "mundo",
+  "txt": "Y en el mundo quedan más de doce mil. Casi nueve de cada diez son de Rusia, o de Estados Unidos.",
+  "pausa": 0.3
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Deberían desaparecer todas? Te leo en comentarios.",
+  "pausa": 0.3
+ }
+]

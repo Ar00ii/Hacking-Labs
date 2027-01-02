@@ -1,0 +1,566 @@
+{
+ "total": 117.38,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.19,
+     "¡Estados Unidos"
+    ],
+    [
+     1.19,
+     2.15,
+     "acaba de lanzar"
+    ],
+    [
+     2.15,
+     2.905,
+     "la MOAB!"
+    ],
+    [
+     3.11,
+     4.39,
+     "La madre de todas"
+    ],
+    [
+     4.39,
+     5.27,
+     "las bombas:"
+    ],
+    [
+     5.27,
+     6.95,
+     "casi diez toneladas,"
+    ],
+    [
+     6.95,
+     8.07,
+     "sobre una isla de"
+    ],
+    [
+     8.07,
+     8.498,
+     "Irán."
+    ],
+    [
+     8.63,
+     10.209,
+     "Pero hay algo raro:"
+    ],
+    [
+     10.31,
+     11.937,
+     "¡esa isla es diminuta!"
+    ],
+    [
+     11.937,
+     13.51,
+     "¿Para qué usar algo"
+    ],
+    [
+     13.51,
+     14.187,
+     "tan grande?"
+    ]
+   ],
+   "b": 14.42
+  },
+  {
+   "id": "isla",
+   "a": 14.42,
+   "caps": [
+    [
+     14.49,
+     15.61,
+     "Según la prensa,"
+    ],
+    [
+     15.61,
+     17.032,
+     "es la isla de Farsi,"
+    ],
+    [
+     17.05,
+     18.09,
+     "en medio del golfo"
+    ],
+    [
+     18.09,
+     18.757,
+     "Pérsico."
+    ],
+    [
+     18.81,
+     19.85,
+     "Es como treinta"
+    ],
+    [
+     19.85,
+     20.81,
+     "y cinco campos de"
+    ],
+    [
+     20.81,
+     21.456,
+     "fútbol."
+    ],
+    [
+     21.61,
+     22.89,
+     "Ahí tiene una base"
+    ],
+    [
+     22.89,
+     24.41,
+     "la Guardia Revolucionaria"
+    ],
+    [
+     24.41,
+     24.919,
+     "de Irán,"
+    ],
+    [
+     24.97,
+     26.09,
+     "y Estados Unidos"
+    ],
+    [
+     26.09,
+     27.05,
+     "dice que la usa"
+    ],
+    [
+     27.05,
+     28.01,
+     "para amenazar a"
+    ],
+    [
+     28.01,
+     29.319,
+     "los barcos mercantes."
+    ],
+    [
+     29.37,
+     30.49,
+     "Y no es una isla"
+    ],
+    [
+     30.49,
+     31.13,
+     "cualquiera:"
+    ],
+    [
+     31.13,
+     32.729,
+     "en dos mil dieciséis,"
+    ],
+    [
+     32.81,
+     34.09,
+     "¡Irán retuvo ahí"
+    ],
+    [
+     34.09,
+     35.21,
+     "a diez marineros"
+    ],
+    [
+     35.21,
+     36.331,
+     "estadounidenses!"
+    ]
+   ],
+   "b": 36.44
+  },
+  {
+   "id": "avion",
+   "a": 36.44,
+   "caps": [
+    [
+     36.51,
+     37.954,
+     "Mira cómo la lanzaron."
+    ],
+    [
+     38.03,
+     39.55,
+     "Mide nueve metros,"
+    ],
+    [
+     39.55,
+     40.67,
+     "así que no cabe"
+    ],
+    [
+     40.67,
+     41.474,
+     "en un caza."
+    ],
+    [
+     41.63,
+     42.67,
+     "Va tumbada dentro"
+    ],
+    [
+     42.67,
+     43.95,
+     "de un avión de carga."
+    ],
+    [
+     43.95,
+     45.23,
+     "De noche abren la"
+    ],
+    [
+     45.23,
+     46.19,
+     "puerta de atrás,"
+    ],
+    [
+     46.19,
+     47.63,
+     "un paracaídas tira"
+    ],
+    [
+     47.63,
+     48.144,
+     "de ella,"
+    ],
+    [
+     48.19,
+     49.79,
+     "¡y sale deslizándose!"
+    ],
+    [
+     49.79,
+     50.99,
+     "Luego suelta el"
+    ],
+    [
+     50.99,
+     51.79,
+     "paracaídas,"
+    ],
+    [
+     51.79,
+     52.99,
+     "abre unas aletas,"
+    ],
+    [
+     52.99,
+     54.883,
+     "y el GPS la guía."
+    ]
+   ],
+   "b": 54.94
+  },
+  {
+   "id": "estalla",
+   "a": 54.94,
+   "caps": [
+    [
+     55.01,
+     56.596,
+     "Y no espera a chocar:"
+    ],
+    [
+     56.69,
+     58.29,
+     "¡estalla justo encima"
+    ],
+    [
+     58.29,
+     58.875,
+     "del suelo!"
+    ],
+    [
+     58.93,
+     60.69,
+     "Son como once toneladas"
+    ],
+    [
+     60.69,
+     61.623,
+     "de TNT."
+    ],
+    [
+     61.623,
+     63.063,
+     "¿Por qué en el aire?"
+    ],
+    [
+     63.09,
+     64.53,
+     "Porque si se entierra,"
+    ],
+    [
+     64.53,
+     65.65,
+     "la tierra se traga"
+    ],
+    [
+     65.65,
+     66.203,
+     "el golpe."
+    ],
+    [
+     66.37,
+     66.93,
+     "Así,"
+    ],
+    [
+     66.93,
+     68.05,
+     "la onda expansiva"
+    ],
+    [
+     68.05,
+     69.49,
+     "corre a ras de suelo"
+    ],
+    [
+     69.49,
+     70.53,
+     "y lo barre todo"
+    ],
+    [
+     70.53,
+     71.25,
+     "a la vez."
+    ]
+   ],
+   "b": 71.2
+  },
+  {
+   "id": "porque",
+   "a": 71.2,
+   "caps": [
+    [
+     71.27,
+     72.55,
+     "Por eso encaja con"
+    ],
+    [
+     72.55,
+     73.199,
+     "esa isla:"
+    ],
+    [
+     73.35,
+     74.31,
+     "es plana,"
+    ],
+    [
+     74.31,
+     75.43,
+     "pequeña y con los"
+    ],
+    [
+     75.43,
+     76.714,
+     "edificios juntos."
+    ],
+    [
+     76.79,
+     77.59,
+     "Además,"
+    ],
+    [
+     77.59,
+     78.95,
+     "ese avión es grande"
+    ],
+    [
+     78.95,
+     79.67,
+     "y lento,"
+    ],
+    [
+     79.67,
+     81.094,
+     "un blanco fácil."
+    ],
+    [
+     81.11,
+     82.55,
+     "Solo puede acercarse"
+    ],
+    [
+     82.55,
+     83.43,
+     "donde hay pocas"
+    ],
+    [
+     83.43,
+     84.056,
+     "defensas,"
+    ],
+    [
+     84.07,
+     85.43,
+     "y esa isla está"
+    ],
+    [
+     85.43,
+     86.47,
+     "sola en medio del"
+    ],
+    [
+     86.47,
+     86.848,
+     "mar."
+    ]
+   ],
+   "b": 86.98
+  },
+  {
+   "id": "mensaje",
+   "a": 86.98,
+   "caps": [
+    [
+     87.05,
+     88.33,
+     "Pero varios expertos"
+    ],
+    [
+     88.33,
+     89.61,
+     "creen que hay otra"
+    ],
+    [
+     89.61,
+     90.081,
+     "razón:"
+    ],
+    [
+     90.33,
+     91.13,
+     "el mensaje."
+    ],
+    [
+     91.13,
+     92.57,
+     "Había bombas más"
+    ],
+    [
+     92.57,
+     93.285,
+     "pequeñas,"
+    ],
+    [
+     93.29,
+     94.65,
+     "¡pero esta la ve"
+    ],
+    [
+     94.65,
+     95.59,
+     "todo el mundo!"
+    ]
+   ],
+   "b": 95.64
+  },
+  {
+   "id": "resultado",
+   "a": 95.64,
+   "caps": [
+    [
+     95.71,
+     96.816,
+     "¿Y funcionó?"
+    ],
+    [
+     96.91,
+     98.27,
+     "Aún no está claro."
+    ],
+    [
+     98.27,
+     99.55,
+     "En el video siguen"
+    ],
+    [
+     99.55,
+     101.07,
+     "en pie varios edificios"
+    ],
+    [
+     101.07,
+     101.95,
+     "y una torre,"
+    ],
+    [
+     101.95,
+     102.91,
+     "y no hay cifras"
+    ],
+    [
+     102.91,
+     104.242,
+     "oficiales de víctimas."
+    ],
+    [
+     104.27,
+     105.47,
+     "Es solo la segunda"
+    ],
+    [
+     105.47,
+     106.51,
+     "vez que se usa en"
+    ],
+    [
+     106.51,
+     107.113,
+     "una guerra."
+    ],
+    [
+     107.31,
+     108.27,
+     "La primera fue en"
+    ],
+    [
+     108.27,
+     109.23,
+     "Afganistán,"
+    ],
+    [
+     109.23,
+     110.75,
+     "en dos mil diecisiete,"
+    ],
+    [
+     110.75,
+     111.972,
+     "contra unos túneles."
+    ]
+   ],
+   "b": 112.14
+  },
+  {
+   "id": "final",
+   "a": 112.14,
+   "caps": [
+    [
+     112.21,
+     112.93,
+     "Entonces,"
+    ],
+    [
+     112.93,
+     114.29,
+     "¿hacía falta,"
+    ],
+    [
+     114.29,
+     115.636,
+     "o fue un aviso?"
+    ]
+   ],
+   "b": 117.38
+  }
+ ]
+}

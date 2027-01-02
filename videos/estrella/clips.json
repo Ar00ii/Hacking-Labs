@@ -1,0 +1,82 @@
+[
+ {
+  "dir": "0",
+  "t0": 0.0,
+  "t1": 1.22,
+  "credito": "el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 40
+ },
+ {
+  "dir": "1",
+  "t0": 1.22,
+  "t1": 2.62,
+  "credito": "el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 45
+ },
+ {
+  "dir": "2",
+  "t0": 9.65,
+  "t1": 12.83,
+  "credito": "erupción solar, NASA/SDO",
+  "modo": "lleno",
+  "n": 99
+ },
+ {
+  "dir": "3",
+  "t0": 26.17,
+  "t1": 28.41,
+  "credito": "*nave Parker, NASA",
+  "modo": "lleno",
+  "n": 71
+ },
+ {
+  "dir": "4",
+  "t0": 28.41,
+  "t1": 30.33,
+  "credito": "montaje de la nave Parker, NASA",
+  "modo": "lleno",
+  "n": 61
+ },
+ {
+  "dir": "5",
+  "t0": 30.33,
+  "t1": 32.89,
+  "credito": "prueba del escudo con soplete, NASA",
+  "modo": "lleno",
+  "n": 80
+ },
+ {
+  "dir": "6",
+  "t0": 32.89,
+  "t1": 35.11,
+  "credito": "la mano, justo detrás. NASA",
+  "modo": "lleno",
+  "n": 70
+ },
+ {
+  "dir": "7",
+  "t0": 87.13,
+  "t1": 88.55,
+  "credito": "la Tierra desde la estación espacial",
+  "modo": "lleno",
+  "n": 46
+ },
+ {
+  "dir": "8",
+  "t0": 90.75,
+  "t1": 91.71,
+  "credito": "prueba nuclear en Nevada",
+  "modo": "lleno",
+  "n": 33
+ },
+ {
+  "dir": "9",
+  "t0": 101.31,
+  "t1": 103.79,
+  "credito": "paneles solares de la estación espacial, NASA",
+  "modo": "lleno",
+  "n": 78
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "gancho",
+  "txt": "En Rusia dicen que este torpedo puede tragarse una ciudad, ¡con una ola de quinientos metros! Se llama Poseidón, o Status seis. Lleva un reactor nuclear, y cruza un océano él solo. ¿Será verdad? Vamos a abrirlo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "normal",
+  "txt": "Un torpedo normal lleva baterías o combustible, y a los cincuenta kilómetros se para. Este lleva un reactor nuclear. Por eso puede cruzar un océano entero, ¡diez mil kilómetros!",
+  "pausa": 0.3
+ },
+ {
+  "id": "partes",
+  "txt": "Por dentro tiene cuatro zonas. Delante, la bomba. Detrás, el ordenador que lo guía. En el centro, el reactor. Y al final, la turbina que mueve la hélice.",
+  "pausa": 0.3
+ },
+ {
+  "id": "lanzar",
+  "txt": "¿Cómo se lanza? Viaja dentro de un submarino gigante, donde caben seis. Un motor de arranque lo empuja fuera. Y cuando ya está lejos, ¡enciende el reactor!",
+  "pausa": 0.3
+ },
+ {
+  "id": "reactor",
+  "txt": "El reactor da calor. Ese calor convierte agua en vapor. Y el vapor mueve la hélice. Como no quema nada, no necesita aire: nunca tiene que subir a la superficie.",
+  "pausa": 0.3
+ },
+ {
+  "id": "guia",
+  "txt": "Ahí abajo no llega el GPS. ¿Cómo sabe dónde está? Con giroscopios. El disco gira tan rápido, que siempre apunta al mismo sitio. Así nota cada giro, y calcula su camino.",
+  "pausa": 0.3
+ },
+ {
+  "id": "fondo",
+  "txt": "Y baja a unos mil metros. Un submarino militar suele quedarse en la mitad, o menos. Por eso es tan difícil alcanzarlo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "ruido",
+  "txt": "Pero tiene un punto débil: ¡el ruido! Si corre mucho, se le oye a muchísima distancia. Para esconderse, tiene que ir despacio.",
+  "pausa": 0.3
+ },
+ {
+  "id": "explota",
+  "txt": "Al llegar a la costa, ¡explota bajo el agua! El agua se convierte en vapor de golpe, y sube una columna gigante. Esto es real: una prueba de mil novecientos cuarenta y seis.",
+  "pausa": 0.3
+ },
+ {
+  "id": "ola",
+  "txt": "¿Y el tsunami? La televisión rusa dijo que la ola llegaría a quinientos metros. ¡Taparía una ciudad entera!",
+  "pausa": 0.3
+ },
+ {
+  "id": "verdad",
+  "txt": "Pero los expertos no se lo creen. Un terremoto mueve cientos de kilómetros de fondo. Una bomba empuja un solo punto, y sus olas pierden fuerza enseguida. Lo peor sería la radiación, que caería como lluvia sobre la costa.",
+  "pausa": 0.3
+ },
+ {
+  "id": "putin",
+  "txt": "Putin lo presentó en dos mil dieciocho. En dos mil veintidós, su televisión amenazó con usarlo contra Reino Unido. Y en dos mil veinticinco, Putin anunció la primera prueba con el reactor en marcha. Nadie de fuera lo ha confirmado.",
+  "pausa": 0.3
+ },
+ {
+  "id": "precio",
+  "txt": "¿Cuánto vale? Es secreto. Pero solo el nuevo submarino que lo lleva costaría, ¡unos mil millones de dólares!",
+  "pausa": 0.3
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Es un arma real, o un arma para dar miedo? Te leo en comentarios.",
+  "pausa": 0.3
+ }
+]

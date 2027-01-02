@@ -1,0 +1,54 @@
+{
+ "fuente": [
+  "https://archive.org/details/gov.archives.arc.66768",
+  "https://archive.org/details/CEP00094",
+  "https://archive.org/details/CEP00095"
+ ],
+ "pre": "scale=640:480,",
+ "recorte": "600:440:20:18",
+ "clips": [
+  {
+   "escena": "gancho",
+   "texto": "Eso dijo",
+   "arch": "cep4.mpg",
+   "ss": 2.6,
+   "dur": 2.35,
+   "x": 0.6,
+   "credito": "prueba con explosivos, 1960",
+   "pre": "",
+   "recorte": "600:440:20:20"
+  },
+  {
+   "escena": "avion",
+   "texto": "No cabe",
+   "arch": "ra.mp4",
+   "ss": 2,
+   "dur": 2.6,
+   "x": 0.5,
+   "credito": "avión C-130, EE. UU., 1955"
+  },
+  {
+   "escena": "suelo",
+   "texto": "de TNT!",
+   "antes": -1.7,
+   "arch": "cep5.mpg",
+   "ss": 3,
+   "dur": 1.64,
+   "x": 0.5,
+   "credito": "prueba con explosivos, 1960",
+   "pre": "",
+   "recorte": "600:440:20:20"
+  },
+  {
+   "escena": "cierre",
+   "texto": "¿Qué",
+   "arch": "cep4.mpg",
+   "ss": 7,
+   "dur": 1.55,
+   "x": 0.6,
+   "credito": "prueba con explosivos, 1960",
+   "pre": "",
+   "recorte": "600:440:20:20"
+  }
+ ]
+}

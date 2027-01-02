@@ -1,0 +1,72 @@
+[
+ {
+  "id": "gancho",
+  "txt": "Esta bomba borró una isla entera del mapa. Es la bomba de hidrógeno, ¡la más potente jamás inventada! Vamos a abrirla para ver cómo funciona. Y al final te cuento por qué cayeron cuatro en España.",
+  "pausa": 0.05
+ },
+ {
+  "id": "dos",
+  "txt": "Por fuera parece una. Pero dentro esconde dos bombas: una pequeña, que hace de cerilla, y otra más grande, que es la que arrasa.",
+  "pausa": 0.05
+ },
+ {
+  "id": "cerilla",
+  "txt": "La cerilla ya es una bomba atómica, como la de Nagasaki. Es una bola de plutonio, rodeada de explosivo. El explosivo la aplasta de golpe, sus átomos se rompen, ¡y sueltan muchísimo calor!",
+  "pausa": 0.05
+ },
+ {
+  "id": "sol",
+  "txt": "¿Y para qué tanto calor? Para hacer lo mismo que el Sol: en vez de romper átomos, los junta. Pero los átomos se repelen, como dos imanes. Para unirlos hacen falta unos cien millones de grados. ¡Más que en el centro del Sol!",
+  "pausa": 0.05
+ },
+ {
+  "id": "truco",
+  "txt": "Y aquí viene el truco. La cerilla llena la carcasa de rayos equis, y esos rayos hacen que la segunda bomba se aplaste por todos lados. Todo pasa en menos de una millonésima de segundo, ¡antes de que la bomba se deshaga!",
+  "pausa": 0.05
+ },
+ {
+  "id": "quema",
+  "txt": "¿Y qué quema? Un material hecho de litio e hidrógeno. Al aplastarse, los átomos se juntan y forman helio, el gas de los globos. ¡Y sueltan una energía brutal!",
+  "pausa": 0.05
+ },
+ {
+  "id": "cadena",
+  "txt": "Esa energía rompe también el uranio que lleva alrededor. O sea, que una bomba enciende otra, ¡y esa enciende otra más!",
+  "pausa": 0.05
+ },
+ {
+  "id": "tamano",
+  "txt": "La primera pesaba ochenta y dos toneladas. ¡Era como un edificio! Hoy una mide menos que un coche, y es como ochenta bombas de Hiroshima.",
+  "pausa": 0.05
+ },
+ {
+  "id": "isla",
+  "txt": "¿Y qué hizo la primera? Estalló en esta isla del Pacífico, en mil novecientos cincuenta y dos. La isla desapareció, ¡y dejó un agujero de casi dos kilómetros!",
+  "pausa": 0.05
+ },
+ {
+  "id": "error",
+  "txt": "Dos años después, calcularon mal otra. Esperaban seis megatones, ¡y salieron quince! La ceniza radiactiva cayó sobre un barco de pescadores japoneses, a más de cien kilómetros.",
+  "pausa": 0.05
+ },
+ {
+  "id": "radiacion",
+  "txt": "¿Y qué te hace esa ceniza? La radiación atraviesa la piel, y rompe tu ADN por dentro. A los pescadores les salieron quemaduras, les sangraban las encías, y uno murió meses después.",
+  "pausa": 0.05
+ },
+ {
+  "id": "cocos",
+  "txt": "El veneno se quedó en la tierra. Dejaron volver a los vecinos, y hubo que sacarlos otra vez: ¡la radiación estaba en los cocos! Setenta años después, allí sigue sin vivir casi nadie.",
+  "pausa": 0.05
+ },
+ {
+  "id": "ny",
+  "txt": "¿Y si cayera hoy en Nueva York? Cogemos una bomba actual, la B ochenta y tres. Si estalla en el suelo, el viento arrastra la ceniza casi doscientos kilómetros. ¡Taparía Long Island entera! Habría que vaciar unos cuatro mil kilómetros cuadrados, más de un año. Y unos cuatrocientos, como siete veces Manhattan, seguirían inhabitables ¡durante décadas!",
+  "pausa": 0.05
+ },
+ {
+  "id": "espana",
+  "txt": "¿Y lo de España? En mil novecientos sesenta y seis, dos aviones de Estados Unidos chocaron sobre Palomares, en Almería. Cayeron cuatro bombas de hidrógeno. Pero no hubo explosión nuclear. ¿Por qué? Porque todo el explosivo de la cerilla tiene que estallar a la vez. Si estalla solo un lado, no funciona. Tres cayeron en tierra, y otra en el mar. ¡Tardaron ochenta días en sacarla! ¿Tú lo sabías?",
+  "pausa": 1.2
+ }
+]

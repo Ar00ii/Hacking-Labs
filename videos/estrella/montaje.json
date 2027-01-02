@@ -1,0 +1,122 @@
+{
+ "fuente": "NASA y Gobierno de EE. UU. (dominio público)",
+ "alto": 1006,
+ "clips": [
+  {
+   "escena": "gancho",
+   "texto": "¿Y si",
+   "antes": 0.15,
+   "dur": 1.22,
+   "arch": "y5.mp4",
+   "ss": 77.2,
+   "x": 0.42,
+   "credito": "el Sol, NASA/SDO",
+   "pre": "eq=gamma=1.1:saturation=1.1,",
+   "modo": "lleno"
+  },
+  {
+   "escena": "gancho",
+   "texto": "usar toda",
+   "antes": 0.05,
+   "dur": 1.4,
+   "arch": "arch.mp4",
+   "ss": 10,
+   "x": 0.52,
+   "credito": "el Sol, NASA/SDO",
+   "pre": "hue=h=-10:s=1.25,eq=gamma=1.18:contrast=1.08,",
+   "modo": "lleno"
+  },
+  {
+   "escena": "energia",
+   "texto": "En un",
+   "antes": 0.07,
+   "dur": 3.18,
+   "arch": "y5.mp4",
+   "ss": 100,
+   "x": 0.5,
+   "modo": "lleno",
+   "credito": "erupción solar, NASA/SDO"
+  },
+  {
+   "escena": "derrite",
+   "texto": "Y prot",
+   "antes": 0.05,
+   "dur": 2.24,
+   "arch": "nave.mp4",
+   "ss": 30,
+   "x": 0.2,
+   "modo": "lleno",
+   "credito": "*nave Parker, NASA"
+  },
+  {
+   "escena": "derrite",
+   "texto": "el escudo",
+   "antes": 0.05,
+   "dur": 1.92,
+   "arch": "parker.mp4",
+   "ss": 94,
+   "x": 0.5,
+   "modo": "lleno",
+   "credito": "montaje de la nave Parker, NASA"
+  },
+  {
+   "escena": "derrite",
+   "texto": "aguanta",
+   "antes": 0.05,
+   "dur": 2.56,
+   "arch": "soplete.mp4",
+   "ss": 71.1,
+   "x": 0.38,
+   "modo": "lleno",
+   "credito": "prueba del escudo con soplete, NASA"
+  },
+  {
+   "escena": "derrite",
+   "texto": "¡y por",
+   "antes": 0.05,
+   "dur": 2.22,
+   "arch": "soplete.mp4",
+   "ss": 73.7,
+   "x": 0.38,
+   "modo": "lleno",
+   "credito": "la mano, justo detrás. NASA"
+  },
+  {
+   "escena": "viaje",
+   "texto": "y nadie",
+   "antes": 0.05,
+   "dur": 1.42,
+   "arch": "iss.mp4",
+   "ss": 1057,
+   "x": 0.75,
+   "modo": "lleno",
+   "credito": "la Tierra desde la estación espacial",
+   "pre": "crop=iw:ih*.9:0:ih*.05,"
+  },
+  {
+   "escena": "impacto",
+   "texto": "¡ya te",
+   "antes": -1.15,
+   "dur": 0.96,
+   "arch": "efectos.mp4",
+   "ss": 192.8,
+   "x": 0.36,
+   "modo": "lleno",
+   "credito": "prueba nuclear en Nevada",
+   "recorte": "610:450:15:15",
+   "pre": "crop=610:450:15:15,"
+  },
+  {
+   "escena": "cierre",
+   "texto": "tendr",
+   "antes": 0.05,
+   "dur": 2.48,
+   "arch": "iss.mp4",
+   "ss": 1792,
+   "x": 1.0,
+   "modo": "lleno",
+   "credito": "paneles solares de la estación espacial, NASA",
+   "pre": "crop=iw:ih*.9:0:ih*.05,"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "e1",
+  "txt": "Un aparato de unos quinientos dólares puede dejar parado un tanque de millones. Es un dron FPV. Vamos a ver cómo funciona.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e2",
+  "txt": "Nació como un juguete de carreras. Cuatro hélices, una batería y una cámara. Para girar, unas hélices van más rápido que otras, y el dron se inclina.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e3",
+  "txt": "El piloto lleva unas gafas y ve lo mismo que el dron, en directo. Por eso puede meterse por una ventana, o seguir a un coche.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e4",
+  "txt": "¿Y cómo daña un tanque con tan poca carga? Usa un cono de cobre. La explosión lo aplasta y lo convierte en un chorro de metal, finísimo y rapidísimo. No funde el acero: lo aparta.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e5",
+  "txt": "Por eso no va de frente, donde el blindaje es grueso. Busca el techo, el motor, o la parte de atrás.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e6",
+  "txt": "Su punto débil es la señal. El enemigo llena el aire de ruido de radio, y el piloto se queda a ciegas.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e7",
+  "txt": "¿La solución? ¡Un cable! Algunos van soltando un hilo de fibra óptica, fino como un pelo, durante kilómetros. Por ahí viaja la imagen, y no hay forma de taparla.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e8",
+  "txt": "Pero ese hilo pesa, se engancha en los árboles, y el dron vuela más lento.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e9",
+  "txt": "Los tanques responden con jaulas de metal: hacen que la carga explote antes de tiempo, lejos del blindaje. Un Abrams aguantó veinte golpes así.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e10",
+  "txt": "Ucrania quiere fabricar millones de drones al año. Con lo que vale un tanque Abrams nuevo, se compran, ¡cuarenta y ocho mil!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e11",
+  "txt": "¿Quién gana dentro de diez años, el dron o el tanque? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "fuente": "archive.org: 1946-underwater-nuclear-test-1080p (prueba Baker, Bikini, 1946), 0707AtomBombEffects (Ejercito de EE. UU.)",
+ "alto": 1006,
+ "clips": [
+  {
+   "escena": "gancho",
+   "texto": "Mira",
+   "dur": 1.68,
+   "arch": "baker.mp4",
+   "ss": 5.95,
+   "x": 0,
+   "credito": "prueba nuclear bajo el agua, 1946",
+   "recorte": "1420:1060:250:10"
+  },
+  {
+   "escena": "burbuja",
+   "texto": "En el aire",
+   "dur": 2.93,
+   "arch": "efectos.mp4",
+   "ss": 192.8,
+   "x": 0.36,
+   "credito": "prueba nuclear en Nevada",
+   "recorte": "610:450:15:15",
+   "alto": 720
+  }
+ ]
+}

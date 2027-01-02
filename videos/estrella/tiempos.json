@@ -1,0 +1,579 @@
+{
+ "total": 109.362,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.27,
+     "¿Y si pudiéramos"
+    ],
+    [
+     1.27,
+     2.31,
+     "usar toda la energía"
+    ],
+    [
+     2.31,
+     3.59,
+     "del Sol como arma?"
+    ],
+    [
+     3.59,
+     4.63,
+     "¡Un solo disparo"
+    ],
+    [
+     4.63,
+     5.91,
+     "borraría un planeta"
+    ],
+    [
+     5.91,
+     6.23,
+     "entero!"
+    ],
+    [
+     6.23,
+     7.27,
+     "Te explico cómo"
+    ],
+    [
+     7.27,
+     7.83,
+     "se haría..."
+    ],
+    [
+     7.83,
+     9.03,
+     "y por qué no se"
+    ],
+    [
+     9.03,
+     9.688,
+     "derrite."
+    ]
+   ],
+   "b": 9.65
+  },
+  {
+   "id": "energia",
+   "a": 9.65,
+   "caps": [
+    [
+     9.72,
+     10.68,
+     "En un segundo,"
+    ],
+    [
+     10.68,
+     11.88,
+     "el Sol suelta más"
+    ],
+    [
+     11.88,
+     12.84,
+     "energía de la que"
+    ],
+    [
+     12.84,
+     14.12,
+     "gastaríamos en medio"
+    ],
+    [
+     14.12,
+     15.16,
+     "millón de años."
+    ],
+    [
+     15.16,
+     16.2,
+     "Para atraparla,"
+    ],
+    [
+     16.2,
+     17.72,
+     "lo rodeas de espejos,"
+    ],
+    [
+     17.72,
+     18.76,
+     "hechos con el metal"
+    ],
+    [
+     18.76,
+     19.82,
+     "de Mercurio."
+    ]
+   ],
+   "b": 19.75
+  },
+  {
+   "id": "derrite",
+   "a": 19.75,
+   "caps": [
+    [
+     19.82,
+     20.784,
+     "¿Y no se derriten?"
+    ],
+    [
+     20.86,
+     21.1,
+     "No:"
+    ],
+    [
+     21.1,
+     22.62,
+     "un espejo devuelve"
+    ],
+    [
+     22.62,
+     23.74,
+     "casi toda la luz."
+    ],
+    [
+     23.74,
+     24.86,
+     "Ahí se quedaría"
+    ],
+    [
+     24.86,
+     26.22,
+     "a unos ochenta grados."
+    ],
+    [
+     26.22,
+     27.26,
+     "Y protegerse del"
+    ],
+    [
+     27.26,
+     28.46,
+     "Sol ya sabemos:"
+    ],
+    [
+     28.46,
+     29.42,
+     "el escudo de esta"
+    ],
+    [
+     29.42,
+     30.38,
+     "nave de la NASA"
+    ],
+    [
+     30.38,
+     31.9,
+     "aguanta mil cuatrocientos"
+    ],
+    [
+     31.9,
+     32.94,
+     "grados por delante,"
+    ],
+    [
+     32.94,
+     34.3,
+     "¡y por detrás hace"
+    ],
+    [
+     34.3,
+     35.2,
+     "treinta!"
+    ]
+   ],
+   "b": 35.13
+  },
+  {
+   "id": "caen",
+   "a": 35.13,
+   "caps": [
+    [
+     35.2,
+     36.08,
+     "¿Y no se caen?"
+    ],
+    [
+     36.08,
+     36.72,
+     "Tampoco."
+    ],
+    [
+     36.72,
+     38.0,
+     "Son piezas sueltas"
+    ],
+    [
+     38.0,
+     39.04,
+     "que giran alrededor"
+    ],
+    [
+     39.04,
+     39.595,
+     "del Sol,"
+    ],
+    [
+     39.6,
+     40.711,
+     "como los planetas."
+    ]
+   ],
+   "b": 40.75
+  },
+  {
+   "id": "problema",
+   "a": 40.75,
+   "caps": [
+    [
+     40.82,
+     41.38,
+     "Ahora,"
+    ],
+    [
+     41.38,
+     42.26,
+     "a disparar."
+    ],
+    [
+     42.26,
+     43.3,
+     "Pero si lanzas la"
+    ],
+    [
+     43.3,
+     44.34,
+     "luz tal cual,"
+    ],
+    [
+     44.34,
+     45.38,
+     "tardas una semana"
+    ],
+    [
+     45.38,
+     46.591,
+     "en reventar la Tierra."
+    ],
+    [
+     46.66,
+     48.02,
+     "El truco es guardar"
+    ],
+    [
+     48.02,
+     49.22,
+     "esa semana entera..."
+    ],
+    [
+     49.22,
+     50.754,
+     "¡y soltarla de golpe!"
+    ]
+   ],
+   "b": 50.85
+  },
+  {
+   "id": "guardar",
+   "a": 50.85,
+   "caps": [
+    [
+     50.92,
+     52.04,
+     "¿Y dónde guardas"
+    ],
+    [
+     52.04,
+     52.828,
+     "tanta energía?"
+    ],
+    [
+     52.84,
+     53.96,
+     "En antimateria."
+    ],
+    [
+     53.96,
+     55.48,
+     "Con muchísima energía,"
+    ],
+    [
+     55.48,
+     56.52,
+     "se puede fabricar."
+    ],
+    [
+     56.52,
+     57.88,
+     "Pero si toca algo,"
+    ],
+    [
+     57.88,
+     58.765,
+     "¡explota!"
+    ]
+   ],
+   "b": 58.91
+  },
+  {
+   "id": "canon",
+   "a": 58.91,
+   "caps": [
+    [
+     58.98,
+     60.02,
+     "Por eso el cañón"
+    ],
+    [
+     60.02,
+     60.82,
+     "es un anillo de"
+    ],
+    [
+     60.82,
+     62.02,
+     "imanes gigantes."
+    ],
+    [
+     62.02,
+     63.38,
+     "La sujetan flotando,"
+    ],
+    [
+     63.38,
+     64.26,
+     "sin que toque las"
+    ],
+    [
+     64.26,
+     64.82,
+     "paredes."
+    ],
+    [
+     64.82,
+     66.02,
+     "En el CERN ya lo"
+    ],
+    [
+     66.02,
+     66.42,
+     "hacen,"
+    ],
+    [
+     66.42,
+     67.54,
+     "y les ha aguantado"
+    ],
+    [
+     67.54,
+     68.42,
+     "más de un año."
+    ],
+    [
+     68.42,
+     69.7,
+     "Aunque con una cantidad"
+    ],
+    [
+     69.7,
+     70.427,
+     "diminuta."
+    ]
+   ],
+   "b": 70.37
+  },
+  {
+   "id": "carga",
+   "a": 70.37,
+   "caps": [
+    [
+     70.44,
+     71.72,
+     "Y a cargar."
+    ],
+    [
+     71.72,
+     72.52,
+     "Un día..."
+    ],
+    [
+     72.52,
+     73.4,
+     "Tres días..."
+    ],
+    [
+     73.4,
+     74.36,
+     "¡Siete días!"
+    ],
+    [
+     74.36,
+     75.56,
+     "Ya tienes una bola"
+    ],
+    [
+     75.56,
+     76.68,
+     "de antimateria del"
+    ],
+    [
+     76.68,
+     78.4,
+     "tamaño de una ciudad."
+    ]
+   ],
+   "b": 78.33
+  },
+  {
+   "id": "fuego",
+   "a": 78.33,
+   "caps": [
+    [
+     78.4,
+     79.105,
+     "¡Fuego!"
+    ]
+   ],
+   "b": 80.47
+  },
+  {
+   "id": "viaje",
+   "a": 80.47,
+   "caps": [
+    [
+     80.54,
+     81.9,
+     "La antimateria choca"
+    ],
+    [
+     81.9,
+     83.1,
+     "con materia normal,"
+    ],
+    [
+     83.1,
+     84.22,
+     "y todo se convierte"
+    ],
+    [
+     84.22,
+     84.7,
+     "en luz."
+    ],
+    [
+     84.7,
+     86.06,
+     "El rayo tarda ocho"
+    ],
+    [
+     86.06,
+     87.172,
+     "minutos en llegar,"
+    ],
+    [
+     87.18,
+     88.587,
+     "y nadie lo ve venir."
+    ]
+   ],
+   "b": 88.57
+  },
+  {
+   "id": "impacto",
+   "a": 88.57,
+   "caps": [
+    [
+     88.64,
+     89.6,
+     "Cuando lo ves..."
+    ],
+    [
+     89.6,
+     90.672,
+     "¡ya te ha dado!"
+    ]
+   ],
+   "b": 94.25
+  },
+  {
+   "id": "cierre",
+   "a": 94.25,
+   "caps": [
+    [
+     94.32,
+     95.52,
+     "¿Y por qué no existe?"
+    ],
+    [
+     95.52,
+     96.32,
+     "Porque si se te"
+    ],
+    [
+     96.32,
+     97.52,
+     "escapa un uno por"
+    ],
+    [
+     97.52,
+     97.92,
+     "ciento,"
+    ],
+    [
+     97.92,
+     99.28,
+     "se evapora el cañón"
+    ],
+    [
+     99.28,
+     99.68,
+     "entero."
+    ],
+    [
+     99.68,
+     100.8,
+     "Pero con esos mismos"
+    ],
+    [
+     100.8,
+     101.36,
+     "espejos,"
+    ],
+    [
+     101.36,
+     102.56,
+     "tendríamos energía"
+    ],
+    [
+     102.56,
+     103.84,
+     "de sobra para todos."
+    ],
+    [
+     103.84,
+     104.88,
+     "Así que dime:"
+    ],
+    [
+     104.92,
+     105.52,
+     "¿arma..."
+    ],
+    [
+     105.52,
+     106.88,
+     "o energía para toda"
+    ],
+    [
+     106.88,
+     107.669,
+     "la humanidad?"
+    ]
+   ],
+   "b": 109.362
+  }
+ ]
+}

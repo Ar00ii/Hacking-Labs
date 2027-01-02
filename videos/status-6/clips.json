@@ -1,0 +1,44 @@
+[
+ {
+  "dir": "0",
+  "t0": 43.13,
+  "t1": 44.38,
+  "credito": "submarino nuclear de EE. UU., 2021",
+  "n": 39
+ },
+ {
+  "dir": "1",
+  "t0": 44.303,
+  "t1": 45.603,
+  "credito": "interior del USS Hartford, 2018",
+  "n": 43
+ },
+ {
+  "dir": "2",
+  "t0": 107.35,
+  "t1": 110.75,
+  "credito": "explosión nuclear submarina real, 1946",
+  "n": 105
+ },
+ {
+  "dir": "3",
+  "t0": 82.99,
+  "t1": 84.99,
+  "credito": "USS Pasadena, Ártico, 2022",
+  "n": 61
+ },
+ {
+  "dir": "4",
+  "t0": 5.43,
+  "t1": 6.78,
+  "credito": "PELÍCULA · «Cuando los mundos chocan», 1951",
+  "n": 45
+ },
+ {
+  "dir": "5",
+  "t0": 117.25,
+  "t1": 119.45,
+  "credito": "PELÍCULA · «Cuando los mundos chocan», 1951",
+  "n": 70
+ }
+]

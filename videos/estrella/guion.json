@@ -1,0 +1,62 @@
+[
+ {
+  "id": "gancho",
+  "txt": "¿Y si pudiéramos usar toda la energía del Sol como arma? ¡Un solo disparo borraría un planeta entero! Te explico cómo se haría... y por qué no se derrite.",
+  "pausa": 0.05
+ },
+ {
+  "id": "energia",
+  "txt": "En un segundo, el Sol suelta más energía de la que gastaríamos en medio millón de años. Para atraparla, lo rodeas de espejos, hechos con el metal de Mercurio.",
+  "pausa": 0.1
+ },
+ {
+  "id": "derrite",
+  "txt": "¿Y no se derriten? No: un espejo devuelve casi toda la luz. Ahí se quedaría a unos ochenta grados. Y protegerse del Sol ya sabemos: el escudo de esta nave de la NASA aguanta mil cuatrocientos grados por delante, ¡y por detrás hace treinta!",
+  "pausa": 0.1
+ },
+ {
+  "id": "caen",
+  "txt": "¿Y no se caen? Tampoco. Son piezas sueltas que giran alrededor del Sol, como los planetas.",
+  "pausa": 0.1
+ },
+ {
+  "id": "problema",
+  "txt": "Ahora, a disparar. Pero si lanzas la luz tal cual, tardas una semana en reventar la Tierra. El truco es guardar esa semana entera... ¡y soltarla de golpe!",
+  "pausa": 0.1
+ },
+ {
+  "id": "guardar",
+  "txt": "¿Y dónde guardas tanta energía? En antimateria. Con muchísima energía, se puede fabricar. Pero si toca algo, ¡explota!",
+  "pausa": 0.3
+ },
+ {
+  "id": "canon",
+  "txt": "Por eso el cañón es un anillo de imanes gigantes. La sujetan flotando, sin que toque las paredes. En el CERN ya lo hacen, y les ha aguantado más de un año. Aunque con una cantidad diminuta.",
+  "pausa": 0.1
+ },
+ {
+  "id": "carga",
+  "txt": "Y a cargar. Un día... Tres días... ¡Siete días! Ya tienes una bola de antimateria del tamaño de una ciudad.",
+  "pausa": 0.2
+ },
+ {
+  "id": "fuego",
+  "txt": "¡Fuego!",
+  "pausa": 1.5
+ },
+ {
+  "id": "viaje",
+  "txt": "La antimateria choca con materia normal, y todo se convierte en luz. El rayo tarda ocho minutos en llegar, y nadie lo ve venir.",
+  "pausa": 0.1
+ },
+ {
+  "id": "impacto",
+  "txt": "Cuando lo ves... ¡ya te ha dado!",
+  "pausa": 3.6
+ },
+ {
+  "id": "cierre",
+  "txt": "¿Y por qué no existe? Porque si se te escapa un uno por ciento, se evapora el cañón entero. Pero con esos mismos espejos, tendríamos energía de sobra para todos. Así que dime: ¿arma... o energía para toda la humanidad?",
+  "pausa": 0.4
+ }
+]

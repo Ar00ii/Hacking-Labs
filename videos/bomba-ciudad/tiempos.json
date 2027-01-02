@@ -1,0 +1,776 @@
+{
+ "total": 174.04,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.244,
+     "¿Cuántas bombas"
+    ],
+    [
+     1.244,
+     2.494,
+     "nucleares harían"
+    ],
+    [
+     2.494,
+     3.784,
+     "falta para acabar"
+    ],
+    [
+     3.784,
+     5.036,
+     "con la ciudad más"
+    ],
+    [
+     5.036,
+     6.548,
+     "grande del mundo?"
+    ],
+    [
+     6.548,
+     7.2,
+     "¿Diez?"
+    ],
+    [
+     7.2,
+     7.852,
+     "¿Cien?"
+    ],
+    [
+     7.852,
+     9.142,
+     "La respuesta real"
+    ],
+    [
+     9.142,
+     10.068,
+     "da miedo."
+    ],
+    [
+     10.068,
+     11.206,
+     "Vamos a verlo,"
+    ],
+    [
+     11.206,
+     13.096,
+     "segundo a segundo."
+    ]
+   ],
+   "b": 13.026
+  },
+  {
+   "id": "yakarta",
+   "a": 13.026,
+   "caps": [
+    [
+     13.096,
+     14.078,
+     "No es Tokio,"
+    ],
+    [
+     14.078,
+     15.356,
+     "ni Nueva York."
+    ],
+    [
+     15.356,
+     16.298,
+     "Es Yakarta,"
+    ],
+    [
+     16.298,
+     18.318,
+     "la capital de Indonesia."
+    ],
+    [
+     18.318,
+     19.764,
+     "Allí viven cuarenta"
+    ],
+    [
+     19.764,
+     21.016,
+     "y dos millones de"
+    ],
+    [
+     21.016,
+     21.98,
+     "personas."
+    ],
+    [
+     21.98,
+     23.232,
+     "¡Casi como en toda"
+    ],
+    [
+     23.232,
+     24.04,
+     "España!"
+    ],
+    [
+     24.04,
+     25.214,
+     "Y mide unos tres"
+    ],
+    [
+     25.214,
+     27.128,
+     "mil quinientos kilómetros"
+    ],
+    [
+     27.128,
+     28.47,
+     "cuadrados."
+    ]
+   ],
+   "b": 28.4
+  },
+  {
+   "id": "atomo",
+   "a": 28.4,
+   "caps": [
+    [
+     28.47,
+     29.216,
+     "Primero,"
+    ],
+    [
+     29.216,
+     30.624,
+     "¿de dónde sale tanta"
+    ],
+    [
+     30.624,
+     31.432,
+     "fuerza?"
+    ],
+    [
+     31.432,
+     32.644,
+     "Una bomba normal"
+    ],
+    [
+     32.644,
+     34.468,
+     "solo rompe moléculas."
+    ],
+    [
+     34.468,
+     35.758,
+     "Una nuclear parte"
+    ],
+    [
+     35.758,
+     37.01,
+     "el corazón de los"
+    ],
+    [
+     37.01,
+     37.818,
+     "átomos."
+    ],
+    [
+     37.818,
+     39.07,
+     "Un átomo se rompe"
+    ],
+    [
+     39.07,
+     40.544,
+     "y golpea a otros."
+    ],
+    [
+     40.544,
+     41.956,
+     "Esos rompen a más,"
+    ],
+    [
+     41.956,
+     42.766,
+     "y a más."
+    ],
+    [
+     42.766,
+     44.486,
+     "¡Todo en una millonésima"
+    ],
+    [
+     44.486,
+     45.868,
+     "de segundo!"
+    ]
+   ],
+   "b": 45.798
+  },
+  {
+   "id": "kilo",
+   "a": 45.798,
+   "caps": [
+    [
+     45.868,
+     47.628,
+     "En la bomba de Hiroshima"
+    ],
+    [
+     47.628,
+     48.762,
+     "había sesenta y"
+    ],
+    [
+     48.762,
+     49.896,
+     "cuatro kilos de"
+    ],
+    [
+     49.896,
+     50.704,
+     "uranio."
+    ],
+    [
+     50.704,
+     51.956,
+     "¡Y se partió menos"
+    ],
+    [
+     51.956,
+     52.726,
+     "de uno!"
+    ],
+    [
+     52.726,
+     53.9,
+     "Con eso igualó a"
+    ],
+    [
+     53.9,
+     55.424,
+     "quince mil toneladas"
+    ],
+    [
+     55.424,
+     56.962,
+     "de explosivo."
+    ]
+   ],
+   "b": 56.892
+  },
+  {
+   "id": "camiones",
+   "a": 56.892,
+   "caps": [
+    [
+     56.962,
+     58.136,
+     "Una bomba de hoy"
+    ],
+    [
+     58.136,
+     59.622,
+     "puede ser casi siete"
+    ],
+    [
+     59.622,
+     61.134,
+     "veces más fuerte."
+    ],
+    [
+     61.134,
+     62.736,
+     "Para igualarla harían"
+    ],
+    [
+     62.736,
+     63.948,
+     "falta cuatro mil"
+    ],
+    [
+     63.948,
+     64.772,
+     "camiones,"
+    ],
+    [
+     64.772,
+     66.818,
+     "llenos de explosivo."
+    ]
+   ],
+   "b": 66.748
+  },
+  {
+   "id": "luz",
+   "a": 66.748,
+   "caps": [
+    [
+     66.818,
+     68.006,
+     "Segundo cero:"
+    ],
+    [
+     68.006,
+     68.776,
+     "la luz."
+    ],
+    [
+     68.776,
+     69.95,
+     "Nace una bola de"
+    ],
+    [
+     69.95,
+     70.54,
+     "fuego,"
+    ],
+    [
+     70.54,
+     71.752,
+     "más caliente que"
+    ],
+    [
+     71.752,
+     73.042,
+     "la superficie del"
+    ],
+    [
+     73.042,
+     73.616,
+     "sol."
+    ],
+    [
+     73.616,
+     74.712,
+     "Su luz llega al"
+    ],
+    [
+     74.712,
+     75.536,
+     "instante,"
+    ],
+    [
+     75.536,
+     76.632,
+     "y quema la piel"
+    ],
+    [
+     76.632,
+     79.03,
+     "a unos cuatro kilómetros."
+    ]
+   ],
+   "b": 78.96
+  },
+  {
+   "id": "golpe",
+   "a": 78.96,
+   "caps": [
+    [
+     79.03,
+     80.242,
+     "Después llega el"
+    ],
+    [
+     80.242,
+     80.972,
+     "golpe."
+    ],
+    [
+     80.972,
+     82.536,
+     "El aire sale empujado"
+    ],
+    [
+     82.536,
+     83.752,
+     "como una pared,"
+    ],
+    [
+     83.752,
+     85.538,
+     "y tira los edificios."
+    ],
+    [
+     85.538,
+     86.688,
+     "Esto es real:"
+    ],
+    [
+     86.688,
+     87.94,
+     "una prueba de mil"
+    ],
+    [
+     87.94,
+     89.58,
+     "novecientos cincuenta"
+    ],
+    [
+     89.58,
+     90.35,
+     "y tres."
+    ],
+    [
+     90.35,
+     91.524,
+     "Pero el golpe va"
+    ],
+    [
+     91.524,
+     92.698,
+     "más lento que la"
+    ],
+    [
+     92.698,
+     93.272,
+     "luz."
+    ],
+    [
+     93.272,
+     94.8,
+     "A cinco kilómetros,"
+    ],
+    [
+     94.8,
+     96.052,
+     "tarda más de diez"
+    ],
+    [
+     96.052,
+     97.316,
+     "segundos."
+    ]
+   ],
+   "b": 97.246
+  },
+  {
+   "id": "hongo",
+   "a": 97.246,
+   "caps": [
+    [
+     97.316,
+     98.802,
+     "Ahora el aire vuelve"
+    ],
+    [
+     98.802,
+     100.04,
+     "hacia dentro."
+    ],
+    [
+     100.04,
+     101.252,
+     "La bola caliente"
+    ],
+    [
+     101.252,
+     102.742,
+     "sube como un globo,"
+    ],
+    [
+     102.742,
+     104.254,
+     "y arrastra polvo."
+    ],
+    [
+     104.254,
+     105.806,
+     "Así nace el hongo."
+    ],
+    [
+     105.806,
+     106.862,
+     "¡Llega más alto"
+    ],
+    [
+     106.862,
+     107.996,
+     "que los aviones"
+    ],
+    [
+     107.996,
+     109.534,
+     "de pasajeros!"
+    ]
+   ],
+   "b": 109.464
+  },
+  {
+   "id": "polvo",
+   "a": 109.464,
+   "caps": [
+    [
+     109.534,
+     110.746,
+     "Si explota cerca"
+    ],
+    [
+     110.746,
+     111.61,
+     "del suelo,"
+    ],
+    [
+     111.61,
+     113.018,
+     "ese polvo se vuelve"
+    ],
+    [
+     113.018,
+     113.998,
+     "radiactivo,"
+    ],
+    [
+     113.998,
+     115.668,
+     "y cae con el viento."
+    ],
+    [
+     115.668,
+     117.036,
+     "Pero pierde fuerza"
+    ],
+    [
+     117.036,
+     117.794,
+     "rápido:"
+    ],
+    [
+     117.794,
+     119.01,
+     "en siete horas,"
+    ],
+    [
+     119.01,
+     120.222,
+     "queda una décima"
+    ],
+    [
+     120.222,
+     120.952,
+     "parte."
+    ],
+    [
+     120.952,
+     122.126,
+     "Por eso lo mejor"
+    ],
+    [
+     122.126,
+     123.654,
+     "es quedarse dentro,"
+    ],
+    [
+     123.654,
+     124.828,
+     "en el centro del"
+    ],
+    [
+     124.828,
+     126.092,
+     "edificio."
+    ]
+   ],
+   "b": 126.022
+  },
+  {
+   "id": "cuenta",
+   "a": 126.022,
+   "caps": [
+    [
+     126.092,
+     127.644,
+     "Vamos a la cuenta."
+    ],
+    [
+     127.644,
+     129.286,
+     "Una sola bomba tiraría"
+    ],
+    [
+     129.286,
+     130.772,
+     "casi todas las casas"
+    ],
+    [
+     130.772,
+     132.374,
+     "en treinta kilómetros"
+    ],
+    [
+     132.374,
+     133.416,
+     "cuadrados."
+    ],
+    [
+     133.416,
+     134.668,
+     "Son más de cuatro"
+    ],
+    [
+     134.668,
+     136.454,
+     "mil campos de fútbol."
+    ],
+    [
+     136.454,
+     137.744,
+     "Pero Yakarta mide"
+    ],
+    [
+     137.744,
+     139.49,
+     "tres mil quinientos."
+    ],
+    [
+     139.49,
+     140.366,
+     "Es decir:"
+    ],
+    [
+     140.366,
+     141.656,
+     "harían falta casi"
+    ],
+    [
+     141.656,
+     143.78,
+     "ciento veinte bombas."
+    ]
+   ],
+   "b": 143.71
+  },
+  {
+   "id": "una",
+   "a": 143.71,
+   "caps": [
+    [
+     143.78,
+     144.214,
+     "Eso,"
+    ],
+    [
+     144.214,
+     145.504,
+     "para borrarla del"
+    ],
+    [
+     145.504,
+     146.156,
+     "mapa."
+    ],
+    [
+     146.156,
+     147.59,
+     "Pero hay trampa."
+    ],
+    [
+     147.59,
+     148.688,
+     "En Hiroshima,"
+    ],
+    [
+     148.688,
+     150.018,
+     "nueve de cada diez"
+    ],
+    [
+     150.018,
+     151.268,
+     "médicos murieron"
+    ],
+    [
+     151.268,
+     152.936,
+     "o quedaron heridos."
+    ],
+    [
+     152.936,
+     154.19,
+     "Sin hospitales,"
+    ],
+    [
+     154.19,
+     155.642,
+     "sin luz y sin agua,"
+    ],
+    [
+     155.642,
+     157.272,
+     "una ciudad se para."
+    ],
+    [
+     157.272,
+     158.176,
+     "Y para eso,"
+    ],
+    [
+     158.176,
+     159.766,
+     "podría bastar con..."
+    ],
+    [
+     159.766,
+     160.64,
+     "¡una!"
+    ]
+   ],
+   "b": 160.57
+  },
+  {
+   "id": "mundo",
+   "a": 160.57,
+   "caps": [
+    [
+     160.64,
+     162.088,
+     "Y en el mundo quedan"
+    ],
+    [
+     162.088,
+     163.484,
+     "más de doce mil."
+    ],
+    [
+     163.484,
+     164.814,
+     "Casi nueve de cada"
+    ],
+    [
+     164.814,
+     166.226,
+     "diez son de Rusia,"
+    ],
+    [
+     166.226,
+     168.234,
+     "o de Estados Unidos."
+    ]
+   ],
+   "b": 168.164
+  },
+  {
+   "id": "cierre",
+   "a": 168.164,
+   "caps": [
+    [
+     168.234,
+     169.796,
+     "¿Deberían desaparecer"
+    ],
+    [
+     169.796,
+     170.526,
+     "todas?"
+    ],
+    [
+     170.526,
+     172.54,
+     "Te leo en comentarios."
+    ]
+   ],
+   "b": 174.04
+  }
+ ]
+}

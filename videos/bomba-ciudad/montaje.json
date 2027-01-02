@@ -1,0 +1,46 @@
+{
+ "fuente": "archive.org: 0707AtomBombEffects (Ejercito de EE. UU.), 202270_Operation_Doorstep (prueba Annie, 1953), TaleofTw1946 (Departamento de Guerra de EE. UU., 1946)",
+ "alto": 720,
+ "clips": [
+  {
+   "escena": "gancho",
+   "texto": "La respuesta",
+   "dur": 2.1,
+   "arch": "efectos.mp4",
+   "ss": 192.8,
+   "x": 0.36,
+   "credito": "prueba nuclear en Nevada, EE. UU.",
+   "recorte": "610:450:15:15"
+  },
+  {
+   "escena": "golpe",
+   "texto": "Esto es real",
+   "dur": 4.7,
+   "arch": "door.mp4",
+   "ss": 421.2,
+   "x": 0.3,
+   "credito": "casa en la prueba Annie, 1953",
+   "recorte": "600:444:20:18"
+  },
+  {
+   "escena": "hongo",
+   "texto": "Así nace",
+   "dur": 3.4,
+   "arch": "efectos.mp4",
+   "ss": 196,
+   "x": 0.45,
+   "credito": "prueba nuclear en Nevada, EE. UU.",
+   "recorte": "610:450:15:15"
+  },
+  {
+   "escena": "una",
+   "texto": "En Hiroshima",
+   "dur": 1.6,
+   "arch": "hiro.mp4",
+   "ss": 107.6,
+   "x": 0.55,
+   "credito": "Hiroshima, película de 1946",
+   "recorte": "610:450:15:15"
+  }
+ ]
+}

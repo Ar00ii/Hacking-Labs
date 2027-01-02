@@ -1,0 +1,345 @@
+{
+ "total": 75.026,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.75,
+     "¡Trescientos catorce"
+    ],
+    [
+     1.75,
+     3.189,
+     "millones de dólares!"
+    ],
+    [
+     3.27,
+     4.47,
+     "Eso dijo la prensa"
+    ],
+    [
+     4.47,
+     5.74,
+     "que costaba la MOAB."
+    ],
+    [
+     5.91,
+     7.99,
+     "¡Y era falso!"
+    ]
+   ],
+   "b": 7.92
+  },
+  {
+   "id": "que",
+   "a": 7.92,
+   "caps": [
+    [
+     7.99,
+     8.87,
+     "MOAB:"
+    ],
+    [
+     8.87,
+     10.23,
+     "la madre de todas"
+    ],
+    [
+     10.23,
+     11.35,
+     "las bombas."
+    ],
+    [
+     11.35,
+     12.47,
+     "Nueve metros,"
+    ],
+    [
+     12.47,
+     14.428,
+     "¡y casi diez toneladas!"
+    ]
+   ],
+   "b": 15.1
+  },
+  {
+   "id": "avion",
+   "a": 15.1,
+   "caps": [
+    [
+     15.17,
+     16.687,
+     "No cabe en un caza:"
+    ],
+    [
+     16.69,
+     17.81,
+     "sale por la rampa"
+    ],
+    [
+     17.81,
+     19.084,
+     "de un avión de carga."
+    ],
+    [
+     19.09,
+     20.37,
+     "Un paracaídas la"
+    ],
+    [
+     20.37,
+     20.823,
+     "saca,"
+    ],
+    [
+     20.85,
+     22.603,
+     "y el GPS la guía."
+    ]
+   ],
+   "b": 23.48
+  },
+  {
+   "id": "suelo",
+   "a": 23.48,
+   "caps": [
+    [
+     23.55,
+     24.99,
+     "Estalla casi a ras"
+    ],
+    [
+     24.99,
+     25.582,
+     "de suelo,"
+    ],
+    [
+     25.71,
+     27.31,
+     "¡como once toneladas"
+    ],
+    [
+     27.31,
+     28.403,
+     "de TNT!"
+    ]
+   ],
+   "b": 30.66
+  },
+  {
+   "id": "bunker",
+   "a": 30.66,
+   "caps": [
+    [
+     30.73,
+     32.57,
+     "¿Destruye búnkeres?"
+    ],
+    [
+     32.57,
+     33.117,
+     "¡No!"
+    ],
+    [
+     33.13,
+     34.234,
+     "No perfora:"
+    ],
+    [
+     34.25,
+     35.61,
+     "su onda expansiva"
+    ],
+    [
+     35.61,
+     36.65,
+     "barre túneles y"
+    ],
+    [
+     36.65,
+     37.262,
+     "cuevas."
+    ]
+   ],
+   "b": 38.2
+  },
+  {
+   "id": "iran",
+   "a": 38.2,
+   "caps": [
+    [
+     38.27,
+     39.958,
+     "La de Irán era otra:"
+    ],
+    [
+     40.03,
+     41.467,
+     "la MOP."
+    ],
+    [
+     41.63,
+     43.31,
+     "¡Y esa sí atraviesa"
+    ],
+    [
+     43.31,
+     43.877,
+     "la roca!"
+    ]
+   ],
+   "b": 44.96
+  },
+  {
+   "id": "historia",
+   "a": 44.96,
+   "caps": [
+    [
+     45.03,
+     46.47,
+     "La MOAB nació para"
+    ],
+    [
+     46.47,
+     47.602,
+     "la guerra de Irak,"
+    ],
+    [
+     47.67,
+     48.95,
+     "¡y allí nunca se"
+    ],
+    [
+     48.95,
+     49.379,
+     "usó!"
+    ],
+    [
+     49.43,
+     50.79,
+     "Solo se ha lanzado"
+    ],
+    [
+     50.79,
+     51.507,
+     "una vez:"
+    ],
+    [
+     51.51,
+     52.63,
+     "Afganistán,"
+    ],
+    [
+     52.63,
+     53.67,
+     "abril de dos mil"
+    ],
+    [
+     53.67,
+     54.532,
+     "diecisiete."
+    ]
+   ],
+   "b": 55.24
+  },
+  {
+   "id": "cod",
+   "a": 55.24,
+   "caps": [
+    [
+     55.31,
+     56.39,
+     "¿Te suena de Call"
+    ],
+    [
+     56.39,
+     56.993,
+     "of Duty?"
+    ],
+    [
+     57.19,
+     58.63,
+     "En Modern Warfare"
+    ],
+    [
+     58.63,
+     59.03,
+     "tres,"
+    ],
+    [
+     59.03,
+     60.23,
+     "veinticinco bajas"
+    ],
+    [
+     60.23,
+     60.87,
+     "sin morir,"
+    ],
+    [
+     60.87,
+     62.31,
+     "¡y adiós al equipo"
+    ],
+    [
+     62.31,
+     62.676,
+     "rival!"
+    ]
+   ],
+   "b": 64.12
+  },
+  {
+   "id": "precio",
+   "a": 64.12,
+   "caps": [
+    [
+     64.19,
+     65.95,
+     "¿Y el precio real?"
+    ],
+    [
+     65.95,
+     66.99,
+     "¡Ciento setenta"
+    ],
+    [
+     66.99,
+     68.158,
+     "mil dólares!"
+    ]
+   ],
+   "b": 69.2
+  },
+  {
+   "id": "cierre",
+   "a": 69.2,
+   "caps": [
+    [
+     69.27,
+     70.23,
+     "¿Qué desmontamos"
+    ],
+    [
+     70.23,
+     70.729,
+     "ahora?"
+    ],
+    [
+     70.737,
+     72.63,
+     "¿La MOP o un caza"
+    ],
+    [
+     72.63,
+     73.384,
+     "invisible?"
+    ]
+   ],
+   "b": 75.026
+  }
+ ]
+}

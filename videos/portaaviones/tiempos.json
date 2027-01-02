@@ -1,0 +1,461 @@
+{
+ "total": 95.48,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.51,
+     "Este barco pasó"
+    ],
+    [
+     1.51,
+     2.95,
+     "trescientos veintiséis"
+    ],
+    [
+     2.95,
+     3.99,
+     "días sin volver"
+    ],
+    [
+     3.99,
+     4.545,
+     "a casa."
+    ],
+    [
+     4.63,
+     6.308,
+     "Es el Gerald Ford,"
+    ],
+    [
+     6.47,
+     7.67,
+     "¡el buque de guerra"
+    ],
+    [
+     7.67,
+     8.87,
+     "más grande jamás"
+    ],
+    [
+     8.87,
+     9.745,
+     "construido!"
+    ],
+    [
+     9.83,
+     10.87,
+     "Vamos a abrirlo"
+    ],
+    [
+     10.87,
+     12.277,
+     "para ver cómo funciona."
+    ]
+   ],
+   "b": 12.4
+  },
+  {
+   "id": "catapulta",
+   "a": 12.4,
+   "caps": [
+    [
+     12.47,
+     13.67,
+     "Encima lleva un"
+    ],
+    [
+     13.67,
+     15.105,
+     "aeropuerto entero."
+    ],
+    [
+     15.11,
+     16.31,
+     "Pero la pista es"
+    ],
+    [
+     16.31,
+     17.32,
+     "cortísima."
+    ],
+    [
+     17.35,
+     18.31,
+     "¿Cómo despega un"
+    ],
+    [
+     18.31,
+     19.04,
+     "avión ahí?"
+    ],
+    [
+     19.19,
+     20.266,
+     "Con imanes."
+    ],
+    [
+     20.31,
+     21.75,
+     "Una fila de imanes"
+    ],
+    [
+     21.75,
+     22.758,
+     "tira del avión,"
+    ],
+    [
+     22.79,
+     24.71,
+     "y en unos tres segundos,"
+    ],
+    [
+     24.71,
+     26.15,
+     "¡va a más de doscientos"
+    ],
+    [
+     26.15,
+     27.516,
+     "cincuenta por hora!"
+    ]
+   ],
+   "b": 27.68
+  },
+  {
+   "id": "reactor",
+   "a": 27.68,
+   "caps": [
+    [
+     27.75,
+     28.79,
+     "¿Y de dónde sale"
+    ],
+    [
+     28.79,
+     29.764,
+     "tanta energía?"
+    ],
+    [
+     29.91,
+     31.19,
+     "De dos reactores"
+    ],
+    [
+     31.19,
+     31.91,
+     "nucleares."
+    ],
+    [
+     31.91,
+     33.27,
+     "Parten átomos de"
+    ],
+    [
+     33.27,
+     33.822,
+     "uranio,"
+    ],
+    [
+     33.91,
+     34.993,
+     "eso da calor,"
+    ],
+    [
+     35.11,
+     36.39,
+     "y el calor hace"
+    ],
+    [
+     36.39,
+     36.797,
+     "vapor."
+    ],
+    [
+     36.87,
+     38.23,
+     "El vapor mueve las"
+    ],
+    [
+     38.23,
+     38.87,
+     "hélices,"
+    ],
+    [
+     38.87,
+     40.15,
+     "y también fabrica"
+    ],
+    [
+     40.15,
+     41.113,
+     "la electricidad."
+    ],
+    [
+     41.19,
+     42.55,
+     "Así navega más de"
+    ],
+    [
+     42.55,
+     43.67,
+     "veinte años sin"
+    ],
+    [
+     43.67,
+     44.388,
+     "repostar."
+    ]
+   ],
+   "b": 44.48
+  },
+  {
+   "id": "aterriza",
+   "a": 44.48,
+   "caps": [
+    [
+     44.55,
+     45.99,
+     "Lo más difícil es"
+    ],
+    [
+     45.99,
+     46.55,
+     "volver."
+    ],
+    [
+     46.55,
+     47.75,
+     "El avión lleva un"
+    ],
+    [
+     47.75,
+     48.761,
+     "gancho en la cola,"
+    ],
+    [
+     48.79,
+     50.07,
+     "y tiene que atrapar"
+    ],
+    [
+     50.07,
+     51.27,
+     "uno de estos tres"
+    ],
+    [
+     51.27,
+     51.91,
+     "cables."
+    ],
+    [
+     51.91,
+     53.27,
+     "Lo frena en unos"
+    ],
+    [
+     53.27,
+     54.15,
+     "cien metros."
+    ],
+    [
+     54.15,
+     55.975,
+     "Y ahora lo más loco:"
+    ],
+    [
+     55.99,
+     57.35,
+     "al tocar el barco,"
+    ],
+    [
+     57.35,
+     58.857,
+     "el piloto no frena,"
+    ],
+    [
+     58.87,
+     60.55,
+     "¡acelera a tope!"
+    ],
+    [
+     60.55,
+     61.67,
+     "Porque si el gancho"
+    ],
+    [
+     61.67,
+     62.252,
+     "falla,"
+    ],
+    [
+     62.31,
+     63.19,
+     "tiene que salir"
+    ],
+    [
+     63.19,
+     64.501,
+     "volando otra vez."
+    ]
+   ],
+   "b": 64.64
+  },
+  {
+   "id": "hangar",
+   "a": 64.64,
+   "caps": [
+    [
+     64.71,
+     66.528,
+     "Debajo está el garaje."
+    ],
+    [
+     66.63,
+     67.75,
+     "Unos ascensores"
+    ],
+    [
+     67.75,
+     68.87,
+     "gigantes suben los"
+    ],
+    [
+     68.87,
+     70.125,
+     "aviones a la pista,"
+    ],
+    [
+     70.23,
+     71.75,
+     "y otros once suben"
+    ],
+    [
+     71.75,
+     72.549,
+     "las bombas."
+    ]
+   ],
+   "b": 72.48
+  },
+  {
+   "id": "ciudad",
+   "a": 72.48,
+   "caps": [
+    [
+     72.55,
+     74.07,
+     "Y dentro vive una"
+    ],
+    [
+     74.07,
+     74.646,
+     "ciudad:"
+    ],
+    [
+     74.71,
+     76.07,
+     "unas cuatro mil"
+    ],
+    [
+     76.07,
+     77.429,
+     "quinientas personas."
+    ],
+    [
+     77.43,
+     78.87,
+     "Cada día fabrican"
+    ],
+    [
+     78.87,
+     79.83,
+     "más de un millón"
+    ],
+    [
+     79.83,
+     81.03,
+     "de litros de agua"
+    ],
+    [
+     81.03,
+     81.51,
+     "dulce,"
+    ],
+    [
+     81.51,
+     82.536,
+     "sacada del mar."
+    ]
+   ],
+   "b": 82.56
+  },
+  {
+   "id": "escolta",
+   "a": 82.56,
+   "caps": [
+    [
+     82.63,
+     84.07,
+     "Costó trece mil"
+    ],
+    [
+     84.07,
+     85.43,
+     "millones de dólares."
+    ],
+    [
+     85.43,
+     86.87,
+     "Por eso nunca va"
+    ],
+    [
+     86.87,
+     87.27,
+     "solo:"
+    ],
+    [
+     87.27,
+     88.55,
+     "lo rodean barcos"
+    ],
+    [
+     88.55,
+     89.43,
+     "con misiles que"
+    ],
+    [
+     89.43,
+     90.225,
+     "lo protegen."
+    ]
+   ],
+   "b": 90.2
+  },
+  {
+   "id": "cierre",
+   "a": 90.2,
+   "caps": [
+    [
+     90.27,
+     91.83,
+     "¿Aguantarías trescientos"
+    ],
+    [
+     91.83,
+     92.95,
+     "veintiséis días"
+    ],
+    [
+     92.95,
+     93.784,
+     "ahí dentro?"
+    ]
+   ],
+   "b": 95.48
+  }
+ ]
+}

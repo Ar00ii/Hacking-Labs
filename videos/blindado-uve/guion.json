@@ -1,0 +1,57 @@
+[
+ {
+  "id": "e1",
+  "txt": "Explota una mina justo debajo, ¡y los soldados salen andando! Este blindado se llama Cougar. Vamos a ver cómo lo consigue.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e2",
+  "txt": "Una mina no solo rompe: empuja. En milésimas de segundo, el gas caliente sube y golpea el suelo del vehículo como un martillo.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e3",
+  "txt": "Con un suelo plano, ese golpe entra entero. El vehículo salta por los aires, y el suelo se hunde contra las piernas.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e4",
+  "txt": "El truco del Cougar es la forma: ¡una uve! Igual que un barco corta el agua, el casco parte la explosión, y la manda a los lados.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e5",
+  "txt": "Además va muy alto. Cuanto más lejos está la explosión, más se reparte la fuerza, y menos llega.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e6",
+  "txt": "Las ruedas y los ejes están hechos para salir volando. Parece malo, pero se llevan parte de la energía. Y la cabina sigue entera.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e7",
+  "txt": "Por dentro, los asientos con mejor protección no tocan el suelo: cuelgan. Al subir de golpe, se estiran un poco, y así no se rompe la espalda.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e8",
+  "txt": "Los cristales tienen varias capas pegadas, de cristal y plástico. La bala rompe la primera, y las otras la frenan.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e9",
+  "txt": "¿Funciona? Cuando atacaban un Humvee blindado, el veintidós por ciento de la tropa acababa herida o muerta. En estos, ¡solo el seis!",
+  "pausa": 0.8
+ },
+ {
+  "id": "e10",
+  "txt": "¿El precio de todo esto? Pesa muchísimo. Al ser tan alto puede volcar, y hay puentes que no aguantan su peso.",
+  "pausa": 0.8
+ },
+ {
+  "id": "e11",
+  "txt": "¿Por qué no se hacen todos así? Te leo en comentarios.",
+  "pausa": 0.8
+ }
+]

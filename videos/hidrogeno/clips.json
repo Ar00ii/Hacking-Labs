@@ -1,0 +1,178 @@
+[
+ {
+  "dir": "0",
+  "t0": 0.0,
+  "t1": 1.38,
+  "credito": "primera bomba de hidrógeno, 1952",
+  "modo": "lleno",
+  "n": 72
+ },
+ {
+  "dir": "1",
+  "t0": 1.38,
+  "t1": 2.82,
+  "credito": "la isla, antes, 1952",
+  "modo": "lleno",
+  "n": 74
+ },
+ {
+  "dir": "2",
+  "t0": 4.5,
+  "t1": 6.66,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 80
+ },
+ {
+  "dir": "3",
+  "t0": 8.9,
+  "t1": 10.18,
+  "credito": "Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 68
+ },
+ {
+  "dir": "4",
+  "t0": 10.18,
+  "t1": 12.21,
+  "credito": "buscando la bomba. Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 91
+ },
+ {
+  "dir": "5",
+  "t0": 34.25,
+  "t1": 36.17,
+  "credito": "el Sol, NASA/SDO",
+  "modo": "lleno",
+  "n": 88
+ },
+ {
+  "dir": "6",
+  "t0": 78.21,
+  "t1": 79.33,
+  "credito": "el edificio de la bomba, 1952",
+  "modo": "lleno",
+  "n": 64
+ },
+ {
+  "dir": "7",
+  "t0": 81.09,
+  "t1": 82.61,
+  "credito": "el edificio de la bomba, 1952",
+  "modo": "lleno",
+  "n": 76
+ },
+ {
+  "dir": "8",
+  "t0": 87.14,
+  "t1": 88.66,
+  "credito": "sala de control, 1952",
+  "modo": "lleno",
+  "n": 76
+ },
+ {
+  "dir": "9",
+  "t0": 88.66,
+  "t1": 90.74,
+  "credito": "la isla, antes, 1952",
+  "modo": "lleno",
+  "n": 93
+ },
+ {
+  "dir": "10",
+  "t0": 90.74,
+  "t1": 92.9,
+  "credito": "primera bomba de hidrógeno, 1952",
+  "modo": "lleno",
+  "n": 78
+ },
+ {
+  "dir": "11",
+  "t0": 131.58,
+  "t1": 133.66,
+  "credito": "montaje original del gobierno de EE. UU.",
+  "modo": "lleno",
+  "n": 78
+ },
+ {
+  "dir": "12",
+  "t0": 97.35,
+  "t1": 98.39,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 50
+ },
+ {
+  "dir": "13",
+  "t0": 98.39,
+  "t1": 99.75,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 56
+ },
+ {
+  "dir": "14",
+  "t0": 99.75,
+  "t1": 102.87,
+  "credito": "prueba Castle Bravo, 1954",
+  "modo": "lleno",
+  "n": 101
+ },
+ {
+  "dir": "15",
+  "t0": 108.44,
+  "t1": 110.28,
+  "credito": "midiendo la radiación, 1954",
+  "modo": "lleno",
+  "n": 86
+ },
+ {
+  "dir": "16",
+  "t0": 122.25,
+  "t1": 123.93,
+  "credito": "islas Marshall, 1954",
+  "modo": "lleno",
+  "n": 81
+ },
+ {
+  "dir": "17",
+  "t0": 123.93,
+  "t1": 125.77,
+  "credito": "islas Marshall, 1954",
+  "modo": "lleno",
+  "n": 86
+ },
+ {
+  "dir": "18",
+  "t0": 155.31,
+  "t1": 156.51,
+  "credito": "avión repostando en vuelo, 1952",
+  "modo": "mar",
+  "n": 65
+ },
+ {
+  "dir": "19",
+  "t0": 171.63,
+  "t1": 172.91,
+  "credito": "Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 69
+ },
+ {
+  "dir": "20",
+  "t0": 172.91,
+  "t1": 175.31,
+  "credito": "minisubmarino. Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 102
+ },
+ {
+  "dir": "21",
+  "t0": 175.31,
+  "t1": 177.96,
+  "credito": "Palomares, 1966, Marina de EE. UU.",
+  "modo": "lleno",
+  "n": 110
+ }
+]

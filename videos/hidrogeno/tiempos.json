@@ -1,0 +1,938 @@
+{
+ "total": 177.956,
+ "scenes": [
+  {
+   "id": "gancho",
+   "a": 0,
+   "caps": [
+    [
+     0.15,
+     1.43,
+     "Esta bomba borró"
+    ],
+    [
+     1.43,
+     2.23,
+     "una isla entera"
+    ],
+    [
+     2.23,
+     2.87,
+     "del mapa."
+    ],
+    [
+     2.87,
+     4.55,
+     "Es la bomba de hidrógeno,"
+    ],
+    [
+     4.55,
+     5.59,
+     "¡la más potente"
+    ],
+    [
+     5.59,
+     6.71,
+     "jamás inventada!"
+    ],
+    [
+     6.71,
+     7.75,
+     "Vamos a abrirla"
+    ],
+    [
+     7.75,
+     8.95,
+     "para ver cómo funciona."
+    ],
+    [
+     8.95,
+     10.23,
+     "Y al final te cuento"
+    ],
+    [
+     10.23,
+     11.19,
+     "por qué cayeron"
+    ],
+    [
+     11.19,
+     12.164,
+     "cuatro en España."
+    ]
+   ],
+   "b": 12.21
+  },
+  {
+   "id": "dos",
+   "a": 12.21,
+   "caps": [
+    [
+     12.28,
+     13.48,
+     "Por fuera parece"
+    ],
+    [
+     13.48,
+     13.764,
+     "una."
+    ],
+    [
+     13.8,
+     15.32,
+     "Pero dentro esconde"
+    ],
+    [
+     15.32,
+     16.12,
+     "dos bombas:"
+    ],
+    [
+     16.12,
+     17.0,
+     "una pequeña,"
+    ],
+    [
+     17.0,
+     18.187,
+     "que hace de cerilla,"
+    ],
+    [
+     18.2,
+     19.48,
+     "y otra más grande,"
+    ],
+    [
+     19.48,
+     20.72,
+     "que es la que arrasa."
+    ]
+   ],
+   "b": 20.74
+  },
+  {
+   "id": "cerilla",
+   "a": 20.74,
+   "caps": [
+    [
+     20.81,
+     21.85,
+     "La cerilla ya es"
+    ],
+    [
+     21.85,
+     22.97,
+     "una bomba atómica,"
+    ],
+    [
+     22.97,
+     24.158,
+     "como la de Nagasaki."
+    ],
+    [
+     24.33,
+     25.93,
+     "Es una bola de plutonio,"
+    ],
+    [
+     25.93,
+     27.21,
+     "rodeada de explosivo."
+    ],
+    [
+     27.21,
+     28.25,
+     "El explosivo la"
+    ],
+    [
+     28.25,
+     29.37,
+     "aplasta de golpe,"
+    ],
+    [
+     29.37,
+     30.73,
+     "sus átomos se rompen,"
+    ],
+    [
+     30.73,
+     32.09,
+     "¡y sueltan muchísimo"
+    ],
+    [
+     32.09,
+     32.548,
+     "calor!"
+    ]
+   ],
+   "b": 32.55
+  },
+  {
+   "id": "sol",
+   "a": 32.55,
+   "caps": [
+    [
+     32.62,
+     33.82,
+     "¿Y para qué tanto"
+    ],
+    [
+     33.82,
+     34.298,
+     "calor?"
+    ],
+    [
+     34.3,
+     35.5,
+     "Para hacer lo mismo"
+    ],
+    [
+     35.5,
+     36.22,
+     "que el Sol:"
+    ],
+    [
+     36.22,
+     37.34,
+     "en vez de romper"
+    ],
+    [
+     37.34,
+     37.82,
+     "átomos,"
+    ],
+    [
+     37.82,
+     38.52,
+     "los junta."
+    ],
+    [
+     38.54,
+     39.42,
+     "Pero los átomos"
+    ],
+    [
+     39.42,
+     40.22,
+     "se repelen,"
+    ],
+    [
+     40.22,
+     41.246,
+     "como dos imanes."
+    ],
+    [
+     41.26,
+     42.46,
+     "Para unirlos hacen"
+    ],
+    [
+     42.46,
+     43.34,
+     "falta unos cien"
+    ],
+    [
+     43.34,
+     44.54,
+     "millones de grados."
+    ],
+    [
+     44.54,
+     45.74,
+     "¡Más que en el centro"
+    ],
+    [
+     45.74,
+     46.43,
+     "del Sol!"
+    ]
+   ],
+   "b": 46.36
+  },
+  {
+   "id": "truco",
+   "a": 46.36,
+   "caps": [
+    [
+     46.43,
+     47.55,
+     "Y aquí viene el"
+    ],
+    [
+     47.55,
+     47.977,
+     "truco."
+    ],
+    [
+     48.03,
+     49.07,
+     "La cerilla llena"
+    ],
+    [
+     49.07,
+     50.23,
+     "la carcasa de rayos"
+    ],
+    [
+     50.23,
+     50.83,
+     "equis,"
+    ],
+    [
+     50.83,
+     52.11,
+     "y esos rayos hacen"
+    ],
+    [
+     52.11,
+     53.15,
+     "que la segunda bomba"
+    ],
+    [
+     53.15,
+     54.43,
+     "se aplaste por todos"
+    ],
+    [
+     54.43,
+     54.83,
+     "lados."
+    ],
+    [
+     54.83,
+     55.95,
+     "Todo pasa en menos"
+    ],
+    [
+     55.95,
+     57.15,
+     "de una millonésima"
+    ],
+    [
+     57.15,
+     57.87,
+     "de segundo,"
+    ],
+    [
+     57.87,
+     58.67,
+     "¡antes de que la"
+    ],
+    [
+     58.67,
+     59.76,
+     "bomba se deshaga!"
+    ]
+   ],
+   "b": 59.69
+  },
+  {
+   "id": "quema",
+   "a": 59.69,
+   "caps": [
+    [
+     59.76,
+     60.921,
+     "¿Y qué quema?"
+    ],
+    [
+     61.04,
+     61.92,
+     "Un material hecho"
+    ],
+    [
+     61.92,
+     63.43,
+     "de litio e hidrógeno."
+    ],
+    [
+     63.44,
+     64.48,
+     "Al aplastarse,"
+    ],
+    [
+     64.48,
+     65.68,
+     "los átomos se juntan"
+    ],
+    [
+     65.68,
+     66.8,
+     "y forman helio,"
+    ],
+    [
+     66.8,
+     68.0,
+     "el gas de los globos."
+    ],
+    [
+     68.0,
+     69.52,
+     "¡Y sueltan una energía"
+    ],
+    [
+     69.52,
+     70.21,
+     "brutal!"
+    ]
+   ],
+   "b": 70.14
+  },
+  {
+   "id": "cadena",
+   "a": 70.14,
+   "caps": [
+    [
+     70.21,
+     71.49,
+     "Esa energía rompe"
+    ],
+    [
+     71.49,
+     72.61,
+     "también el uranio"
+    ],
+    [
+     72.61,
+     73.644,
+     "que lleva alrededor."
+    ],
+    [
+     73.73,
+     74.37,
+     "O sea,"
+    ],
+    [
+     74.37,
+     75.81,
+     "que una bomba enciende"
+    ],
+    [
+     75.81,
+     76.19,
+     "otra,"
+    ],
+    [
+     76.21,
+     77.41,
+     "¡y esa enciende"
+    ],
+    [
+     77.41,
+     78.212,
+     "otra más!"
+    ]
+   ],
+   "b": 78.19
+  },
+  {
+   "id": "tamano",
+   "a": 78.19,
+   "caps": [
+    [
+     78.26,
+     79.38,
+     "La primera pesaba"
+    ],
+    [
+     79.38,
+     81.14,
+     "ochenta y dos toneladas."
+    ],
+    [
+     81.14,
+     82.66,
+     "¡Era como un edificio!"
+    ],
+    [
+     82.66,
+     83.94,
+     "Hoy una mide menos"
+    ],
+    [
+     83.94,
+     84.74,
+     "que un coche,"
+    ],
+    [
+     84.74,
+     85.86,
+     "y es como ochenta"
+    ],
+    [
+     85.86,
+     87.029,
+     "bombas de Hiroshima."
+    ]
+   ],
+   "b": 87.12
+  },
+  {
+   "id": "isla",
+   "a": 87.12,
+   "caps": [
+    [
+     87.19,
+     88.609,
+     "¿Y qué hizo la primera?"
+    ],
+    [
+     88.71,
+     89.59,
+     "Estalló en esta"
+    ],
+    [
+     89.59,
+     90.79,
+     "isla del Pacífico,"
+    ],
+    [
+     90.79,
+     91.87,
+     "en mil novecientos"
+    ],
+    [
+     91.87,
+     92.778,
+     "cincuenta y dos."
+    ],
+    [
+     92.95,
+     94.39,
+     "La isla desapareció,"
+    ],
+    [
+     94.39,
+     95.51,
+     "¡y dejó un agujero"
+    ],
+    [
+     95.51,
+     97.251,
+     "de casi dos kilómetros!"
+    ]
+   ],
+   "b": 97.33
+  },
+  {
+   "id": "error",
+   "a": 97.33,
+   "caps": [
+    [
+     97.4,
+     98.44,
+     "Dos años después,"
+    ],
+    [
+     98.44,
+     99.8,
+     "calcularon mal otra."
+    ],
+    [
+     99.8,
+     101.56,
+     "Esperaban seis megatones,"
+    ],
+    [
+     101.56,
+     102.92,
+     "¡y salieron quince!"
+    ],
+    [
+     102.92,
+     104.28,
+     "La ceniza radiactiva"
+    ],
+    [
+     104.28,
+     105.32,
+     "cayó sobre un barco"
+    ],
+    [
+     105.32,
+     106.735,
+     "de pescadores japoneses,"
+    ],
+    [
+     106.76,
+     108.486,
+     "a más de cien kilómetros."
+    ]
+   ],
+   "b": 108.42
+  },
+  {
+   "id": "radiacion",
+   "a": 108.42,
+   "caps": [
+    [
+     108.49,
+     109.77,
+     "¿Y qué te hace esa"
+    ],
+    [
+     109.77,
+     110.179,
+     "ceniza?"
+    ],
+    [
+     110.33,
+     111.69,
+     "La radiación atraviesa"
+    ],
+    [
+     111.69,
+     112.186,
+     "la piel,"
+    ],
+    [
+     112.25,
+     113.93,
+     "y rompe tu ADN por"
+    ],
+    [
+     113.93,
+     114.33,
+     "dentro."
+    ],
+    [
+     114.33,
+     115.37,
+     "A los pescadores"
+    ],
+    [
+     115.37,
+     116.73,
+     "les salieron quemaduras,"
+    ],
+    [
+     116.73,
+     117.637,
+     "les sangraban las"
+    ],
+    [
+     117.637,
+     118.25,
+     "encías,"
+    ],
+    [
+     118.25,
+     119.61,
+     "y uno murió meses"
+    ],
+    [
+     119.61,
+     120.267,
+     "después."
+    ]
+   ],
+   "b": 120.39
+  },
+  {
+   "id": "cocos",
+   "a": 120.39,
+   "caps": [
+    [
+     120.46,
+     121.66,
+     "El veneno se quedó"
+    ],
+    [
+     121.66,
+     122.3,
+     "en la tierra."
+    ],
+    [
+     122.3,
+     123.42,
+     "Dejaron volver a"
+    ],
+    [
+     123.42,
+     123.98,
+     "los vecinos,"
+    ],
+    [
+     123.98,
+     125.26,
+     "y hubo que sacarlos"
+    ],
+    [
+     125.26,
+     125.756,
+     "otra vez:"
+    ],
+    [
+     125.82,
+     126.94,
+     "¡la radiación estaba"
+    ],
+    [
+     126.94,
+     127.9,
+     "en los cocos!"
+    ],
+    [
+     127.9,
+     129.5,
+     "Setenta años después,"
+    ],
+    [
+     129.5,
+     130.78,
+     "allí sigue sin vivir"
+    ],
+    [
+     130.78,
+     131.63,
+     "casi nadie."
+    ]
+   ],
+   "b": 131.56
+  },
+  {
+   "id": "ny",
+   "a": 131.56,
+   "caps": [
+    [
+     131.63,
+     132.67,
+     "¿Y si cayera hoy"
+    ],
+    [
+     132.67,
+     133.654,
+     "en Nueva York?"
+    ],
+    [
+     133.71,
+     134.67,
+     "Cogemos una bomba"
+    ],
+    [
+     134.67,
+     135.15,
+     "actual,"
+    ],
+    [
+     135.15,
+     136.438,
+     "la B ochenta y tres."
+    ],
+    [
+     136.51,
+     137.31,
+     "Si estalla en el"
+    ],
+    [
+     137.31,
+     137.71,
+     "suelo,"
+    ],
+    [
+     137.71,
+     138.67,
+     "el viento arrastra"
+    ],
+    [
+     138.67,
+     140.19,
+     "la ceniza casi doscientos"
+    ],
+    [
+     140.19,
+     140.99,
+     "kilómetros."
+    ],
+    [
+     140.99,
+     142.35,
+     "¡Taparía Long Island"
+    ],
+    [
+     142.35,
+     142.67,
+     "entera!"
+    ],
+    [
+     142.67,
+     143.71,
+     "Habría que vaciar"
+    ],
+    [
+     143.71,
+     144.59,
+     "unos cuatro mil"
+    ],
+    [
+     144.59,
+     145.79,
+     "kilómetros cuadrados,"
+    ],
+    [
+     145.79,
+     146.67,
+     "más de un año."
+    ],
+    [
+     146.67,
+     148.03,
+     "Y unos cuatrocientos,"
+    ],
+    [
+     148.03,
+     148.91,
+     "como siete veces"
+    ],
+    [
+     148.91,
+     149.63,
+     "Manhattan,"
+    ],
+    [
+     149.63,
+     150.91,
+     "seguirían inhabitables"
+    ],
+    [
+     150.91,
+     151.99,
+     "¡durante décadas!"
+    ]
+   ],
+   "b": 152.01
+  },
+  {
+   "id": "espana",
+   "a": 152.01,
+   "caps": [
+    [
+     152.08,
+     153.12,
+     "¿Y lo de España?"
+    ],
+    [
+     153.12,
+     154.32,
+     "En mil novecientos"
+    ],
+    [
+     154.32,
+     155.36,
+     "sesenta y seis,"
+    ],
+    [
+     155.36,
+     156.56,
+     "dos aviones de Estados"
+    ],
+    [
+     156.56,
+     157.44,
+     "Unidos chocaron"
+    ],
+    [
+     157.44,
+     158.4,
+     "sobre Palomares,"
+    ],
+    [
+     158.4,
+     159.134,
+     "en Almería."
+    ],
+    [
+     159.2,
+     160.56,
+     "Cayeron cuatro bombas"
+    ],
+    [
+     160.56,
+     161.36,
+     "de hidrógeno."
+    ],
+    [
+     161.44,
+     162.56,
+     "Pero no hubo explosión"
+    ],
+    [
+     162.56,
+     163.16,
+     "nuclear."
+    ],
+    [
+     163.16,
+     163.845,
+     "¿Por qué?"
+    ],
+    [
+     163.92,
+     165.28,
+     "Porque todo el explosivo"
+    ],
+    [
+     165.28,
+     166.4,
+     "de la cerilla tiene"
+    ],
+    [
+     166.4,
+     167.36,
+     "que estallar a la"
+    ],
+    [
+     167.36,
+     167.68,
+     "vez."
+    ],
+    [
+     167.68,
+     168.8,
+     "Si estalla solo"
+    ],
+    [
+     168.8,
+     169.28,
+     "un lado,"
+    ],
+    [
+     169.28,
+     170.08,
+     "no funciona."
+    ],
+    [
+     170.08,
+     171.28,
+     "Tres cayeron en"
+    ],
+    [
+     171.28,
+     171.68,
+     "tierra,"
+    ],
+    [
+     171.68,
+     172.96,
+     "y otra en el mar."
+    ],
+    [
+     172.96,
+     174.16,
+     "¡Tardaron ochenta"
+    ],
+    [
+     174.16,
+     175.249,
+     "días en sacarla!"
+    ],
+    [
+     175.36,
+     176.304,
+     "¿Tú lo sabías?"
+    ]
+   ],
+   "b": 177.956
+  }
+ ]
+}

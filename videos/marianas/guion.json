@@ -1,0 +1,42 @@
+[
+ {
+  "id": "gancho",
+  "txt": "Tres, dos, uno... Acaba de explotar la bomba más potente de la historia, en el punto más profundo de la Tierra. ¿Se parte el planeta? Mira lo que pasa.",
+  "pausa": 0.3
+ },
+ {
+  "id": "fosa",
+  "txt": "Este agujero es la fosa de las Marianas. Baja casi once kilómetros. El monte Everest cabe entero, ¡y aún le sobran dos kilómetros de agua por encima!",
+  "pausa": 0.3
+ },
+ {
+  "id": "peso",
+  "txt": "Y toda esa agua pesa. Ahí abajo es como tener un coche entero apoyado en la uña de un dedo. Acuérdate de esto, porque lo cambia todo.",
+  "pausa": 0.3
+ },
+ {
+  "id": "zar",
+  "txt": "Esta es la Bomba del Zar. Rusia la probó en mil novecientos sesenta y uno. Es como tres mil bombas de Hiroshima juntas.",
+  "pausa": 0.3
+ },
+ {
+  "id": "burbuja",
+  "txt": "Explota. El agua se convierte en vapor de golpe, y se abre una burbuja de más de un kilómetro. En el aire, esa bola seguiría creciendo. Pero aquí tiene todo el mar encima. La burbuja se frena, se para... ¡y el mar la aplasta!",
+  "pausa": 0.3
+ },
+ {
+  "id": "rebote",
+  "txt": "Entonces rebota, y vuelve a crecer. Una vez, y otra, cada vez más débil, hasta que se deshace. Arriba, en un barco, notarías un golpe brutal a los siete segundos.",
+  "pausa": 0.3
+ },
+ {
+  "id": "tsunami",
+  "txt": "¿Y el tsunami? Para hacer uno gigante hay que mover cientos de kilómetros de suelo marino, como hace un terremoto. La bomba solo empuja un punto.",
+  "pausa": 0.3
+ },
+ {
+  "id": "fin",
+  "txt": "Así que el planeta ni se entera. La bomba más bestia de la historia... ¡y gana el mar!",
+  "pausa": 0.3
+ }
+]

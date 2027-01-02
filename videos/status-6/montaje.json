@@ -1,0 +1,69 @@
+{
+ "fuente": "DVIDS (Departamento de Defensa de EE. UU., dominio publico): dvidshub.net/video/<numero de archivo>; baker.mp4 = foto oficial de la prueba Baker (1946), Wikimedia Commons 'Crossroads baker explosion.jpg'; colision1951.mp4 = trailer de 'When Worlds Collide' (1951), archive.org/details/when-worlds-collide-1951-movie-trailer, sin aviso de copyright",
+ "alto": 1006,
+ "clips": [
+  {
+   "escena": "lanzar",
+   "texto": "¿Cómo se",
+   "dur": 1.25,
+   "arch": "780040.mp4",
+   "ss": 56,
+   "x": 0.45,
+   "credito": "submarino nuclear de EE. UU., 2021",
+   "recorte": "iw:ih:0:0",
+   "vel": 2
+  },
+  {
+   "escena": "lanzar",
+   "texto": "Viaja dentro",
+   "dur": 1.3,
+   "arch": "589398.mp4",
+   "ss": 22,
+   "x": 0.5,
+   "credito": "interior del USS Hartford, 2018",
+   "recorte": "1024:576:0:0"
+  },
+  {
+   "escena": "explota",
+   "texto": "Esto es",
+   "dur": 3.4,
+   "arch": "baker.mp4",
+   "ss": 0,
+   "x": 0.5,
+   "credito": "explosión nuclear submarina real, 1946",
+   "recorte": "iw:ih:0:0"
+  },
+  {
+   "escena": "fondo",
+   "texto": "Un submarino",
+   "dur": 2,
+   "arch": "834520.mp4",
+   "ss": 8.6,
+   "x": 0.42,
+   "credito": "USS Pasadena, Ártico, 2022",
+   "recorte": "1400:800:200:160",
+   "vel": 3
+  },
+  {
+   "escena": "gancho",
+   "texto": "quinientos",
+   "dur": 1.35,
+   "ss": 89.85,
+   "x": 0.35,
+   "recorte": "944:708:8:6",
+   "arch": "colision1951.mp4",
+   "credito": "PELÍCULA · «Cuando los mundos chocan», 1951"
+  },
+  {
+   "escena": "ola",
+   "texto": "¡Taparía",
+   "dur": 2.2,
+   "ss": 89.3,
+   "x": 0.35,
+   "recorte": "944:708:8:6",
+   "vel": 0.93,
+   "arch": "colision1951.mp4",
+   "credito": "PELÍCULA · «Cuando los mundos chocan», 1951"
+  }
+ ]
+}
