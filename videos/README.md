@@ -165,9 +165,9 @@ Carpeta `portaaviones`; modelos 3D del barco y del F/A-18 en `lib/porta.js`. Dat
 
 Voz «Mark - Warm, Calm Narrator» (eleven_v4). Datos consultados el 2-1-2027; las páginas de prensa no se pudieron abrir enteras, se contrastaron por los resúmenes del buscador. Revisar si cambian.
 
-- Hecho: CENTCOM soltó una GBU-43 en la primera hora de la reanudación de la operación Epic Fury, sobre una isla usada por la Guardia Revolucionaria (texto de DVIDS 1034786). CENTCOM no nombra la isla; un cargo de EE. UU. citado por Fox News y el WSJ dicen Farsi, y TWZ y Reuters la sitúan por imágenes.
-- Isla: 0,25 km2, base de la Guardia Revolucionaria, 10 marineros de EE. UU. retenidos en enero de 2016 (Wikipedia, USNI). 0,25 km2 / 7.140 m2 = 35 campos de 105 x 68 m.
-- Motivo: no hay explicación oficial. Encaje con un objetivo plano y pequeño, pocas defensas y efecto de mensaje: lectura de analistas (Kelly Grieco en Axios, The Aviationist, TWZ, Fortune).
+- Hecho: CENTCOM soltó una GBU-43 en la primera hora de la reanudación de la operación Epic Fury, sobre una isla usada por la Guardia Revolucionaria (texto de DVIDS 1034786). CENTCOM no nombra la isla; un cargo de EE. UU. (Fox News, WSJ) dice Farsi, y Reuters cuadró el lugar por imágenes.
+- Isla: 0,25 km2, base de la Guardia Revolucionaria, 10 marineros de EE. UU. retenidos en enero de 2016 (en.wikipedia.org/wiki/Farsi_Island y 2016_U.S.–Iran_naval_incident). 0,25 km2 / 7.140 m2 = 35 campos de 105 x 68 m.
+- Motivo: no hay explicación oficial. Encaje con un objetivo plano y pequeño, pocas defensas y efecto de mensaje: lectura de analistas (Grieco, del Stimson, en Axios; Grajewski; Fortune). También twz.com, jpost.com, airandspaceforces.com, iranintl.com.
 - Resultado: sin balance oficial de daños ni de víctimas; en el video siguen en pie estructuras y una torre. Segundo uso en combate (el primero, Achin, 13-4-2017).
 - Video real, DVIDS, dominio público: 1034786 (ataque), 519122 (prueba de 2003), 519242 (Afganistán), 847800 (lanchas iraníes, 2022), 442419 (lancha de EE. UU., 2015).
 - Mapa: Copernicus Sentinel-2 (datos modificados, `sentinel-cogs` en AWS), bandas 4-3-2 sin procesar. Edificios, punto de impacto y daños del 3D son recreación.
